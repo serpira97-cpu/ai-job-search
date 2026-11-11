@@ -1,0 +1,89 @@
+%% CV - Sergio Piqueras Raso - Nordex Group, Program Manager AI Transformation
+%% One page, full content. Compile with: lualatex main_Nordex_ProgramManagerAITransformation.tex
+
+\documentclass[9pt,a4paper,roman]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+
+\renewcommand*{\namefont}{\fontsize{18}{20}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,
+    urlcolor=black,
+    pdftitle={Sergio Piqueras Raso - CV},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.92]{geometry}
+\usepackage{import}
+\usepackage{setspace}
+\setstretch{0.95}
+\setlength{\parskip}{0pt}
+
+\name{Sergio}{Piqueras Raso}
+\phone[mobile]{+34 690 34 28 28}
+\email{pi-sergio@hotmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn}}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-8pt}
+
+\small{AI-transformation and operations professional with an Industrial Engineering background and 4 years at Amazon. Over the past year, as AI lead for my category, I took AI initiatives from pilot to scaled adoption, building internal agents (Claude, Kiro, Amazon Quick) that automated end-to-end workflows and cut manual effort up to 90\%. Pairs governance and prioritization of high-impact use cases with an industrial-engineering foundation and early-career energy experience (battery storage and renewable integration), bringing a business-driven, outcome-focused approach to embedding AI in complex organizations.}
+
+\section{Core Competencies}
+\begin{itemize}
+\item \textbf{AI Transformation \& Program Management}: taking AI from concept to pilot to scaled, industrialized adoption; prioritizing high-impact use cases; business-driven and outcome-focused.
+\item \textbf{Governance \& Process Redesign}: decision and prioritization frameworks, process redesign, embedding solutions into end-to-end operational workflows.
+\item \textbf{AI \& Automation Build}: internal AI agents (Claude, Kiro, Amazon Quick); Python, AWS S3, Andes/Redshift, MCP integrations, agentic CLI frameworks; workflow automation and ETL/telemetry pipelines.
+\item \textbf{Industrial \& Energy Domain}: Industrial Engineering (MSc); feasibility analysis and financial modelling for battery storage (BESS) and renewable integration.
+\item \textbf{Cross-functional Coordination \& Leadership}: aligning business, IT and external partners; team management; stakeholder alignment across FR, IT and DE.
+\end{itemize}
+
+\section{Professional Experience}
+\begin{itemize}
+
+\item{\cventry{Aug 2022 - Present}{EU Senior Business Analyst \& AI Category Lead}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Over the past year, as AI lead for my category in the AI4Me program, took AI initiatives from pilot to scaled adoption, building and shipping internal AI agents and automation for a 90-person EU retail org (55 in Kitchen, 35 in Appliances) and cutting manual effort up to 90\%.}
+    \item {Designed a telemetry-based adoption pipeline (Python, AWS S3, cron-scheduled weekly job) with an automated report, offline HTML dashboard and auto-drafted exec summary; replaced self-reported time-savings with agent telemetry as the source of truth (corrected a roughly 3x overstatement), driving weekly active use to 30-36\% and AI-fluency coverage to 63\%.}
+    \item {Architected a virtual Supply Chain Manager (SSCM) agent for long-tail vendors: 9 skills across PO lifecycle, availability, reporting and program Q\&A, grounded in discovery with 7 supply chain managers, with an enforced vendor-safe/internal knowledge split (validated against EU external-data-sharing policy) and a phased human-in-the-loop autonomy model.}
+    \item {Selected as AI Buddy Guide for Kitchen and Appliances on measured usage; contributed reusable AI skills adopted across both categories; defined the governance and prioritization behind which use cases scaled.}
+    \item {In parallel, owned EU vendor services (EUR 150M+ revenue), negotiations and P\&L, growing a managed vendor portfolio +283\% YoY.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2022 - Jul 2022}{Product Manager Intern, Sports}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Launched Amazon's Licensed Sports \& Fan Experience vertical (EUR 50M+ annualized), onboarding 5-10 partners and standardizing catalog ingestion (10,000+ references) for the Qatar World Cup 2022 launch.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2020 - Aug 2020}{Energy Business Analyst Intern}{Coxabengoa}{Sevilla, Spain}{}{
+\begin{itemize}
+    \item {Battery Energy Storage System (BESS) feasibility analysis and financial modelling for renewable integration, informing EUR 10M+ investment decisions.}
+\end{itemize}}}
+
+\end{itemize}
+
+\section{Education}
+\begin{itemize}
+\item{\cventry{2020-2022}{MSc Industrial Engineering}{Universidad de Loyola}{Sevilla, Spain}{}{}}
+\item{\cventry{2019-2020}{BSc Industrial Engineering, Degree Thesis (A+)}{H\"ogskolan i Sk\"ovde}{Sk\"ovde, Sweden}{}{}}
+\item{\cventry{2015-2019}{BSc Industrial Engineering, Industrial Management \& Operations}{Universidad de M\'alaga}{M\'alaga, Spain}{}{}}
+\end{itemize}
+
+\section{Languages \& Certifications}
+\begin{itemize}
+\item {\textbf{Languages}: Spanish (native), English (fluent - professional working proficiency).}
+\item {\textbf{Certifications}: AWS Certified Cloud Practitioner (Bedrock, S3); Cardano Blockchain Certified Associate (CBCA).}
+\end{itemize}
+
+\end{document}

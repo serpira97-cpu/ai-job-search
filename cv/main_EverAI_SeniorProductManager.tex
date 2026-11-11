@@ -1,0 +1,94 @@
+%% CV - Sergio Piqueras Raso - EverAI, Senior Product Manager (Full Remote - Europe)
+%% One page, FULL content (no bullets cut) - fit via 9pt + compressed spacing.
+%% Compile with: lualatex main_EverAI_SeniorProductManager.tex
+
+\documentclass[9pt,a4paper,roman]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+
+\renewcommand*{\namefont}{\fontsize{18}{20}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,
+    urlcolor=black,
+    pdftitle={Sergio Piqueras Raso - CV},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.92]{geometry}
+\usepackage{import}
+\usepackage{setspace}
+\setstretch{0.95}
+% Tighten moderncv's list spacing so full content fits one page without cutting bullets.
+\setlength{\parskip}{0pt}
+
+% personal data
+\name{Sergio}{Piqueras Raso}
+\phone[mobile]{+34 690 34 28 28}
+\email{pi-sergio@hotmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn}}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-8pt}
+
+\small{AI-native, product-minded builder with 5 years at Amazon who takes ideas from problem to shipped product with as few handoffs as possible. As AI lead for my category (EUR 150M+ revenue), I identify the opportunities that matter most, build the solution myself with AI (agents, automation and integrations on AWS Bedrock/S3), launch it, define the metrics up front, and iterate on what the data says. I move fast in ambiguity, work embedded with engineering and data teams, and care about whether what ships is actually useful. Comfortable in fully remote, fast-scaling environments. Fluent Spanish and English.}
+
+\section{Core Competencies}
+\begin{itemize}
+\item \textbf{End-to-End Product Ownership}: from problem framing and opportunity discovery to build, launch, measurement and iteration, with minimal handoffs.
+\item \textbf{Building with AI}: ship features, prototypes, agents and internal tools using AI (Claude, Kiro, Amazon Quick); AWS (Bedrock, S3), APIs and MCP-based integrations.
+\item \textbf{Data-Driven Decisions}: define success metrics before building, run experiments and data deep-dives, and use findings to expand, improve or stop what shipped.
+\item \textbf{Opportunity Prioritization}: when there are more ideas than time, pick what matters most and design the smallest meaningful experiment to test the assumption.
+\item \textbf{Embedded Collaboration}: partner directly with engineers, data and leadership; surface blockers early, challenge assumptions, and keep momentum.
+\end{itemize}
+
+\section{Professional Experience}
+\begin{itemize}
+
+\item{\cventry{Aug 2022 - Present}{EU Senior Business Analyst \& AI Category Lead}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Own AI initiatives for my category (EUR 150M+ revenue) end to end: spot the highest-impact opportunities, build the solution, launch it, and iterate on measured outcomes.}
+    \item {Build and ship AI agents, automations and integrations (Claude, Kiro, Amazon Quick) on AWS (Bedrock, S3), redesigning workflows and cutting manual effort by up to 90\%.}
+    \item {Use data to decide: define target metrics up front, run experiments and deep-dives, and measure whether what I shipped actually moved them (adoption, cost, cycle time).}
+    \item {Work embedded with commercial, operations, data and engineering teams across EU markets, communicating progress and decisions and clearing blockers early.}
+    \item {Drove adoption of what I built via the Brand Specialist Academy (226 new joiners, 88\% adoption), documenting reusable patterns adopted across categories.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2022 - Jul 2022}{Product Manager Intern, Sports}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Led operational setup of a new commercial vertical (EUR 50M+ annualized), coordinating cross-functional go-to-market and onboarding 5-10 partners.}
+    \item {Standardized catalog and data workflows (10,000+ references) supporting a peak-event launch during the Qatar World Cup 2022.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2020 - Aug 2020}{Energy Business Analyst Intern}{Coxabengoa}{Sevilla, Spain}{}{
+\begin{itemize}
+    \item {Built feasibility analyses and financial/ROI models for Battery Energy Storage (BESS) projects, informing EUR 10M+ investment decisions.}
+    \item {Cut project assessment time by around 30\% through cross-functional coordination with engineering, commercial and regulatory teams.}
+\end{itemize}}}
+
+\end{itemize}
+
+\section{Education}
+\begin{itemize}
+\item{\cventry{2020-2022}{MSc Industrial Engineering}{Universidad de Loyola}{Sevilla, Spain}{}{}}
+\item{\cventry{2019-2020}{BSc Industrial Engineering, Degree Thesis (A+)}{H\"ogskolan i Sk\"ovde}{Sk\"ovde, Sweden}{}{}}
+\item{\cventry{2015-2019}{BSc Industrial Engineering, Industrial Management \& Operations}{Universidad de M\'alaga}{M\'alaga, Spain}{}{}}
+\end{itemize}
+
+\section{Languages \& Certifications}
+\begin{itemize}
+\item {\textbf{Languages}: Spanish (native), English (fluent - professional working proficiency).}
+\item {\textbf{Certifications}: AWS Certified Cloud Practitioner (Bedrock, S3); Cardano Blockchain Certified Associate (CBCA).}
+\end{itemize}
+
+\end{document}

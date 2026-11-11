@@ -1,0 +1,99 @@
+%% CV - Sergio Piqueras Raso - IQVIA, Senior Product Manager Agentic AI, Seville.
+%% Tailored from main_example.tex. Leans into product ownership of AI agents end-to-end, roadmaps, stakeholder mgmt, adoption, KPIs. English. 1 page. Compile: lualatex.
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=1.1cm,bottom=1.0cm,left=1.7cm,right=1.7cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{colorlinks=true, urlcolor=black, linkcolor=black}
+
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\titleformat{\section}{\normalsize\bfseries\scshape}{}{0pt}{}[\vspace{-7pt}\rule{\textwidth}{0.6pt}]
+\titlespacing{\section}{0pt}{5pt}{3pt}
+
+\newcommand{\entry}[2]{%
+  \noindent
+  \begin{minipage}[t]{0.125\textwidth}\raggedright\small\textbf{#1}\end{minipage}%
+  \hfill
+  \begin{minipage}[t]{0.855\textwidth}#2\end{minipage}\par\vspace{3pt}}
+
+\newenvironment{tight}{%
+  \begin{list}{\textbullet}{%
+    \setlength{\leftmargin}{1.4em}%
+    \setlength{\itemsep}{1.5pt}%
+    \setlength{\topsep}{2pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\itemindent}{0pt}}}%
+  {\end{list}}
+
+\begin{document}
+
+%% Header
+\begin{center}
+  {\LARGE\bfseries Sergio Piqueras Raso}\\[4pt]
+  +34 690 34 28 28\\
+  \href{mailto:pi-sergio@hotmail.com}{pi-sergio@hotmail.com}\\
+  \href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn Profile}
+\end{center}
+
+\section*{Profile}
+
+{\setlength{\leftskip}{0pt}%
+Product-minded AI leader who turns early-stage agentic-AI ideas into scaled, adopted solutions. Over the past year I owned a portfolio of 9 AI agents end-to-end --- from rapid prototype to production --- defining the roadmap, prioritising investments, partnering with engineering and AI teams, and tracking KPIs tied to speed, quality and cost. Strong product judgement in ambiguous, fast-moving environments, with hands-on fluency in LLMs, prompt design and agent-based systems.\par}
+
+\section*{Experience}
+
+\entry{Aug 2022 - Present}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{EU Senior Business Analyst \& AI Category Lead}
+\begin{tight}
+  \item Owned the product strategy and roadmap for \textbf{9 generative/agentic-AI agents}, leading multiple early-stage initiatives in parallel and making scale-vs-stop decisions through rapid experimentation.
+  \item Partnered with operational and business leaders to identify high-value use cases, translating needs into clear requirements and delivery priorities, and drove adoption across the organisation.
+  \item Worked hand-in-hand with AI and engineering teams in an agile model to move from concept to value, automating end-to-end workflows and cutting manual effort by up to \textbf{90\%}.
+  \item Defined and tracked KPIs tied to speed, quality and cost; built ETL pipelines and AI tools (Claude, Kiro, Amazon Quick; AWS Bedrock \& S3) generating finance and availability reports automatically.
+  \item Led modernization of a training program, managing a team of 3 for 226 new joiners (\textbf{88\%} adoption, \textbf{95.6\%} pass rate).
+  \item Manage a \textbf{€150M+} portfolio across 5 EU markets; scaled revenue \textbf{+283\% YoY} to €13.5M.
+\end{tight}}
+
+\entry{Feb 2022 - Jul 2022}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{Product Manager Intern, Sports}
+\begin{tight}
+  \item Led operational setup of a new vertical (\textbf{€50M+} annualised), onboarding 5--10 partners and standardising catalog ingestion of 10,000+ references for the Qatar 2022 World Cup.
+\end{tight}}
+
+\entry{Feb 2020 - Aug 2020}{%
+\textbf{Coxabengoa}\hfill\textbf{Seville, Spain}\\
+\textit{Energy Business Analyst Intern}
+\begin{tight}
+  \item Informed \textbf{€10M+} investment decisions through feasibility analysis and financial modelling, cutting assessment time by around 30\%.
+\end{tight}}
+
+\section*{Education}
+
+\entry{2020 - 2022}{%
+\textbf{Universidad de Loyola}\hfill\textbf{Seville, Spain}\\
+\textit{MSc Industrial Engineering}}
+
+\entry{2019 - 2020}{%
+\textbf{H\"ogskolan i Sk\"ovde}\hfill\textbf{Sk\"ovde, Sweden}\\
+\textit{BSc Industrial Engineering -- Degree Thesis (A+)}}
+
+\entry{2015 - 2019}{%
+\textbf{Universidad de M\'alaga}\hfill\textbf{M\'alaga, Spain}\\
+\textit{BSc Industrial Engineering -- Major in Industrial Management \& Operations}}
+
+\section*{Skills}
+
+{\setlength{\leftskip}{0.145\textwidth}%
+\textbf{Product \& AI:} product vision \& roadmaps; prioritisation under ambiguity; rapid experimentation \& scaling decisions; KPI definition \& tracking; LLMs, prompt design \& agent-based systems; RAG-style grounding; cloud-native AI (AWS Bedrock \& S3); GenAI tooling (Claude, Kiro, Amazon Quick).\par\vspace{3pt}
+\textbf{Delivery:} stakeholder \& engineering collaboration; requirements definition; adoption \& change management; team leadership (mentored team of 3).\par\vspace{3pt}
+\textbf{Languages:} Spanish (native), English (fluent -- professional working proficiency).\par\vspace{3pt}
+\textbf{Certifications:} AWS Certified Cloud Practitioner; AWS AI Business Strategist; Cardano Blockchain Certified Associate (CBCA).\par}
+
+\end{document}

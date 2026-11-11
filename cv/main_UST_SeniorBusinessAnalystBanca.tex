@@ -1,0 +1,90 @@
+%% CV - Sergio Piqueras Raso - UST Espana & Latam, Senior Business Analyst Banca (Trade Servicing), 100% remoto Espana
+%% One page, full content. Compile with: lualatex main_UST_SeniorBusinessAnalystBanca.tex
+
+\documentclass[9pt,a4paper,roman]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+
+\renewcommand*{\namefont}{\fontsize{18}{20}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,
+    urlcolor=black,
+    pdftitle={Sergio Piqueras Raso - CV},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.92]{geometry}
+\usepackage{import}
+\usepackage{setspace}
+\setstretch{0.95}
+\setlength{\parskip}{0pt}
+
+% personal data
+\name{Sergio}{Piqueras Raso}
+\phone[mobile]{+34 690 34 28 28}
+\email{pi-sergio@hotmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn}}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-8pt}
+
+\small{Senior Business Analyst and Industrial Engineer who turns intricate, multi-country requirements into practical, scalable solutions. For the past three years I have owned requirements capture and refinement, functional analysis, backlog management and stakeholder relationships across EU markets, translating business needs into clear specifications, user stories and process flows, and seeing solutions through functional validation, testing and go-live. I coordinate directly between business and technology teams and document to a high standard.}
+
+\section{Core Competencies}
+\begin{itemize}
+\item \textbf{Requirements capture \& functional analysis}: running workshops, gathering and refining business requirements across multiple EU markets, and producing clear functional documentation, user stories and process flows.
+\item \textbf{Backlog \& delivery}: managing and prioritizing backlogs with Product Owners, tracking deliverables, milestones and dependencies, and participating actively in Agile ceremonies.
+\item \textbf{Functional validation \& testing}: defining, planning and executing functional and UAT testing, defect management and business sign-off before go-live.
+\item \textbf{Business--technology liaison}: acting as the link between business, operations and technical teams, reconciling local requirements with a common strategy as a trusted advisor.
+\item \textbf{Data \& tooling}: SQL/Python analysis of KPIs and operational metrics to drive process improvement; backlog and collaboration tooling (quick to adopt Jira/Confluence); fluent English (C1), native Spanish.
+\end{itemize}
+
+\section{Professional Experience}
+\begin{itemize}
+
+\item{\cventry{Aug 2022 - Present}{EU Senior Business Analyst \& AI Category Lead}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Senior business analyst across EU markets: capture and refine requirements from senior stakeholders, run functional analysis, and translate needs into clear specifications, user stories and standardized processes.}
+    \item {Manage and prioritize backlog with business owners, track deliverables, milestones and dependencies, and coordinate between business, operations and technical teams to deliver solutions on time.}
+    \item {Own end-to-end EU operations across markets (deal execution, P\&L analysis, commercial transitions), standardizing processes and functional documentation in a regulated, GDPR-governed environment.}
+    \item {Plan and run functional/UAT validation on new processes and systems: test scripts, defect resolution and sign-off; led modernization of a training academy for 226 new joiners (88\% adoption, 95.6\% pass rate) managing a team of 3.}
+    \item {Analyze business data, KPIs and operational metrics (own SQL/Python; ETL pipelines on AWS S3) to identify process-improvement opportunities and report outcomes.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2022 - Jul 2022}{Product Manager Intern, Sports}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Launched Amazon's Licensed Sports \& Fan Experience vertical (EUR 50M+ annualized), onboarding 5-10 partners and standardizing catalog ingestion (10,000+ references) for the Qatar World Cup 2022.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2020 - Aug 2020}{Energy Business Analyst Intern}{Coxabengoa}{Sevilla, Spain}{}{
+\begin{itemize}
+    \item {Battery Energy Storage System (BESS) feasibility analysis and financial modelling informing EUR 10M+ investment decisions; cut project assessment time by around 30\%.}
+\end{itemize}}}
+
+\end{itemize}
+
+\section{Education}
+\begin{itemize}
+\item{\cventry{2020-2022}{MSc Industrial Engineering}{Universidad de Loyola}{Sevilla, Spain}{}{}}
+\item{\cventry{2019-2020}{BSc Industrial Engineering, Degree Thesis (A+)}{H\"ogskolan i Sk\"ovde}{Sk\"ovde, Sweden}{}{}}
+\item{\cventry{2015-2019}{BSc Industrial Engineering, Industrial Management \& Operations}{Universidad de M\'alaga}{M\'alaga, Spain}{}{}}
+\end{itemize}
+
+\section{Languages \& Certifications}
+\begin{itemize}
+\item {\textbf{Languages}: Spanish (native), English (fluent - C1 / professional working proficiency).}
+\item {\textbf{Certifications}: AWS Certified Cloud Practitioner (Bedrock, S3); Cardano Blockchain Certified Associate (CBCA).}
+\end{itemize}
+
+\end{document}

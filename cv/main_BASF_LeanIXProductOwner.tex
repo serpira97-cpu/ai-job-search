@@ -1,0 +1,90 @@
+%% CV - Sergio Piqueras Raso - BASF, LeanIX Product Owner (Madrid)
+%% One page, full content. Compile with: lualatex main_BASF_LeanIXProductOwner.tex
+
+\documentclass[9pt,a4paper,roman]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+
+\renewcommand*{\namefont}{\fontsize{18}{20}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,
+    urlcolor=black,
+    pdftitle={Sergio Piqueras Raso - CV},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.92]{geometry}
+\usepackage{import}
+\usepackage{setspace}
+\setstretch{0.95}
+\setlength{\parskip}{0pt}
+
+% personal data
+\name{Sergio}{Piqueras Raso}
+\phone[mobile]{+34 690 34 28 28}
+\email{pi-sergio@hotmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn}}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-8pt}
+
+\small{Industrial Engineer and product owner who takes internal platforms from vision to adopted, measured reality. As AI lead for my category at Amazon, I have owned internal products end-to-end -- defining roadmap and backlog, building integrations and automated data pipelines, and driving enterprise-wide adoption through training, workshops and a champion community. I pair a standard-first, governance-minded approach with hands-on delivery, and I connect every rollout to KPIs and business impact.}
+
+\section{Core Competencies}
+\begin{itemize}
+\item \textbf{Product Ownership}: owning internal platforms end-to-end; defining vision, roadmap and backlog aligned to organizational priorities.
+\item \textbf{Adoption \& Enablement}: driving enterprise-wide adoption through training, workshops and champion communities; led a training academy (226 new joiners, 88\% adoption).
+\item \textbf{Integrations \& Data Pipelines}: building custom integrations and automated data pipelines (Python, AWS Bedrock/S3, APIs, MCP); intelligent automation with Claude, Kiro and Amazon Quick.
+\item \textbf{Governance \& Data Quality}: light governance, human-in-the-loop controls, data ownership and quality standards; managing tool lifecycle and compliance/risk.
+\item \textbf{KPIs \& Stakeholders}: defining KPIs, reports and quality monitoring; stakeholder management and clear communication; fluent English, native Spanish.
+\end{itemize}
+
+\section{Professional Experience}
+\begin{itemize}
+
+\item{\cventry{Aug 2022 - Present}{EU Senior Business Analyst \& AI Category Lead}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {As AI lead for my category, owned internal AI products end-to-end for a ~90-person EU org: defined roadmap and backlog, shipped agent-based tools (Claude, Kiro, Amazon Quick) and moved them from pilots to scaled, adopted solutions cutting manual effort up to 90\%.}
+    \item {Built custom integrations and automated data pipelines (Python, AWS S3, MCP), including a telemetry pipeline with automated reporting and a dashboard connecting platform rollout to KPIs and business impact.}
+    \item {Drove enterprise-wide adoption via training, workshops and a champion community; led modernization of a Brand Specialist Academy (team of 3; 226 new joiners, 88\% adoption, 95.6\% certification pass rate).}
+    \item {Established a standard-first, governance-minded operating model with reusable playbooks and skills adopted across two categories, plus data-ownership and human-in-the-loop controls.}
+    \item {In parallel, owned EU vendor services (EUR 150M+ revenue), negotiations and P\&L, growing a managed portfolio +283\% YoY, with cross-functional coordination across EU markets.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2022 - Jul 2022}{Product Manager Intern, Sports}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Launched Amazon's Licensed Sports \& Fan Experience vertical (EUR 50M+ annualized), onboarding 5-10 partners and standardizing catalog ingestion (10,000+ references) for the Qatar World Cup 2022.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2020 - Aug 2020}{Energy Business Analyst Intern}{Coxabengoa}{Sevilla, Spain}{}{
+\begin{itemize}
+    \item {Battery Energy Storage System (BESS) feasibility analysis and financial modelling informing EUR 10M+ investment decisions; cut project assessment time by around 30\%.}
+\end{itemize}}}
+
+\end{itemize}
+
+\section{Education}
+\begin{itemize}
+\item{\cventry{2020-2022}{MSc Industrial Engineering}{Universidad de Loyola}{Sevilla, Spain}{}{}}
+\item{\cventry{2019-2020}{BSc Industrial Engineering, Degree Thesis (A+)}{H\"ogskolan i Sk\"ovde}{Sk\"ovde, Sweden}{}{}}
+\item{\cventry{2015-2019}{BSc Industrial Engineering, Industrial Management \& Operations}{Universidad de M\'alaga}{M\'alaga, Spain}{}{}}
+\end{itemize}
+
+\section{Languages \& Certifications}
+\begin{itemize}
+\item {\textbf{Languages}: Spanish (native), English (fluent - professional working proficiency).}
+\item {\textbf{Certifications}: AWS Certified Cloud Practitioner (Bedrock, S3); Cardano Blockchain Certified Associate (CBCA).}
+\end{itemize}
+
+\end{document}

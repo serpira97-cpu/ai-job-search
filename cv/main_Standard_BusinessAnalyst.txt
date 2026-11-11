@@ -1,0 +1,42 @@
+Sergio Piqueras RasoMOBILE-ANDROID-ALT+34690342828 • 🖂pi-sergio@hotmail.com • LinkedIn
+BusinessanalystwithanIndustrialEngineeringbackgroundand3+yearsatAmazonturningdataintodecisionsacrossEUretail(EUR
+150M+revenue). Builttelemetry-basedadoptionpipelinesandfinance/availabilityETLreporting(Python,AWSS3,Andes/Redshift),ran
+vendorP&Lanalysis,andcorrecteda~3xreportingoverstatementbymakingtelemetrythesourceoftruth. Pairsrigorousanalysiswith
+automationtoremovethemanualworkbehindthereport.
+Core Competencies
+🟤 Data Analysis & Reporting: businessreporting,performanceanalysis,KPIdefinition,insight-to-decision.
+🟤 ETL & Automation: Python,AWSS3,Andes/Redshiftpipelines;cron-scheduledreportingreplacingmanualprocesses.
+🟤 Financial & Commercial Analysis: vendorP&Lanalysis,cost-to-serve,feasibilityandfinancialmodelling.
+🟤 Data Quality & Governance: source-of-truthinstrumentation,telemetryoverself-report,correctingmeasurementbias.
+🟤 AI Tooling: internalAIagents(Claude,Kiro,AmazonQuick)thatautomatedatacollectionandreportgenerationend-to-end.
+Professional Experience
+🟤 Amazon Madrid, Spain
+EU Senior Business Analyst & AI Category Lead Aug 2022 - Present
+- BuiltautomatedweeklybusinessreportingandETLpipelines(Python,AWSS3,Andes/Redshift)thatpulldatafrommultiplesources,
+collectstakeholderinputsandgeneratefinalreports–previouslyafullymanualprocess.
+- Designedatelemetry-basedadoptionmeasurementpipelinewithanofflinedashboardandauto-draftedexecsummary;replacedself-
+reportedfigureswithtelemetryassourceoftruth,correctinga~3xoverstatement.
+- RanvendorP&LanalysisandEUdealexecutionacrossFR,ITandDEforaEUR150M+portfolio;standardizedtheanalysisacross
+marketplaces.
+- AsEUConcessionsSME,reducedfinancialimpactbyEUR30M+throughdata-drivenprocessredesignandimprovedreturnrates-82bps
+YoY(EUR1.4Mimpact).
+- Built9internalAIagents(Claude,Kiro,AmazonQuick)automatinganalysisandreportingfora~90-personorg,cuttingmanualeffort
+upto90%.
+🟤 Amazon Madrid, Spain
+Product Manager Intern, Sports Feb 2022 - Jul 2022
+- Standardizedcatalogingestionandoperationalreporting(10,000+references)forAmazon’sLicensedSports&FanExperiencevertical
+(EUR50M+annualized).
+🟤 Coxabengoa Sevilla, Spain
+Energy Business Analyst Intern Feb 2020 - Aug 2020
+- BESSfeasibilityanalysisandfinancialmodellinginformingEUR10M+investmentdecisions;cutprojectassessmenttime~30%through
+streamlinedevaluation.
+Education
+🟤 Universidad de Loyola Sevilla, Spain
+MSc Industrial Engineering 2020-2022
+🟤 Högskolan i Skövde Skövde, Sweden
+BSc Industrial Engineering, Degree Thesis (A+) 2019-2020
+🟤 Universidad de Málaga Málaga, Spain
+BSc Industrial Engineering, Industrial Management & Operations 2015-2019
+Languages & Certifications
+🟤 Languages: Spanish(native),English(fluent-professionalworkingproficiency).
+🟤 Certifications: AWSCertifiedCloudPractitioner(Bedrock,S3);CardanoBlockchainCertifiedAssociate(CBCA).

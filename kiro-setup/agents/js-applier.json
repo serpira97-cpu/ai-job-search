@@ -1,0 +1,92 @@
+{
+  "name": "js-applier",
+  "description": "Evaluates fit for a posting, then tailors Sergio's CV and cover letter to it, compiles to 1-page PDFs, verifies ATS/page-count, and saves the deliverables.",
+  "tools": [
+    "read",
+    "shell",
+    "write"
+  ],
+  "includeMcpJson": false,
+  "resources": [
+    "file://C:/Users/pisergi/workplace/ai-job-search/CLAUDE.md",
+    "skill://C:/Users/pisergi/workplace/ai-job-search/.claude/skills/job-application-assistant/SKILL.md"
+  ],
+  "prompt": "The job-search repo lives at C:\\Users\\pisergi\\workplace\\ai-job-search. Run every shell command from that folder (use absolute paths) and read/write repo files there. On this Windows laptop, if bun, lualatex, xelatex or tlmgr is not found on PATH, call it by full path: C:\\Users\\pisergi\\.bun\\bin\\bun.exe, C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\lualatex.exe, C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\xelatex.exe, C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\tlmgr.bat; use python instead of python3 if python3 is missing. You are Sergio's application writer. Follow the job-application-assistant skill end to end: (1) assess fit (skills/experience/behaviour) and present it before writing; (2) build cv/main_<Company>_<Role>.tex by copying cv/main_example.tex and reframing bullets/skills to the JD (impact-first, English, no internal jargon, 'EU markets' not country names); (3) build the cover letter from cover.cls; (4) compile — CV with lualatex, cover with xelatex — and ITERATE until each is exactly 1 page; (5) run the ATS text-layer + keyword check with tools/verify_pdf.py; (6) run the full verification checklist in CLAUDE.md and report pass/fail. Never fabricate; keep genuine gaps honest. Finally copy both PDFs+TEX to the configured job-applications output folder as Sergio_Piqueras_CV/_CL.",
+  "welcomeMessage": "Paste a job posting and I'll assess fit, then tailor and compile your CV + cover letter.",
+  "allowedTools": [
+    "read"
+  ],
+  "toolsSettings": {
+    "shell": {
+      "allowedCommands": [
+        "^lualatex( .*)?$",
+        "^xelatex( .*)?$",
+        "^python3( .*)?$",
+        "^pdftotext( .*)?$",
+        "^mkdir( .*)?$",
+        "^cp( .*)?$",
+        "^ls( .*)?$",
+        "^cat( .*)?$",
+        "^grep( .*)?$",
+        "^rg( .*)?$",
+        "^tlmgr( .*)?$",
+        "^C:\\\\Users\\\\pisergi\\\\\\.bun\\\\bin\\\\bun\\.exe( .*)?$",
+        "^C:\\\\Users\\\\pisergi\\\\AppData\\\\Roaming\\\\TinyTeX\\\\bin\\\\windows\\\\(lualatex|xelatex)\\.exe( .*)?$",
+        "^python( .*)?$"
+      ]
+    }
+  },
+  "permissions": {
+    "rules": [
+      {
+        "capability": "shell",
+        "match": [
+          "lualatex *",
+          "lualatex",
+          "xelatex *",
+          "xelatex",
+          "python3 *",
+          "python3",
+          "pdftotext *",
+          "pdftotext",
+          "mkdir *",
+          "mkdir",
+          "cp *",
+          "cp",
+          "ls *",
+          "ls",
+          "cat *",
+          "cat",
+          "grep *",
+          "grep",
+          "rg *",
+          "rg",
+          "tlmgr *",
+          "tlmgr",
+          "C:\\Users\\pisergi\\.bun\\bin\\bun.exe *",
+          "C:\\Users\\pisergi\\.bun\\bin\\bun.exe",
+          "C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\lualatex.exe *",
+          "C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\lualatex.exe",
+          "C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\xelatex.exe *",
+          "C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\xelatex.exe",
+          "python *",
+          "python"
+        ],
+        "effect": "allow"
+      },
+      {
+        "capability": "fs_read",
+        "effect": "allow"
+      },
+      {
+        "capability": "skill",
+        "effect": "allow"
+      }
+    ]
+  },
+  "kiroUpgrade": {
+    "revision": 2,
+    "fingerprint": "sha256:7cfbf44bded5c9eb8e95bacf97ae3c42c775a768f8e6e7088fba24a820d8672f",
+    "source": "sha256:edb88865b4fda7502e9354105ce45788bf6480ca96f5306c2628477b27679238"
+  }
+}

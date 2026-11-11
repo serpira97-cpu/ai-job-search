@@ -1,0 +1,90 @@
+%% CV - Sergio Piqueras Raso - Siemens Energy, AI Consultant (Spain)
+%% One page, full content. Compile with: lualatex main_SiemensEnergy_AIConsultant.tex
+
+\documentclass[9pt,a4paper,roman]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+
+\renewcommand*{\namefont}{\fontsize{18}{20}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,
+    urlcolor=black,
+    pdftitle={Sergio Piqueras Raso - CV},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.92]{geometry}
+\usepackage{import}
+\usepackage{setspace}
+\setstretch{0.95}
+\setlength{\parskip}{0pt}
+
+% personal data
+\name{Sergio}{Piqueras Raso}
+\phone[mobile]{+34 690 34 28 28}
+\email{pi-sergio@hotmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn}}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-8pt}
+
+\small{AI builder with an Industrial Engineering background who, over the past year at Amazon, has taken AI use cases end to end as the AI lead for my category, from scoping with business stakeholders through building, deploying and driving adoption. I turn real business problems into working AI solutions and low-code workflows (using Claude, Kiro and Amazon Quick) that have cut manual work by up to 90\%. Hands-on with Python and AI APIs, comfortable across multiple business domains, with an energy-sector foundation.}
+
+\section{Core Competencies}
+\begin{itemize}
+\item \textbf{End-to-End AI Delivery}: taking use cases from scoping and rapid prototyping through deployment and adoption; translating business requirements and workflows into practical, AI-enabled solutions.
+\item \textbf{AI Build \& Stack}: internal AI agents and low-code workflows (Claude, Kiro, Amazon Quick); Python, AI APIs, AWS S3, prompt engineering, MCP tool integrations (Outlook, Slack, internal tools), agentic CLI frameworks. Quick to pick up new tooling such as Microsoft Copilot and Copilot Studio.
+\item \textbf{Enabling Citizen Developers}: selected as an AI Buddy Guide; built reusable skills and best-practice patterns adopted across categories, empowering non-technical business users to adopt AI tools.
+\item \textbf{Cross-Domain Business Translation}: working with subject-matter experts across Sales, Operations, Finance and Procurement, and across EU markets, to turn complex rules into reliable workflows.
+\item \textbf{Energy \& Industrial Domain}: Industrial Engineering (MSc); feasibility analysis and financial modelling for battery storage (BESS) and renewable integration.
+\end{itemize}
+
+\section{Professional Experience}
+\begin{itemize}
+
+\item{\cventry{Aug 2022 - Present}{EU Senior Business Analyst \& AI Category Lead}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Over the past year, as AI lead for my category in the AI4Me program, took AI use cases end to end for a ~90-person EU organization, from scoping with stakeholders through building, deploying and driving adoption of internal AI agents (Claude, Kiro, Amazon Quick), cutting manual work up to 90\%.}
+    \item {Built a virtual Supply Chain Manager agent with 9 skills covering purchase-order lifecycle, availability, reporting and Q\&A, rapidly prototyping and iterating with subject-matter experts to turn detailed business rules into working solutions.}
+    \item {Built a telemetry-based evaluation and adoption pipeline (Python, AWS S3, scheduled weekly) with automated dashboards; replaced self-reported figures with measured usage as the source of truth (corrected a ~3x overstatement), and drove weekly active use to ~30-36\% and AI-fluency to ~63\%.}
+    \item {Selected as an AI Buddy Guide; enabled citizen developers by building reusable skills and best-practice patterns adopted across both categories, empowering business users to work with AI tools.}
+    \item {In parallel, owned EU vendor services (EUR 150M+ revenue), negotiations and P\&L across FR, IT and DE.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2022 - Jul 2022}{Product Manager Intern, Sports}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Launched Amazon's Licensed Sports \& Fan Experience vertical (EUR 50M+ annualized), standardizing catalog ingestion (10,000+ references) for the Qatar World Cup 2022.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2020 - Aug 2020}{Energy Business Analyst Intern}{Coxabengoa}{Sevilla, Spain}{}{
+\begin{itemize}
+    \item {Battery Energy Storage System (BESS) feasibility analysis and financial modelling informing EUR 10M+ investment decisions; cut project assessment time by around 30\%.}
+\end{itemize}}}
+
+\end{itemize}
+
+\section{Education}
+\begin{itemize}
+\item{\cventry{2020-2022}{MSc Industrial Engineering}{Universidad de Loyola}{Sevilla, Spain}{}{}}
+\item{\cventry{2019-2020}{BSc Industrial Engineering, Degree Thesis (A+)}{H\"ogskolan i Sk\"ovde}{Sk\"ovde, Sweden}{}{}}
+\item{\cventry{2015-2019}{BSc Industrial Engineering, Industrial Management \& Operations}{Universidad de M\'alaga}{M\'alaga, Spain}{}{}}
+\end{itemize}
+
+\section{Languages \& Certifications}
+\begin{itemize}
+\item {\textbf{Languages}: Spanish (native), English (fluent - professional working proficiency).}
+\item {\textbf{Certifications}: AWS Certified Cloud Practitioner (Bedrock, S3); Cardano Blockchain Certified Associate (CBCA).}
+\end{itemize}
+
+\end{document}

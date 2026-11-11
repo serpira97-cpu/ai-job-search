@@ -1,0 +1,94 @@
+%% CV - Sergio Piqueras Raso - Tether.io, Engagement Manager, AI Implementations
+%% One page, FULL content (no bullets cut) - fit via 9pt + compressed spacing.
+%% Compile with: lualatex main_Tether_EngagementManagerAIImplementations.tex
+
+\documentclass[9pt,a4paper,roman]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+
+\renewcommand*{\namefont}{\fontsize{18}{20}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,
+    urlcolor=black,
+    pdftitle={Sergio Piqueras Raso - CV},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.92]{geometry}
+\usepackage{import}
+\usepackage{setspace}
+\setstretch{0.95}
+% Tighten moderncv's list spacing so full content fits one page without cutting bullets.
+\setlength{\parskip}{0pt}
+
+% personal data
+\name{Sergio}{Piqueras Raso}
+\phone[mobile]{+34 690 34 28 28}
+\email{pi-sergio@hotmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn}}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-8pt}
+
+\small{Industrial Engineer and AI program lead with 5 years at Amazon delivering complex, multi-stakeholder initiatives across EU markets (EUR 150M+ revenue). Leads AI implementations end-to-end, from scoping and roadmap to production rollout, coordinating commercial, operations, data and engineering teams while owning partner relationships. Builds AI agents and automation (Claude, Kiro, Amazon Quick; AWS Bedrock, S3) and translates business needs into working deployments. AWS- and blockchain-certified; comfortable in remote, international, fast-evolving environments. Fluent Spanish and English.}
+
+\section{Core Competencies}
+\begin{itemize}
+\item \textbf{AI Implementation \& Delivery}: end-to-end delivery of AI initiatives - scoping, roadmaps, milestones, dependencies and production rollout.
+\item \textbf{Client \& Stakeholder Engagement}: primary point of contact for partners, expectation alignment, and coordination of internal teams and external partners.
+\item \textbf{Governance \& Reporting}: implementation plans, risk tracking, decision logs, and executive-level progress updates.
+\item \textbf{Technical-Business Bridge}: AI agents, APIs and integrations, AWS (Bedrock, S3), workflow automation; blockchain fundamentals (Cardano CBCA).
+\item \textbf{Cross-functional Coordination}: aligning commercial, operations, data and engineering teams across EU markets; managing ambiguity in early-stage builds.
+\end{itemize}
+
+\section{Professional Experience}
+\begin{itemize}
+
+\item{\cventry{Aug 2022 - Present}{EU Senior Business Analyst \& AI Category Lead}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Lead end-to-end delivery of AI initiatives for my category (EUR 150M+ revenue): scoping, roadmaps and rollout, coordinating commercial, operations, data and engineering teams.}
+    \item {Built and deployed AI agents (Claude, Kiro, Amazon Quick) and API-based integrations on AWS (Bedrock, S3), automating end-to-end workflows and cutting manual effort by up to 90\%.}
+    \item {Own partner relationships as primary point of contact: translate business requirements into solutions, align expectations, and extend across new use cases and markets (portfolio +283\% YoY, 200+ products onboarded).}
+    \item {Established governance and executive reporting: implementation plans, risk tracking and decision logs, with regular progress, risk and next-step updates to leadership.}
+    \item {Drove adoption and change management via the Brand Specialist Academy (226 new joiners, 88\% adoption), documenting deployment patterns for reuse.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2022 - Jul 2022}{Product Manager Intern, Sports}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Led operational setup of a new commercial vertical (EUR 50M+ annualized), coordinating cross-functional go-to-market and onboarding 5-10 partners.}
+    \item {Standardized catalog and data workflows (10,000+ references) supporting a peak-event launch during the Qatar World Cup 2022.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2020 - Aug 2020}{Energy Business Analyst Intern}{Coxabengoa}{Sevilla, Spain}{}{
+\begin{itemize}
+    \item {Built feasibility analyses and financial/ROI models for Battery Energy Storage (BESS) projects, informing EUR 10M+ investment decisions.}
+    \item {Cut project assessment time by around 30\% through cross-functional coordination with engineering, commercial and regulatory teams.}
+\end{itemize}}}
+
+\end{itemize}
+
+\section{Education}
+\begin{itemize}
+\item{\cventry{2020-2022}{MSc Industrial Engineering}{Universidad de Loyola}{Sevilla, Spain}{}{}}
+\item{\cventry{2019-2020}{BSc Industrial Engineering, Degree Thesis (A+)}{H\"ogskolan i Sk\"ovde}{Sk\"ovde, Sweden}{}{}}
+\item{\cventry{2015-2019}{BSc Industrial Engineering, Industrial Management \& Operations}{Universidad de M\'alaga}{M\'alaga, Spain}{}{}}
+\end{itemize}
+
+\section{Languages \& Certifications}
+\begin{itemize}
+\item {\textbf{Languages}: Spanish (native), English (fluent - professional working proficiency).}
+\item {\textbf{Certifications}: AWS Certified Cloud Practitioner (Bedrock, S3); Cardano Blockchain Certified Associate (CBCA).}
+\end{itemize}
+
+\end{document}

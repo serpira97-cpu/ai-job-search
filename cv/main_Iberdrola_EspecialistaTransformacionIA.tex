@@ -1,0 +1,90 @@
+%% CV - Sergio Piqueras Raso - Iberdrola, Especialista Transformacion IA
+%% One page, full content. Compile with: lualatex main_Iberdrola_EspecialistaTransformacionIA.tex
+
+\documentclass[9pt,a4paper,roman]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+
+\renewcommand*{\namefont}{\fontsize{18}{20}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,
+    urlcolor=black,
+    pdftitle={Sergio Piqueras Raso - CV},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.92]{geometry}
+\usepackage{import}
+\usepackage{setspace}
+\setstretch{0.95}
+\setlength{\parskip}{0pt}
+
+% personal data
+\name{Sergio}{Piqueras Raso}
+\phone[mobile]{+34 690 34 28 28}
+\email{pi-sergio@hotmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn}}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-8pt}
+
+\small{Industrial Engineer driving AI transformation and adoption in a large organization, with an early career in the energy sector (renewables and battery storage). As AI lead for my category at Amazon, I promote new ways of working: redesigning key processes, running enablement and training, and taking AI from strategy through to real business impact. I combine a STEM/engineering foundation with hands-on change management, having also led a training academy for 226 new joiners to 88\% adoption.}
+
+\section{Core Competencies}
+\begin{itemize}
+\item \textbf{AI Transformation \& Change Management}: promoting adoption of new digital capabilities through change-management initiatives, communication and process redesign; moving from strategy to measured impact.
+\item \textbf{Enablement \& Training}: designing and delivering training, playbooks and AI-literacy programs; led a training academy (226 new joiners, 88\% adoption, 95.6\% certification pass rate).
+\item \textbf{Energy \& Engineering}: Industrial Engineering background with early-career work on renewables and Battery Energy Storage Systems (feasibility, financial modelling).
+\item \textbf{GenAI \& Data Platforms}: generative AI, LLMs and intelligent automation (Claude, Kiro, Amazon Quick); Python, AWS (Bedrock, S3), ETL/telemetry pipelines, MCP integrations.
+\item \textbf{Delivery \& Stakeholders}: end-to-end program ownership, cross-functional leadership, adoption metrics and clear communication with senior stakeholders; fluent English (C1), native Spanish.
+\end{itemize}
+
+\section{Professional Experience}
+\begin{itemize}
+
+\item{\cventry{Aug 2022 - Present}{EU Senior Business Analyst \& AI Category Lead}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {As AI lead for my category, drive AI transformation for a ~90-person EU retail org: promote adoption of new AI capabilities through change management, enablement and training, moving from isolated pilots to scaled, adopted solutions that cut manual effort up to 90\%.}
+    \item {Redesign key processes around AI agents (Claude, Kiro, Amazon Quick) and design operating models where people, data and AI collaborate, backed by reusable playbooks and skills adopted across two categories.}
+    \item {Define adoption metrics and tracking: a telemetry-based pipeline (Python, AWS S3, weekly job) with an automated report and dashboard; drove weekly active use to ~30-36\% and AI-fluency coverage to ~63\%.}
+    \item {Led modernization of a Brand Specialist Academy, managing a team of 3 and owning end-to-end training operations for 226 new joiners (88\% adoption, 95.6\% certification pass rate).}
+    \item {In parallel, owned EU vendor services (EUR 150M+ revenue), negotiations and P\&L, growing a managed vendor portfolio +283\% YoY, with cross-functional coordination across EU markets.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2022 - Jul 2022}{Product Manager Intern, Sports}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Launched Amazon's Licensed Sports \& Fan Experience vertical (EUR 50M+ annualized), onboarding 5-10 partners and standardizing catalog ingestion (10,000+ references) for the Qatar World Cup 2022.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2020 - Aug 2020}{Energy Business Analyst Intern}{Coxabengoa}{Sevilla, Spain}{}{
+\begin{itemize}
+    \item {Battery Energy Storage System (BESS) feasibility analysis and financial modelling informing EUR 10M+ investment decisions; cut project assessment time by around 30\%.}
+\end{itemize}}}
+
+\end{itemize}
+
+\section{Education}
+\begin{itemize}
+\item{\cventry{2020-2022}{MSc Industrial Engineering}{Universidad de Loyola}{Sevilla, Spain}{}{}}
+\item{\cventry{2019-2020}{BSc Industrial Engineering, Degree Thesis (A+)}{H\"ogskolan i Sk\"ovde}{Sk\"ovde, Sweden}{}{}}
+\item{\cventry{2015-2019}{BSc Industrial Engineering, Industrial Management \& Operations}{Universidad de M\'alaga}{M\'alaga, Spain}{}{}}
+\end{itemize}
+
+\section{Languages \& Certifications}
+\begin{itemize}
+\item {\textbf{Languages}: Spanish (native), English (fluent - C1 / professional working proficiency).}
+\item {\textbf{Certifications}: AWS Certified Cloud Practitioner (Bedrock, S3); Cardano Blockchain Certified Associate (CBCA).}
+\end{itemize}
+
+\end{document}

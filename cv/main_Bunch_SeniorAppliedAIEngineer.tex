@@ -1,0 +1,100 @@
+%% CV - Sergio Piqueras Raso - bunch, Senior Applied AI Engineer (AI Platform), Seville.
+%% Tailored from main_example.tex. Applied-AI-builder angle: 9 production agents, agentic workflows,
+%% evaluation/accuracy, document automation, EU data, AWS Bedrock/S3. Honest: not a career SWE.
+%% English. 1 page. Compile: lualatex.
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=0.8cm,bottom=0.7cm,left=1.6cm,right=1.6cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{colorlinks=true, urlcolor=black, linkcolor=black}
+
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\titleformat{\section}{\normalsize\bfseries\scshape}{}{0pt}{}[\vspace{-7pt}\rule{\textwidth}{0.6pt}]
+\titlespacing{\section}{0pt}{3pt}{2pt}
+
+\newcommand{\entry}[2]{%
+  \noindent
+  \begin{minipage}[t]{0.125\textwidth}\raggedright\small\textbf{#1}\end{minipage}%
+  \hfill
+  \begin{minipage}[t]{0.855\textwidth}#2\end{minipage}\par\vspace{3pt}}
+
+\newenvironment{tight}{%
+  \begin{list}{\textbullet}{%
+    \setlength{\leftmargin}{1.4em}%
+    \setlength{\itemsep}{1.5pt}%
+    \setlength{\topsep}{2pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\itemindent}{0pt}}}%
+  {\end{list}}
+
+\begin{document}
+
+%% Header
+\begin{center}
+  {\LARGE\bfseries Sergio Piqueras Raso}\\[4pt]
+  +34 690 34 28 28\\
+  \href{mailto:pi-sergio@hotmail.com}{pi-sergio@hotmail.com}\\
+  \href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn Profile}
+\end{center}
+
+\section*{Profile}
+{\setlength{\leftskip}{0pt}%
+Applied AI builder who takes agents from prototype to relied-upon production. Over the past year I designed, built and deployed \textbf{9 AI agents} that automate real operational workflows end-to-end at Amazon, owning architecture, evaluation and rollout rather than building prototypes for someone else to productionise. Industrial Engineer; Python- and Claude-based automation; comfortable owning what I ship. Based in Seville.\par}
+
+\section*{Experience}
+
+\entry{Aug 2022 - Present}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{EU Senior Business Analyst \& AI Category Lead}
+\begin{tight}
+  \item Designed, built and deployed \textbf{9 AI agents} into production that automate end-to-end operational workflows (document parsing, data reconciliation, reporting, execution), taking recurring work off people's hands and cutting manual effort by up to \textbf{90\%}.
+  \item Own agents from prototype through production: orchestration and multi-agent design, tool/data integration, prompt and context engineering (RAG), and human-in-the-loop controls where correctness is non-negotiable.
+  \item Built the evaluation and quality layer that proves agents can be trusted with real numbers --- test cases from real documents, accuracy/latency/cost criteria, and review gates before anything touches business-critical output.
+  \item Built ETL pipelines and multi-provider LLM automations on \textbf{AWS (Bedrock, S3)} that pull from multiple sources, collect stakeholder inputs and generate finance and availability reports end-to-end.
+  \item Set the AI patterns other teammates reuse and mentored non-technical builders to ship agents the same way.
+\end{tight}}
+
+\entry{Feb 2022 - Jul 2022}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{Product Manager Intern, Sports}
+\begin{tight}
+  \item Launched a new vertical (\textbf{€50M+} annualised), standardising catalog ingestion of 10,000+ references under tight deadlines for the Qatar 2022 World Cup.
+\end{tight}}
+
+\entry{Feb 2020 - Aug 2020}{%
+\textbf{Coxabengoa}\hfill\textbf{Seville, Spain}\\
+\textit{Energy Business Analyst Intern}
+\begin{tight}
+  \item Built feasibility models (financial + technical) that informed \textbf{€10M+} investment decisions, cutting assessment time by around 30\%.
+\end{tight}}
+
+\section*{Education}
+
+\entry{2020 - 2022}{%
+\textbf{Universidad de Loyola}\hfill\textbf{Seville, Spain}\\
+\textit{MSc Industrial Engineering}}
+
+\entry{2019 - 2020}{%
+\textbf{H\"ogskolan i Sk\"ovde}\hfill\textbf{Sk\"ovde, Sweden}\\
+\textit{BSc Industrial Engineering -- Degree Thesis (A+)}}
+
+\entry{2015 - 2019}{%
+\textbf{Universidad de M\'alaga}\hfill\textbf{M\'alaga, Spain}\\
+\textit{BSc Industrial Engineering -- Major in Industrial Management \& Operations}}
+
+\section*{Skills}
+
+{\setlength{\leftskip}{0.145\textwidth}%
+\textbf{AI \& agents:} agent design and multi-agent orchestration; agentic workflow automation; prompt \& context engineering (RAG); evaluation of non-deterministic systems (accuracy, latency, cost); human-in-the-loop guardrails; document extraction \& reconciliation; 9 agents shipped to production.\par\vspace{3pt}
+\textbf{Tools \& stack:} Claude / Claude Code, Kiro, Amazon Quick; AWS (Bedrock, S3); Python for automation; data analysis, reporting \& financial modelling; multi-provider LLM fallback within EU data residency.\par\vspace{3pt}
+\textbf{Ways of working:} ownership from prototype to production; business-outcome-first (deterministic solution when it is the right one); cross-functional delivery.\par\vspace{3pt}
+\textbf{Languages:} Spanish (native), English (fluent -- professional working proficiency).\par\vspace{3pt}
+\textbf{Certifications:} AWS Certified Cloud Practitioner; AWS AI Business Strategist; Cardano Blockchain Certified Associate (CBCA).\par}
+
+\end{document}

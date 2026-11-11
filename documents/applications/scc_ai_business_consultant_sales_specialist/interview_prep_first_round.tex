@@ -1,0 +1,165 @@
+% Interview prep pack - SCC España, AI Business Consultant & Sales Specialist
+% Source: interview_prep_first_round.md (same folder). Compile with xelatex.
+\documentclass[11pt,a4paper]{article}
+\usepackage[hmargin=2cm, vmargin=1.8cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{texgyreheros-regular.otf}[BoldFont=texgyreheros-bold.otf,ItalicFont=texgyreheros-italic.otf,BoldItalicFont=texgyreheros-bolditalic.otf]
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{colortbl}
+\usepackage{array}
+\usepackage{fancyhdr}
+
+\definecolor{accent}{HTML}{1F4E79}
+\definecolor{boxbg}{HTML}{EEF3F8}
+\definecolor{warnbg}{HTML}{FDF2E3}
+\definecolor{good}{HTML}{2E7D32}
+\definecolor{mid}{HTML}{B26A00}
+\definecolor{weak}{HTML}{C62828}
+\definecolor{rowalt}{HTML}{F6F8FA}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlist{itemsep=2pt, topsep=3pt, parsep=0pt, leftmargin=1.4em}
+
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[\vspace{-6pt}{\color{accent}\rule{\textwidth}{0.6pt}}]
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+\titleformat{\subsection}{\normalsize\bfseries\color{accent}}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{9pt}{3pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize\color{gray}SCC España · AI Business Consultant \& Sales Specialist · Preparación de entrevista}
+\fancyfoot[R]{\footnotesize\color{gray}\thepage}
+
+\newcommand{\caja}[2][boxbg]{\par\noindent\colorbox{#1}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\vspace{3pt}#2\vspace{3pt}}}\par}
+\newcommand{\fuerte}{\textcolor{good}{\textbf{Fuerte}}}
+\newcommand{\medio}{\textcolor{mid}{\textbf{Medio}}}
+\newcommand{\debil}{\textcolor{weak}{\textbf{Débil}}}
+
+\begin{document}
+
+{\LARGE\bfseries\color{accent} Entrevista SCC España}\\[2pt]
+{\large AI Business Consultant \& Sales Specialist}\\[4pt]
+{\small Sergio Piqueras Raso · 27/10/2026 · Madrid (híbrido)}
+
+\caja{\small
+\textbf{Quién:} la oferta la publicó Daniel Allende González, Técnico de RRHH. Si es él, es una primera entrevista de RRHH (motivación, trayectoria, salario, inglés). Si es el Head of AI, pesan más el descubrimiento, el ROI, la comparativa técnica y la venta.\\[3pt]
+\textbf{Ojo:} no hay copia del CV que enviaste. Todo sale de tu perfil. Repasa el CV antes: nada en la entrevista que no esté en el papel.}
+
+\section{Qué buscan, en una frase}
+Un consultor que lidere talleres con directivos para encontrar casos de uso de IA, monte el business case y el ROI, compare tecnologías (Azure OpenAI frente a AWS Bedrock, etc.) y además \textbf{venda}: lleve el ciclo comercial con los Account Managers hasta el cierre. Reporta al Head of AI. Madrid híbrido, viajes por España, fijo + variable por ventas de IA.
+
+\section{Presentación (1 minuto)}
+\caja{\textbf{ES.} Soy ingeniero industrial y llevo cuatro años en Amazon gestionando proveedores de Cocina y Electrodomésticos, una cartera de más de 150 millones de euros al año. Mi trabajo es negociar con esos proveedores: acuerdos comerciales, análisis de su cuenta de resultados y lanzamientos, como una categoría que llevamos a 13,5 millones (+283\%). Durante el último año además he sido el responsable de IA de mi categoría. He hecho lo que describe vuestra oferta, pero para clientes internos: sentarme con cada equipo para ver dónde pierde tiempo, diseñar la solución, construirla y llevarla al uso diario. Así salieron 9 agentes de IA para unas 90 personas, que reducen el trabajo manual hasta un 90\%, y medí el retorno con datos reales en lugar de encuestas. Ahora quiero hacer esto para clientes externos y con objetivo comercial propio, que es justo este puesto.}
+
+\caja{\textbf{EN.} I'm an industrial engineer, and for four years at Amazon I've managed the vendors behind Kitchen and Appliances, a portfolio of over EUR 150M a year: negotiating commercial deals, analysing vendor P\&L and running launches, like a category we scaled to EUR 13.5M (+283\%). For the past year I've also been the AI lead for my category. I've done what your posting describes, but for internal clients: sitting with each team to find where time is lost, designing the solution, building it and getting it into daily use. That produced 9 AI agents for about 90 people, cutting manual work by up to 90\%, and I measured the return with real usage data instead of surveys. Now I want to do this for external clients, with my own commercial target. That is exactly this role.}
+
+\section{La oferta frente a tu experiencia}
+{\small
+\rowcolors{2}{rowalt}{white}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.2cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{3.3cm}}
+\toprule
+\textbf{Piden} & \textbf{Lo que puedes contar} & \textbf{Encaje} \\
+\midrule
+Talleres de descubrimiento con directivos & Agente SSCM: entrevistas a 7 supply chain managers para definir sus 9 skills; detectar casos de uso con cada equipo & \medio: clientes internos, no C-level externo \\
+Business case y ROI & Telemetría que corrigió un ahorro sobreestimado 3 veces; P\&L de proveedores; modelos financieros en BESS para decisiones de más de 10 M€ & \fuerte \\
+Comparar tecnologías & Claude, Kiro, Amazon Quick, AWS Bedrock; certificados AWS Cloud Practitioner y AWS AI Business Strategist & \medio: sin práctica en Azure, Google, NVIDIA \\
+Venta B2B compleja, RFP, cierre, pipeline & Negociación con proveedores de principio a fin; Brand Days 5,4 M€ (+446\%) & \debil: el hueco principal \\
+Formar a la fuerza comercial & AI Buddy Guide; Academy de 226 personas, 95,6\% de aprobados & \fuerte \\
+Explicar IA a no técnicos & Formas a compañeros no técnicos para que construyan sus agentes & \fuerte \\
+5--8 años en consultoría o venta de soluciones & Unos 4 años en Amazon más prácticas & \debil \\
+\bottomrule
+\end{tabularx}
+}
+
+\section{Respuestas a las preguntas probables}
+
+\subsection{1. ``Cuéntame cómo detectas casos de uso / un taller de descubrimiento''}
+\begin{itemize}
+\item \textbf{Situación:} los proveedores pequeños no tienen un supply chain manager dedicado y sus preguntas se quedaban sin atender.
+\item \textbf{Acción:} entrevisté a 7 supply chain managers para saber qué preguntas reciben y cómo las resuelven. Las agrupé en 9 skills (pedidos, disponibilidad, reporting y preguntas del programa). Separé qué información puede ver el proveedor y cuál es interna, validado con la política de datos de la UE, y diseñé una autonomía por fases con supervisión humana.
+\item \textbf{Resultado:} \colorbox{warnbg}{[RELLENA: en qué fase está o cuánto se usa]}
+\item \textbf{Lección:} pregunto por el trabajo de cada día, no por ``qué IA queréis''. El caso de uso sale de ahí.
+\end{itemize}
+
+\subsection{2. ``¿Cómo construyes un business case y el ROI?''}
+\begin{itemize}
+\item \textbf{Historia:} el ahorro de la IA se medía con encuestas. Monté un sistema que mide el uso real de los agentes (Python, AWS S3, informe semanal automático). El ahorro real era unas 3 veces menor que el declarado, y replanificamos con el número real. Uso activo semanal del 30--36\% y formación en IA del 63\%.
+\item \textbf{Mensaje:} un business case inflado se cae en el primer seguimiento, y con él la confianza del cliente. Prefiero un ROI prudente y medible desde el primer día.
+\item \textbf{Método:} coste actual del proceso (horas $\times$ coste por hora $\times$ volumen) frente al coste de la solución (licencias, consumo, implantación y mantenimiento). Después, cuándo se recupera la inversión y cómo se va a medir cuando esté en marcha.
+\end{itemize}
+
+\subsection{3. ``Azure OpenAI o AWS Bedrock, ¿qué recomendarías?''}
+``Depende del cliente. Hago cinco preguntas:''
+\begin{enumerate}
+\item \textbf{Dónde vive ya el cliente:} si trabaja en Microsoft 365, Copilot y Azure encajan mejor. Si su infraestructura está en AWS, Bedrock.
+\item \textbf{Qué datos pasan por el modelo y si pueden salir de su casa o del país (soberanía):} si no pueden, modelos abiertos como Mistral en su propio centro de datos, o una plataforma privada con NVIDIA.
+\item \textbf{Qué modelos necesita:} Bedrock da acceso a modelos de varios proveedores (Anthropic, Meta, Mistral, Amazon). Azure OpenAI se centra en los de OpenAI.
+\item \textbf{Coste:} precio por uso y volumen esperado.
+\item \textbf{Quién lo mantiene después.}
+\end{enumerate}
+\textbf{Cierre honesto:} ``Mi experiencia práctica es en AWS. Azure lo conozco a nivel de criterio, no de proyecto, y es lo primero que reforzaría.'' SCC ofrece las dos nubes, Copilot y ``AI Factories'' privadas, así que esta neutralidad es un argumento a favor.
+
+\subsection{4. ``No tienes experiencia en venta B2B ni en consultoría IT''}
+\begin{itemize}
+\item \textbf{Reconoce:} es verdad, no he cerrado contratos de TI ni respondido a una RFP.
+\item \textbf{Conecta:} llevo cuatro años al otro lado de la mesa, negociando con grandes marcas de electrodomésticos. Sé cómo decide un comprador, qué le hace desconfiar y qué le convence. Y he vendido dentro: para que 90 personas usaran los agentes tuve que convencer equipo por equipo, cada uno con su caso de uso.
+\item \textbf{Encaje con el modelo overlay:} el Account Manager aporta la relación con el cliente. Yo aporto el criterio de negocio y la credibilidad de haberlo construido y medido.
+\item \textbf{Cómo lo cubro:} los primeros meses me apoyaría en los Account Managers para aprender el proceso de RFP y de licitación pública.
+\end{itemize}
+
+\subsection{5. ``¿Por qué quieres dejar Amazon?''}
+Estoy bien en Amazon. Lo que más me ha gustado este año ha sido llevar la IA a equipos que no sabían por dónde empezar. Quiero hacerlo para muchas empresas y sectores, y con un objetivo comercial propio. En Amazon lo hago solo para mi categoría. \textit{Sin críticas a Amazon.}
+
+\subsection{6. ``¿Por qué SCC?''}
+\begin{itemize}
+\item \textbf{Neutral entre tecnologías:} su web ofrece IA en Azure y en AWS, servicios de Copilot y ``AI Factories'' privadas. El puesto pide comparar de forma objetiva, y eso solo es creíble en una empresa que no vende un único fabricante.
+\item \textbf{Demanda real en España:} en marzo de 2026 SCC Spain ganó el contrato del Congreso de los Diputados (2,3 M€), que incluye crear una plataforma de IA (Europa Press, 30/03/2026).
+\item \textbf{Práctica que se está construyendo:} hay un Head of AI y un modelo overlay. Quieres ayudar a construirla y ser responsable de resultados, que es como mejor trabajas.
+\item \textbf{Datos de la empresa:} SCC España tiene más de 200 empleados y 6 oficinas (una en Sevilla). Pertenece a un grupo británico privado con 50 años de historia.
+\end{itemize}
+
+\subsection{7. Salario (fijo + variable)}
+\begin{itemize}
+\item Antes de la entrevista decide un \textbf{fijo mínimo} y un \textbf{total objetivo} (fijo + variable al 100\%). Tu perfil marca 50--60 K€ de fijo mínimo. Si tu fijo actual en Amazon es más alto, usa ese como referencia, y cuenta también las acciones de Amazon (RSU).
+\item Si puedes, deja que den la cifra primero y pregunta cómo se reparte entre fijo y variable y qué parte del variable se cobra de media.
+\end{itemize}
+
+\subsection{8. Si piden una demo}
+Describe un agente (por ejemplo, el informe semanal automático: qué entra, qué hace y qué sale). \textbf{No enseñes pantallas ni datos internos de Amazon.}
+
+\section{Lo que tienes en el papel y te van a preguntar}
+\begin{itemize}
+\item \textbf{9 agentes, unas 90 personas, hasta un 90\% menos de trabajo manual:} ten a mano un ejemplo concreto de antes y después.
+\item \textbf{Ahorro corregido 3 veces:} explica cómo se medía antes y cómo se mide ahora.
+\item \textbf{13,5 M€ (+283\%) y Brand Days 5,4 M€ (+446\%):} cuál fue tu papel personal frente al del equipo.
+\item \textbf{150 M€ de cartera:} es la facturación de los proveedores que gestionas, no tu objetivo de ventas.
+\end{itemize}
+
+\section{Preguntas para hacerles}
+\begin{enumerate}
+\item En el modelo overlay, ¿cómo se reparten con el Account Manager el cliente y el objetivo? ¿El variable cuenta solo la venta de IA que yo origino o también la que ayudo a cerrar?
+\item ¿Qué proyectos de IA estáis vendiendo hoy en España: más infraestructura (plataformas privadas, GPU) o servicios y casos de uso? ¿En qué sectores?
+\item ¿Qué tendría que haber conseguido a los 6 y a los 12 meses para que digáis que ha funcionado?
+\item ¿Cómo es el equipo del Head of AI en España y cuánto os apoyáis en el resto del grupo?
+\item ¿Con qué fabricantes trabajáis más en IA? ¿El catálogo pesa más hacia Microsoft o está equilibrado?
+\item \textit{(Opcional)} Tenéis oficina en Sevilla: ¿el puesto podría tener base allí?
+\end{enumerate}
+
+\section{Fuentes}
+{\small
+\begin{itemize}
+\item Oferta: LinkedIn, 4467711126.
+\item SCC España: \href{https://www.es.scc.com/localizaciones/espana/}{es.scc.com, Localizaciones, España}
+\item Catálogo de IA de SCC (Azure, AWS, Copilot, AI Factories): \href{https://www.scc.com/solutions/data-automation-ai/}{scc.com, Data, Automation \& AI}
+\item Contrato del Congreso: \href{https://www.europapress.es/economia/noticia-scc-spain-renovara-infraestructura-virtualizacion-congreso-diputados-23-millones-20260330113905.html}{Europa Press, 30/03/2026}
+\end{itemize}
+}
+
+\end{document}

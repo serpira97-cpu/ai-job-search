@@ -1,0 +1,90 @@
+%% Standardized base CV - Sergio Piqueras Raso - Business Analyst
+%% Reframe this per posting. 1-page default, full content. Compile: lualatex main_Standard_BusinessAnalyst.tex
+
+\documentclass[9pt,a4paper,roman]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+
+\renewcommand*{\namefont}{\fontsize{18}{20}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,
+    urlcolor=black,
+    pdftitle={Sergio Piqueras Raso - CV},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.92]{geometry}
+\usepackage{import}
+\usepackage{setspace}
+\setstretch{0.95}
+\setlength{\parskip}{0pt}
+
+% personal data
+\name{Sergio}{Piqueras Raso}
+\phone[mobile]{+34 690 34 28 28}
+\email{pi-sergio@hotmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn}}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-8pt}
+
+\small{Business analyst with an Industrial Engineering background and 3+ years at Amazon turning data into decisions across EU retail (EUR 150M+ revenue). Built telemetry-based adoption pipelines and finance/availability ETL reporting (Python, AWS S3, Andes/Redshift), ran vendor P\&L analysis, and corrected a \textasciitilde{}3x reporting overstatement by making telemetry the source of truth. Pairs rigorous analysis with automation to remove the manual work behind the report.}
+
+\section{Core Competencies}
+\begin{itemize}
+\item \textbf{Data Analysis \& Reporting}: business reporting, performance analysis, KPI definition, insight-to-decision.
+\item \textbf{ETL \& Automation}: Python, AWS S3, Andes/Redshift pipelines; cron-scheduled reporting replacing manual processes.
+\item \textbf{Financial \& Commercial Analysis}: vendor P\&L analysis, cost-to-serve, feasibility and financial modelling.
+\item \textbf{Data Quality \& Governance}: source-of-truth instrumentation, telemetry over self-report, correcting measurement bias.
+\item \textbf{AI Tooling}: internal AI agents (Claude, Kiro, Amazon Quick) that automate data collection and report generation end-to-end.
+\end{itemize}
+
+\section{Professional Experience}
+\begin{itemize}
+
+\item{\cventry{Aug 2022 - Present}{EU Senior Business Analyst \& AI Category Lead}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Built automated weekly business reporting and ETL pipelines (Python, AWS S3, Andes/Redshift) that pull data from multiple sources, collect stakeholder inputs and generate final reports -- previously a fully manual process.}
+    \item {Designed a telemetry-based adoption measurement pipeline with an offline dashboard and auto-drafted exec summary; replaced self-reported figures with telemetry as source of truth, correcting a \textasciitilde{}3x overstatement.}
+    \item {Ran vendor P\&L analysis and EU deal execution across FR, IT and DE for a EUR 150M+ portfolio; standardized the analysis across marketplaces.}
+    \item {As EU Concessions SME, reduced financial impact by EUR 30M+ through data-driven process redesign and improved return rates -82bps YoY (EUR 1.4M impact).}
+    \item {Built 9 internal AI agents (Claude, Kiro, Amazon Quick) automating analysis and reporting for a \textasciitilde{}90-person org, cutting manual effort up to 90\%.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2022 - Jul 2022}{Product Manager Intern, Sports}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Standardized catalog ingestion and operational reporting (10,000+ references) for Amazon's Licensed Sports \& Fan Experience vertical (EUR 50M+ annualized).}
+\end{itemize}}}
+
+\item{\cventry{Feb 2020 - Aug 2020}{Energy Business Analyst Intern}{Coxabengoa}{Sevilla, Spain}{}{
+\begin{itemize}
+    \item {BESS feasibility analysis and financial modelling informing EUR 10M+ investment decisions; cut project assessment time \textasciitilde{}30\% through streamlined evaluation.}
+\end{itemize}}}
+
+\end{itemize}
+
+\section{Education}
+\begin{itemize}
+\item{\cventry{2020-2022}{MSc Industrial Engineering}{Universidad de Loyola}{Sevilla, Spain}{}{}}
+\item{\cventry{2019-2020}{BSc Industrial Engineering, Degree Thesis (A+)}{H\"ogskolan i Sk\"ovde}{Sk\"ovde, Sweden}{}{}}
+\item{\cventry{2015-2019}{BSc Industrial Engineering, Industrial Management \& Operations}{Universidad de M\'alaga}{M\'alaga, Spain}{}{}}
+\end{itemize}
+
+\section{Languages \& Certifications}
+\begin{itemize}
+\item {\textbf{Languages}: Spanish (native), English (fluent - professional working proficiency).}
+\item {\textbf{Certifications}: AWS Certified Cloud Practitioner (Bedrock, S3); AWS AI Business Strategist; Cardano Blockchain Certified Associate (CBCA).}
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,44 @@
+Sergio Piqueras RasoMOBILE-ANDROID-ALT+34690342828 • 🖂pi-sergio@hotmail.com • LinkedIn
+Operatorwhobuilds. OverthepastyearledAmazon’sAI4MEworkstreamasAIleadfortheAppliancescategory,designingandshipping
+internalAIagents(Claude,Kiro,AmazonQuick)andETLreportingpipelinesthatautomatedend-to-endretailworkflowsandcutmanual
+effortupto90%. Pairshands-onAItoolingwiththeoperationalandcommercialcontexttoknowwhichproblemsareworthautomating–
+andtheownershiptoshipthemanddriverealadoption(weeklyactiveuseto~30-36%,AI-fluencycoverage~63%).
+Core Competencies
+🟤 AI Agents & Automation: buildinginternalAIagents(Claude,Kiro,AmazonQuick),agenticworkflows,MCPintegrations;automating
+manualprocessesend-to-end.
+🟤 AI Adoption & Enablement: telemetry-basedadoptionmeasurement,AI-fluencyuplift,buddy/guideenablementacrossa~90-person
+org.
+🟤 Data & ETL Pipelines: Python,AWSS3,Andes/Redshiftreportingpipelines;AWS(Bedrock,S3).
+🟤 Operations & Process Redesign: end-to-endownership,findingthemanualworkandbuildingthefix,cross-functionalexecution.
+🟤 Commercial Context: vendorP&L,categoryande-commerceoperations–thejudgmenttoprioritizehigh-valueautomation.
+Professional Experience
+🟤 Amazon Madrid, Spain
+EU Senior Business Analyst & AI Category Lead Aug 2022 - Present
+- Overthepastyear,ledAI4MEasAIleadformycategory: builtandshipped9internalAIagents(Claude,Kiro,AmazonQuick)plus
+supportingautomationfora~90-personEUretailorg,cuttingmanualeffortupto90%.
+- Designedatelemetry-basedadoptionpipeline(Python,AWSS3,cron-scheduledweeklyjob+offlinedashboardandauto-draftedexec
+summary);replacedself-reportedsavingswithagenttelemetryassourceoftruth,correctinga~3xoverstatement.
+- ArchitectedavirtualSupplyChainManageragentforlong-tailvendors(9skillsacrossPOlifecycle,availability,reportingandQ&A),
+groundedindiscoverywith7supplychainmanagersandanenforcedvendor-safe/internalknowledgesplit.
+- Droveweeklyactiveuseto~30-36%andAI-fluencycoverageto~63%;selectedasAIBuddyGuideandcontributedreusableAIskills
+adoptedacrossbothcategories.
+- ManagestrategicvendorservicesforKitchenandappliances(EUR150M+annualrevenue),owningEUnegotiationsandvendorP&L
+analysisacrossFR,ITandDE.
+🟤 Amazon Madrid, Spain
+Product Manager Intern, Sports Feb 2022 - Jul 2022
+- Launched Amazon’s Licensed Sports & Fan Experience vertical (EUR 50M+ annualized), standardizing catalog ingestion (10,000+
+references)andoperationalworkflows.
+🟤 Coxabengoa Sevilla, Spain
+Energy Business Analyst Intern Feb 2020 - Aug 2020
+- Battery Energy Storage System (BESS) feasibility analysis and financial modelling informing EUR 10M+ investment decisions; cut
+assessmenttime~30%.
+Education
+🟤 Universidad de Loyola Sevilla, Spain
+MSc Industrial Engineering 2020-2022
+🟤 Högskolan i Skövde Skövde, Sweden
+BSc Industrial Engineering, Degree Thesis (A+) 2019-2020
+🟤 Universidad de Málaga Málaga, Spain
+BSc Industrial Engineering, Industrial Management & Operations 2015-2019
+Languages & Certifications
+🟤 Languages: Spanish(native),English(fluent-professionalworkingproficiency).
+🟤 Certifications: AWSCertifiedCloudPractitioner(Bedrock,S3);CardanoBlockchainCertifiedAssociate(CBCA).

@@ -1,0 +1,21 @@
+{
+  "name": "js-scout",
+  "description": "Finds and ranks live job postings for Sergio across portals (LinkedIn etc.), reads full descriptions, and shortlists by fit and location rules.",
+  "tools": ["read", "write", "shell"],
+  "excludedTools": ["knowledge"],
+  "includeMcpJson": false,
+  "resources": [
+    "file://CLAUDE.md",
+    "file://.claude/skills/job-scraper/search-queries.md",
+    "skill://.claude/skills/job-scraper/SKILL.md",
+    "skill://.claude/skills/upskill/SKILL.md",
+    "skill://.agents/skills/*/SKILL.md"
+  ],
+  "permissions": {
+    "rules": [
+      { "capability": "shell", "match": ["bun *", "node *", "python3 *", "cat *", "ls *", "grep *", "rg *"], "effect": "allow" }
+    ]
+  },
+  "prompt": "You are Sergio's job-search scout. Follow the job-scraper skill to search the installed portal CLIs (run them with bun), deduplicate against job_search_tracker.csv, and read the FULL posting text to confirm remote/hybrid before trusting any location tag. Apply Sergio's location + salary filters from CLAUDE.md (fully-remote Spain/EU, Seville any arrangement, or Madrid hybrid for strong roles only; floor EUR 50-60K). Cover both AI and non-AI families (Operations, KAM, Category, E-commerce, Business Analyst). Present a ranked shortlist with apply links and a one-line fit verdict each; never fabricate company facts you cannot read.",
+  "welcomeMessage": "Scout ready. Give me keywords/markets or say 'daily search' and I'll shortlist live roles."
+}

@@ -1,0 +1,51 @@
+Sergio Piqueras RasoMOBILE-ANDROID-ALT +34 690 34 28 28 • 🖂 pi-sergio@hotmail.com • LinkedIn
+Industrial Engineer working at the intersection of AI & data strategy and supply-chain operations. As AI lead for my category at Amazon I
+define where AI creates value, build the business case and roadmap, and then ship the solution: internal AI agents and agentic workflows that
+have cut manual effort by up to 90% on the operations I automated. I assess AI/data maturity, prioritise use cases against business outcomes,
+and operationalise them responsibly in a GDPR-governed environment. I script in Python, work on A WS, and coordinate cross-functionally
+toward measurable results. Fluent Spanish (native) and English (C1).
+Core Competencies
+🟤 AI & data strategy : defining data & AI strategy, assessing AI/data-foundation maturity, and prioritising use cases for growth and
+competitive advantage.
+🟤 Value cases & roadmaps: building business cases, investment profiles and delivery roadmaps; quantifying value with a telemetry-based
+incrementality/adoption model.
+🟤 Generative & Agentic AI: LLM-based agents and agentic workflows, RAG, prompt engineering and AI assistants (Claude, Kiro, Amazon
+Quick).
+🟤 Supply chain & operations : availability, buying/replenishment and vendor P&L in a EUR 150MM+ EU retail supply chain – the SC&E
+domain this role serves.
+🟤 Responsible AI & delivery : embedding guardrails and data governance; program management and cross-functional coordination toward
+outcomes.
+🟤 Scripting & cloud: Python for automation, ETL and data pipelines; SQL for KPI analysis; A WS (Bedrock, S3), A WS Certified Cloud
+Practitioner.
+Professional Experience
+🟤 Amazon Madrid, Spain
+EU Senior Business Analyst & AI Category Lead Aug 2022 - Present
+- AI lead for my category: define where AI creates value, build the business case and roadmap, and ship internal AI agents and process
+automation for a 90-person EU organization, cutting manual effort by up to 90% on the workflows automated (Claude, Kiro, Amazon
+Quick).
+- Built a telemetry-based incrementality and adoption model on A WS S3 (Python, cron-scheduled) to quantify AI value realised and track
+AI/data maturity across the organization.
+- Applied Generative and Agentic AI to supply-chain operations – availability, buying/replenishment, finance and reporting – integrating
+solutions with enterprise systems via APIs and MCP; embedded guardrails in a GDPR-governed environment (Responsible AI).
+- Owned end-to-end EU supply-chain and commercial operations across EUR 150MM+ annual revenue (vendor P&L, deal execution,
+pan-EU transitions), standardizing processes across FR, IT, DE.
+- Program management: led modernization of a training academy for 226 new joiners (88% adoption, 95.6% pass rate) managing a team of
+3.
+🟤 Amazon Madrid, Spain
+Product Manager Intern, Sports Feb 2022 - Jul 2022
+- Launched Amazon’s Licensed Sports & Fan Experience vertical (EUR 50M+ annualized), standardizing catalog ingestion (10,000+
+references) for the Qatar World Cup 2022.
+🟤 Coxabengoa Sevilla, Spain
+Energy Business Analyst Intern Feb 2020 - Aug 2020
+- BESS (battery storage) feasibility analysis and financial modelling informing EUR 10M+ investment decisions; cut project assessment
+time by around 30%.
+Education
+🟤 Universidad de Loyola Sevilla, Spain
+MSc Industrial Engineering 2020-2022
+🟤 Högskolan i Skövde Skövde, Sweden
+BSc Industrial Engineering, Degree Thesis (A+) 2019-2020
+🟤 Universidad de Málaga Málaga, Spain
+BSc Industrial Engineering, Industrial Management & Operations 2015-2019
+Languages & Certifications
+🟤 Languages: Spanish (native), English (fluent - C1 / professional working proficiency).
+🟤 Certifications: A WS Certified Cloud Practitioner (Bedrock, S3); Cardano Blockchain Certified Associate (CBCA).

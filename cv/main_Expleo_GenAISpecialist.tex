@@ -1,0 +1,90 @@
+%% CV - Sergio Piqueras Raso - Expleo, GenAI Specialist (100% Remote)
+%% One page, full content. Compile with: lualatex main_Expleo_GenAISpecialist.tex
+
+\documentclass[9pt,a4paper,roman]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+
+\renewcommand*{\namefont}{\fontsize{18}{20}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,
+    urlcolor=black,
+    pdftitle={Sergio Piqueras Raso - CV},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.92]{geometry}
+\usepackage{import}
+\usepackage{setspace}
+\setstretch{0.95}
+\setlength{\parskip}{0pt}
+
+% personal data
+\name{Sergio}{Piqueras Raso}
+\phone[mobile]{+34 690 34 28 28}
+\email{pi-sergio@hotmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn}}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-8pt}
+
+\small{Industrial Engineer who builds and ships generative-AI solutions in production. Over the past year, as AI lead for my category at Amazon, has designed and deployed internal AI agents and agent-based workflows (Claude, Kiro, Amazon Quick) that automate end-to-end processes and cut manual effort up to 90\%. Hands-on with Python, AWS (Bedrock, S3), MCP integrations and agentic frameworks; comfortable taking a use case from design to a working, adopted solution. Open to fully remote work.}
+
+\section{Core Competencies}
+\begin{itemize}
+\item \textbf{Generative AI \& Agent Architectures}: designing and building AI agents and intelligent workflows end-to-end (discovery, prototype, iteration, rollout); tool/MCP integrations and agentic CLI frameworks.
+\item \textbf{Engineering \& Cloud}: Python; AWS (Bedrock, S3); ETL and telemetry pipelines; integration of AI solutions with internal systems and cloud platforms.
+\item \textbf{Solution Design \& Process Optimization}: turning business problems into working GenAI solutions, selecting and parameterizing AI tooling, documentation and validation.
+\item \textbf{Delivery \& Collaboration}: end-to-end ownership, cross-functional coordination across FR, IT and DE; clear communication with technical and business stakeholders.
+\item \textbf{Data \& Analysis}: data analysis, reporting, financial and feasibility modelling.
+\end{itemize}
+
+\section{Professional Experience}
+\begin{itemize}
+
+\item{\cventry{Aug 2022 - Present}{EU Senior Business Analyst \& AI Category Lead}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Over the past year, as AI lead for my category in the AI4Me program, built and shipped internal AI agents (Claude, Kiro, Amazon Quick) and agent-based automation for a ~90-person EU retail org, cutting manual effort up to 90\%.}
+    \item {Built AI agents and intelligent workflows end-to-end using agentic frameworks, tool/MCP integrations (Outlook, Slack, internal tools) and AWS (Bedrock, S3), taking each from design and prototype to a working, adopted solution.}
+    \item {Engineered a telemetry-based adoption pipeline (Python, AWS S3, cron-scheduled weekly job) producing an automated report, offline HTML dashboard and auto-drafted summary; replaced self-reported metrics with agent telemetry as the source of truth (corrected a ~3x overstatement).}
+    \item {Architected a virtual Supply Chain agent for long-tail vendors: 9 skills across the purchase-order lifecycle, availability, reporting and Q\&A, with an enforced safe/internal knowledge split and a phased human-in-the-loop model.}
+    \item {Selected as AI Buddy Guide on measured usage; contributed reusable AI skills adopted across two categories, in parallel with owning EU vendor services (EUR 150M+ revenue).}
+\end{itemize}}}
+
+\item{\cventry{Feb 2022 - Jul 2022}{Product Manager Intern, Sports}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Launched Amazon's Licensed Sports \& Fan Experience vertical (EUR 50M+ annualized), onboarding 5-10 partners and standardizing catalog ingestion (10,000+ references) for the Qatar World Cup 2022.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2020 - Aug 2020}{Energy Business Analyst Intern}{Coxabengoa}{Sevilla, Spain}{}{
+\begin{itemize}
+    \item {Battery Energy Storage System (BESS) feasibility analysis and financial modelling informing EUR 10M+ investment decisions; cut project assessment time by around 30\%.}
+\end{itemize}}}
+
+\end{itemize}
+
+\section{Education}
+\begin{itemize}
+\item{\cventry{2020-2022}{MSc Industrial Engineering}{Universidad de Loyola}{Sevilla, Spain}{}{}}
+\item{\cventry{2019-2020}{BSc Industrial Engineering, Degree Thesis (A+)}{H\"ogskolan i Sk\"ovde}{Sk\"ovde, Sweden}{}{}}
+\item{\cventry{2015-2019}{BSc Industrial Engineering, Industrial Management \& Operations}{Universidad de M\'alaga}{M\'alaga, Spain}{}{}}
+\end{itemize}
+
+\section{Languages \& Certifications}
+\begin{itemize}
+\item {\textbf{Languages}: Spanish (native), English (fluent - professional working proficiency).}
+\item {\textbf{Certifications}: AWS Certified Cloud Practitioner (Bedrock, S3); Cardano Blockchain Certified Associate (CBCA).}
+\end{itemize}
+
+\end{document}

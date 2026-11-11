@@ -1,0 +1,110 @@
+%% AI-SPECIALISED CV - Sergio Piqueras Raso - tech-forward, aggressive AI framing, 1 page, English.
+%% Companion to main_example.tex. Use for AI / automation / GenAI / agent roles.
+%% VISUAL STYLE = Sergio's own: serif TeX Gyre Termes, all black, centred header, left date column,
+%% small-caps section rules. WRITING STYLE = peer-CV (Macciocchi): scope+scale opener, grouped
+%% results sub-bullets, action-verb bullets. Leads hard with AI: agents, skills architecture, ETL
+%% pipelines, LLM orchestration, telemetry-measured adoption. Grounded in CLAUDE.md + AI4Me book
+%% (program framed as "part of / contributed to"; no overclaiming others' named agents).
+%% Compile with: lualatex main_example_AI.tex
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=0.95cm,bottom=0.8cm,left=1.6cm,right=1.6cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{colorlinks=true, urlcolor=black, linkcolor=black}
+
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\titleformat{\section}{\normalsize\bfseries\scshape}{}{0pt}{}[\vspace{-7pt}\rule{\textwidth}{0.6pt}]
+\titlespacing{\section}{0pt}{5pt}{3pt}
+
+\newcommand{\entry}[2]{%
+  \noindent
+  \begin{minipage}[t]{0.125\textwidth}\raggedright\small\textbf{#1}\end{minipage}%
+  \hfill
+  \begin{minipage}[t]{0.855\textwidth}#2\end{minipage}\par\vspace{3pt}}
+
+\newenvironment{tight}{%
+  \begin{list}{\textbullet}{%
+    \setlength{\leftmargin}{1.4em}%
+    \setlength{\itemsep}{1.8pt}%
+    \setlength{\topsep}{2pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\itemindent}{0pt}}}%
+  {\end{list}}
+
+\newenvironment{subtight}{%
+  \begin{list}{$\circ$}{%
+    \setlength{\leftmargin}{1.4em}%
+    \setlength{\itemsep}{1pt}%
+    \setlength{\topsep}{1.5pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\itemindent}{0pt}}}%
+  {\end{list}}
+
+\begin{document}
+
+%% Header
+\begin{center}
+  {\LARGE\bfseries Sergio Piqueras Raso}\\[3pt]
+  {\small AI \& Automation Lead \textbar{} Agent \& GenAI Builder}\\[3pt]
+  {\small +34 690 34 28 28 \quad\textbullet\quad \href{mailto:pi-sergio@hotmail.com}{pi-sergio@hotmail.com} \quad\textbullet\quad \href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn Profile} \quad\textbullet\quad Madrid, Spain}
+\end{center}
+
+\vspace{2pt}
+{\small Applied-AI builder shipping production GenAI agents and data pipelines. Built and deployed \textbf{9 AI agents} and ETL/retrieval pipelines (Claude, Kiro, Amazon Quick, AWS Bedrock \& S3) that automate retail operations — up to \textbf{90\%} manual-effort reduction. Core contributor to the 65-builder program that made Amazon EU Kitchen an AI-native retail category.\par}
+
+\section*{Experience}
+
+\entry{Aug 2022 - Present}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{EU Senior Business Analyst \& AI Category Lead}
+\begin{tight}
+  \item \textbf{Built and deployed 9 production AI agents} automating end-to-end retail workflows (reporting, data analysis, execution), cutting manual effort by up to \textbf{90\%}; engineered LLM-powered ETL/retrieval pipelines on \textbf{AWS Bedrock \& S3} that pull from multiple data sources, orchestrate stakeholder inputs, and auto-generate finance and availability reports.
+  \item Core contributor to the \textbf{AI4Me program} — a 65-builder team across 5 EU marketplaces that stood up the first AI-native retail category in $\sim$5 months on Amazon's AIM agent platform.
+  \begin{subtight}
+    \item Shipped specialised agents + reusable \textbf{skills} (modular, any-agent-loadable capabilities) into a shared, versioned package installable via a single command; hardened availability-agent (Sauron) reporting \& vendor workflows.
+    \item \textbf{Telemetry-measured adoption grew 18\% → 72\%} of 65 builders (trailing-14-day active) in 5 months; weekly automated reporting replaced previously-manual, hour-long processes.
+  \end{subtight}
+  \item Owned the AI workstream end-to-end: use-case discovery, agent design, prompt engineering, rollout and adoption — turning operational pain points into shipped automation.
+  \item Managed a \textbf{€150M+} vendor portfolio in Kitchen \& Appliances across 5 EU markets, applying the same data/automation toolkit to grow the book \textbf{+283\% YoY} (to €13.5M) and cut cost-to-serve by \textbf{€30M+}.
+  \item Modernised the Brand Specialist Academy (team of 3; 226 new joiners, 88\% adoption, 95.6\% pass rate), embedding AI tooling into onboarding.
+\end{tight}}
+
+\entry{Feb 2022 - Jul 2022}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{Product Manager Intern, Sports}
+\begin{tight}
+  \item Launched the Licensed Sports \& Fan Experience vertical (\textbf{€50M+} annualised), automating catalog ingestion of 10,000+ references for the Qatar 2022 World Cup.
+\end{tight}}
+
+\entry{Feb 2020 - Aug 2020}{%
+\textbf{Coxabengoa}\hfill\textbf{Seville, Spain}\\
+\textit{Energy Business Analyst}
+\begin{tight}
+  \item Informed \textbf{€10M+} investment decisions on battery-storage (BESS) and renewables via feasibility analysis and financial modelling, cutting assessment time by $\sim$30\%.
+\end{tight}}
+
+\section*{Education}
+
+\entry{2020 - 2022}{%
+\textbf{Universidad de Loyola}\hfill\textbf{Seville, Spain}\\
+\textit{MSc Industrial Engineering} \textemdash{} thesis: techno-economic modelling of a PV + storage EV-charging station (NPV €104--143k, IRR 15--16\%).}
+
+\entry{2015 - 2020}{%
+\textbf{Universidad de M\'alaga / H\"ogskolan i Sk\"ovde}\hfill\textbf{Spain / Sweden}\\
+\textit{BSc Industrial Engineering} \textemdash{} Major in Industrial Management \& Operations; Degree Thesis A+ (Sweden).}
+
+\section*{Technical Skills \& Certifications}
+
+{\setlength{\leftskip}{0.145\textwidth}%
+\textbf{AI \& automation:} GenAI agent design \& deployment; agentic / LLM-orchestrated workflows; prompt engineering; reusable skills architecture; ETL \& retrieval pipelines; workflow automation; telemetry-driven adoption \& agent evaluation.\par\vspace{3pt}
+\textbf{Stack \& tools:} Claude / Claude Code, Kiro, Amazon Quick; AWS (Bedrock, S3); Andes data platform; SQL; Excel \& PowerPoint; data analysis, reporting \& financial modelling.\par\vspace{3pt}
+\textbf{Certifications:} AWS Certified Cloud Practitioner; \textbf{AWS AI Business Strategist} (2026); Cardano Blockchain Certified Associate (CBCA).\par\vspace{3pt}
+\textbf{Languages:} Spanish (native), English (fluent -- professional working proficiency).\par}
+
+\end{document}

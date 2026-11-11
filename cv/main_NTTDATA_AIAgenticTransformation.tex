@@ -1,0 +1,90 @@
+%% CV - Sergio Piqueras Raso - NTT DATA, AI & Agentic Transformation Manager
+%% One page, full content. Compile with: lualatex main_NTTDATA_AIAgenticTransformation.tex
+
+\documentclass[9pt,a4paper,roman]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+
+\renewcommand*{\namefont}{\fontsize{18}{20}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,
+    urlcolor=black,
+    pdftitle={Sergio Piqueras Raso - CV},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.92]{geometry}
+\usepackage{import}
+\usepackage{setspace}
+\setstretch{0.95}
+\setlength{\parskip}{0pt}
+
+% personal data
+\name{Sergio}{Piqueras Raso}
+\phone[mobile]{+34 690 34 28 28}
+\email{pi-sergio@hotmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn}}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-8pt}
+
+\small{Industrial Engineer leading AI and agentic transformation in a large retail organization. Over the past year, as AI lead for my category at Amazon, has moved AI beyond isolated pilots into a real operating model, designing agent-based workflows where people, data and AI agents work together, and cutting manual effort up to 90\%. Turns business challenges into prioritized use cases, roadmaps and measurable impact, with commercial ownership across EU markets (EUR 150M+ revenue).}
+
+\section{Core Competencies}
+\begin{itemize}
+\item \textbf{AI \& Agentic Transformation}: moving organizations from AI pilots to a scaled operating model; designing agentic workflows and adoption/governance mechanisms.
+\item \textbf{Use-Case Prioritization \& Roadmaps}: identifying high-impact opportunities across operations, reporting, analysis and customer/vendor workflows and turning them into roadmaps and industrialized solutions.
+\item \textbf{Retail \& Consumer Goods}: EU vendor services, category management, P\&L and e-commerce/marketplace operations.
+\item \textbf{GenAI \& Data}: generative AI, LLMs and intelligent automation (Claude, Kiro, Amazon Quick); Python, AWS (Bedrock, S3), ETL/telemetry pipelines, MCP integrations.
+\item \textbf{Delivery \& Stakeholders}: end-to-end program ownership, cross-functional leadership (FR, IT, DE), impact measurement and clear communication with senior stakeholders.
+\end{itemize}
+
+\section{Professional Experience}
+\begin{itemize}
+
+\item{\cventry{Aug 2022 - Present}{EU Senior Business Analyst \& AI Category Lead}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Over the past year, as AI lead for my category in the AI4Me program, led AI and agentic transformation for a ~90-person EU retail org, shipping internal AI agents (Claude, Kiro, Amazon Quick) and moving from isolated pilots to scaled, adopted solutions that cut manual effort up to 90\%.}
+    \item {Identified and prioritized high-impact use cases across reporting, analysis and operations, and designed operating models where people, data and AI agents collaborate, backed by reusable playbooks and skills adopted across two categories.}
+    \item {Defined adoption metrics and tracking: a telemetry-based pipeline (Python, AWS S3, weekly job) with an automated report and dashboard that connects AI rollout to tangible outcomes; drove weekly active use to ~30-36\% and AI-fluency coverage to ~63\%.}
+    \item {Architected a virtual Supply Chain agent for long-tail vendors: 9 skills across the purchase-order lifecycle, availability, reporting and Q\&A, with an enforced safe/internal knowledge split and a phased human-in-the-loop governance model.}
+    \item {In parallel, owned EU vendor services (EUR 150M+ revenue), negotiations and P\&L, growing a managed vendor portfolio +283\% YoY, with cross-functional coordination across FR, IT and DE.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2022 - Jul 2022}{Product Manager Intern, Sports}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Launched Amazon's Licensed Sports \& Fan Experience vertical (EUR 50M+ annualized), onboarding 5-10 partners and standardizing catalog ingestion (10,000+ references) for the Qatar World Cup 2022.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2020 - Aug 2020}{Energy Business Analyst Intern}{Coxabengoa}{Sevilla, Spain}{}{
+\begin{itemize}
+    \item {Battery Energy Storage System (BESS) feasibility analysis and financial modelling informing EUR 10M+ investment decisions; cut project assessment time by around 30\%.}
+\end{itemize}}}
+
+\end{itemize}
+
+\section{Education}
+\begin{itemize}
+\item{\cventry{2020-2022}{MSc Industrial Engineering}{Universidad de Loyola}{Sevilla, Spain}{}{}}
+\item{\cventry{2019-2020}{BSc Industrial Engineering, Degree Thesis (A+)}{H\"ogskolan i Sk\"ovde}{Sk\"ovde, Sweden}{}{}}
+\item{\cventry{2015-2019}{BSc Industrial Engineering, Industrial Management \& Operations}{Universidad de M\'alaga}{M\'alaga, Spain}{}{}}
+\end{itemize}
+
+\section{Languages \& Certifications}
+\begin{itemize}
+\item {\textbf{Languages}: Spanish (native), English (fluent - professional working proficiency).}
+\item {\textbf{Certifications}: AWS Certified Cloud Practitioner (Bedrock, S3); Cardano Blockchain Certified Associate (CBCA).}
+\end{itemize}
+
+\end{document}

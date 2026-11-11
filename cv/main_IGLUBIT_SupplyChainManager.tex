@@ -1,0 +1,94 @@
+%% CV - Sergio Piqueras Raso - IGLUBIT, Supply Chain & Logistics Manager
+%% One page, FULL content (no bullets cut) - fit via 9pt + compressed spacing.
+%% Compile with: lualatex main_IGLUBIT_SupplyChainManager.tex
+
+\documentclass[9pt,a4paper,roman]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+
+\renewcommand*{\namefont}{\fontsize{18}{20}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,
+    urlcolor=black,
+    pdftitle={Sergio Piqueras Raso - CV},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.92]{geometry}
+\usepackage{import}
+\usepackage{setspace}
+\setstretch{0.95}
+% Tighten moderncv's list spacing so full content fits one page without cutting bullets.
+\setlength{\parskip}{0pt}
+
+% personal data
+\name{Sergio}{Piqueras Raso}
+\phone[mobile]{+34 690 34 28 28}
+\email{pi-sergio@hotmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn}}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-8pt}
+
+\small{Industrial Engineer with 5 years across supply, supplier management, and commercial operations for consumer goods at Amazon (EUR 150M+ revenue). Owns supplier negotiation, product availability and stock reporting, cost-to-serve optimization, and cross-functional process improvement across EU markets. Combines strong analytical and negotiation skills with hands-on automation of planning and reporting workflows. Fluent Spanish and English.}
+
+\section{Core Competencies}
+\begin{itemize}
+\item \textbf{Supply Chain \& Availability}: safeguarding product availability, stock and inventory reporting, demand-supply coordination, and KPI monitoring.
+\item \textbf{Supplier Management \& Negotiation}: value-based negotiation, sourcing, supplier onboarding, and contractual conditions across EU markets.
+\item \textbf{Process Improvement \& Cost Reduction}: logistics and operational process redesign, cost-to-serve optimization, and P\&L analysis.
+\item \textbf{Consumer Goods \& Cross-functional Coordination}: Kitchen, Major \& Small appliances; aligning commercial, operations and planning teams to shared targets.
+\item \textbf{Engineering \& Analysis}: Industrial Engineering (MSc); data analysis, financial modelling, advanced Excel; workflow automation (Claude, Kiro, Amazon Quick).
+\end{itemize}
+
+\section{Professional Experience}
+\begin{itemize}
+
+\item{\cventry{Aug 2022 - Present}{EU Senior Business Analyst \& AI Category Lead}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Own supply and strategic supplier services for Kitchen, Major \& Small appliances, managing EUR 150M+ in annual revenue across EU markets.}
+    \item {Lead end-to-end supplier negotiations: value-based deal execution, P\&L analysis, and contractual conditions; standardized the sourcing and negotiation process across EU markets.}
+    \item {Coordinated cross-functional stakeholders (commercial, operations, planning) to onboard 200+ products, growing a managed portfolio to EUR 13.5M revenue (+283\% YoY) with full compliance and catalog integrity.}
+    \item {Built availability and finance reporting pipelines (ETL) that monitor stock levels and supply KPIs, reducing manual reporting effort by up to 90\% (Claude, Kiro, Amazon Quick).}
+    \item {As Concessions SME, led cost-reduction initiatives that reduced cost-to-serve by EUR 30M+ through process redesign; improved return rates -82bps YoY (EUR 1.4M impact).}
+\end{itemize}}}
+
+\item{\cventry{Feb 2022 - Jul 2022}{Product Manager Intern, Sports}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Led operational setup of a new commercial vertical (EUR 50M+ annualized), onboarding 5-10 partners and coordinating cross-functional go-to-market.}
+    \item {Standardized catalog and supply workflows (10,000+ references) supporting a peak-event launch during the Qatar World Cup 2022.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2020 - Aug 2020}{Energy Business Analyst Intern}{Coxabengoa}{Sevilla, Spain}{}{
+\begin{itemize}
+    \item {Supported Battery Energy Storage System (BESS) project development through feasibility analysis and financial modelling, informing EUR 10M+ investment decisions.}
+    \item {Optimized project strategies and cut assessment time by around 30\% through cross-functional coordination with engineering, commercial and regulatory teams.}
+\end{itemize}}}
+
+\end{itemize}
+
+\section{Education}
+\begin{itemize}
+\item{\cventry{2020-2022}{MSc Industrial Engineering}{Universidad de Loyola}{Sevilla, Spain}{}{}}
+\item{\cventry{2019-2020}{BSc Industrial Engineering, Degree Thesis (A+)}{H\"ogskolan i Sk\"ovde}{Sk\"ovde, Sweden}{}{}}
+\item{\cventry{2015-2019}{BSc Industrial Engineering, Industrial Management \& Operations}{Universidad de M\'alaga}{M\'alaga, Spain}{}{}}
+\end{itemize}
+
+\section{Languages \& Certifications}
+\begin{itemize}
+\item {\textbf{Languages}: Spanish (native), English (fluent - professional working proficiency).}
+\item {\textbf{Certifications}: AWS Certified Cloud Practitioner (Bedrock, S3); Cardano Blockchain Certified Associate (CBCA).}
+\end{itemize}
+
+\end{document}

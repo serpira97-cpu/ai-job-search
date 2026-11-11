@@ -1,0 +1,40 @@
+Sergio Piqueras RasoMOBILE-ANDROID-ALT+34690342828 • 🖂pi-sergio@hotmail.com • LinkedIn
+Product-mindedoperatorwithAmazonexperiencetakingproductsfromdiscoverytolaunch. SetuptheLicensedSports&FanExperience
+vertical(EUR50M+annualized)and,asAIleadfortheAppliancescategory,definedandshipped9internalAIproducts(Claude,Kiro,
+Amazon Quick) adopted across a ~90-person org, cutting manual effort up to 90%. Owns the full cycle: user discovery, roadmap and
+prioritization,build,andmeasuredadoption–groundingdecisionsintelemetryratherthanopinion.
+Core Competencies
+🟤 Product Discovery & Roadmap: user/stakeholderdiscovery,problemframing,prioritization,roadmapownership.
+🟤 Build & Ship: AIproductsandautomation(Claude,Kiro,AmazonQuick),ETLandreportingfeatures;fromprototypetoadoptedtool.
+🟤 Adoption & Metrics: telemetry-basedsuccessmeasurement,drivingactiveuseandretention,source-of-truthinstrumentation.
+🟤 Cross-functional Leadership: aligningstakeholdersacrossFR,ITandDE;managingdeliveryend-to-end.
+🟤 Commercial Judgment: vendorP&L,categoryande-commercecontexttoprioritizewhatmatters.
+Professional Experience
+🟤 Amazon Madrid, Spain
+EU Senior Business Analyst & AI Category Lead Aug 2022 - Present
+- AsAIleadformycategory,definedandshipped9internalAIproducts(Claude,Kiro,AmazonQuick)fora~90-personEUretailorg,
+runningdiscovery,roadmap,buildandrollout;cutmanualeffortupto90%.
+- Ran product discovery with 7 supply chain managers to scope a virtual Supply Chain Manager agent (9 skills across PO lifecycle,
+availability,reportingandQ&A)withaphasedhuman-in-the-loopmodel.
+- Instrumented adoption with a telemetry pipeline (Python, AWS S3) and offline dashboard; made agent telemetry the source of truth
+(correcteda~3xoverstatement)anddroveweeklyactiveuseto~30-36%.
+- ManagestrategicvendorservicesforKitchenandappliances(EUR150M+revenue);ownedEUnegotiationsandvendorP&Lanalysis
+acrossFR,ITandDE.
+- ModernizedtheBrandSpecialistAcademy,managingateamof3for226newjoiners(88%adoption,95.6%certificationpassrate).
+🟤 Amazon Madrid, Spain
+Product Manager Intern, Sports Feb 2022 - Jul 2022
+- LedoperationalsetupofAmazon’sLicensedSports&FanExperiencevertical(EUR50M+annualized),onboarding5-10partnersand
+standardizingcatalogingestion(10,000+references)fortheFanZonelaunchduringtheQatarWorldCup2022.
+🟤 Coxabengoa Sevilla, Spain
+Energy Business Analyst Intern Feb 2020 - Aug 2020
+- BESSfeasibilityanalysisandfinancialmodellinginformingEUR10M+investmentdecisions;cutprojectassessmenttime~30%.
+Education
+🟤 Universidad de Loyola Sevilla, Spain
+MSc Industrial Engineering 2020-2022
+🟤 Högskolan i Skövde Skövde, Sweden
+BSc Industrial Engineering, Degree Thesis (A+) 2019-2020
+🟤 Universidad de Málaga Málaga, Spain
+BSc Industrial Engineering, Industrial Management & Operations 2015-2019
+Languages & Certifications
+🟤 Languages: Spanish(native),English(fluent-professionalworkingproficiency).
+🟤 Certifications: AWSCertifiedCloudPractitioner(Bedrock,S3);CardanoBlockchainCertifiedAssociate(CBCA).

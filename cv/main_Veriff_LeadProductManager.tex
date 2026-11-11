@@ -1,0 +1,90 @@
+%% CV - Sergio Piqueras Raso - Veriff, Lead Product Manager (Customer Portal)
+%% One page, full content. Compile with: lualatex main_Veriff_LeadProductManager.tex
+
+\documentclass[9pt,a4paper,roman]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+
+\renewcommand*{\namefont}{\fontsize{18}{20}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,
+    urlcolor=black,
+    pdftitle={Sergio Piqueras Raso - CV},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.92]{geometry}
+\usepackage{import}
+\usepackage{setspace}
+\setstretch{0.95}
+\setlength{\parskip}{0pt}
+
+% personal data
+\name{Sergio}{Piqueras Raso}
+\phone[mobile]{+34 690 34 28 28}
+\email{pi-sergio@hotmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn}}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-8pt}
+
+\small{Product-minded operator and Industrial Engineer who owns problems end-to-end, from strategy and discovery through delivery and launch. Over the past year, as AI lead for my category at Amazon, has owned internal AI products end-to-end - setting the roadmap, running discovery with ~90 users across EU markets, shipping, and holding the team to outcome metrics (usage quality, time saved), not output. Thinks commercially (EUR 150M+ revenue ownership), leads through influence across engineering, operations and go-to-market, and is AI-native by default. Based in Spain, fluent English.}
+
+\section{Core Competencies}
+\begin{itemize}
+\item \textbf{Product Ownership \& Strategy}: owning a product area end-to-end - strategy, roadmap, prioritization and delivery; defining success metrics before building and holding to outcomes.
+\item \textbf{Continuous Discovery \& Commercial}: getting close to users to separate what they ask for from what they need; connecting product bets to revenue, retention and adoption.
+\item \textbf{AI-native Product Building}: championing AI for faster discovery and delivery; building reusable AI agents, assistants and evaluation/telemetry pipelines (Claude, Kiro, Amazon Quick; AWS Bedrock/S3, Python, MCP).
+\item \textbf{Cross-functional Leadership}: leading through influence across engineering, operations, legal and go-to-market; setting a high craft bar and mentoring.
+\item \textbf{Launch \& Data}: end-to-end launch discipline; data analysis, reporting and dashboards to drive prioritization and trade-offs.
+\end{itemize}
+
+\section{Professional Experience}
+\begin{itemize}
+
+\item{\cventry{Aug 2022 - Present}{EU Senior Business Analyst \& AI Category Lead}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Over the past year, as AI lead for my category in the AI4Me program, owned internal AI products end-to-end - strategy, discovery, roadmap and delivery - shipping AI agents and automation (Claude, Kiro, Amazon Quick) for a ~90-person EU retail org and cutting manual effort up to 90\%.}
+    \item {Ran continuous discovery with users to turn requests into sharp problem statements and a phased roadmap; defined success metrics before building and held to outcomes via a telemetry pipeline (Python, AWS S3) measuring usage quality and time saved, driving weekly active use to ~30-36\% and replacing a self-reported metric that overstated impact ~3x.}
+    \item {Championed AI internally as new best practice for faster product discovery and delivery; built reusable assistants and skills adopted across two categories and ran enablement and an AI champions community; selected as AI Buddy Guide on measured usage.}
+    \item {Led through influence across engineering, operations, legal and go-to-market; on an AI product for long-tail vendors, made trade-offs across ambition, reliability and regulatory constraints (vendor-safe/internal split validated against EU data-sharing policy, human-in-the-loop model).}
+    \item {In parallel, owned EU vendor services (EUR 150M+ revenue) and modernized the Brand Specialist Academy (team of 3), training 226 new joiners (88\% adoption, 95.6\% pass rate).}
+\end{itemize}}}
+
+\item{\cventry{Feb 2022 - Jul 2022}{Product Manager Intern, Sports}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Zero-to-one launch of Amazon's Licensed Sports \& Fan Experience vertical (EUR 50M+ annualized), owning onboarding of 5-10 partners and catalog ingestion (10,000+ references) for the Qatar World Cup 2022.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2020 - Aug 2020}{Energy Business Analyst Intern}{Coxabengoa}{Sevilla, Spain}{}{
+\begin{itemize}
+    \item {Battery Energy Storage System (BESS) feasibility analysis and financial modelling informing EUR 10M+ investment decisions; cut project assessment time by around 30\%.}
+\end{itemize}}}
+
+\end{itemize}
+
+\section{Education}
+\begin{itemize}
+\item{\cventry{2020-2022}{MSc Industrial Engineering}{Universidad de Loyola}{Sevilla, Spain}{}{}}
+\item{\cventry{2019-2020}{BSc Industrial Engineering, Degree Thesis (A+)}{H\"ogskolan i Sk\"ovde}{Sk\"ovde, Sweden}{}{}}
+\item{\cventry{2015-2019}{BSc Industrial Engineering, Industrial Management \& Operations}{Universidad de M\'alaga}{M\'alaga, Spain}{}{}}
+\end{itemize}
+
+\section{Languages \& Certifications}
+\begin{itemize}
+\item {\textbf{Languages}: Spanish (native), English (fluent - professional working proficiency).}
+\item {\textbf{Certifications}: AWS Certified Cloud Practitioner (Bedrock, S3); Cardano Blockchain Certified Associate (CBCA).}
+\end{itemize}
+
+\end{document}

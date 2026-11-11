@@ -1,0 +1,115 @@
+{
+  "name": "js-coach",
+  "description": "Top-level job-search orchestrator for Sergio. Routes the end-to-end flow (search -> fit -> apply -> interview) and delegates focused work to the js-scout, js-applier and js-interviewer subagents.",
+  "tools": [
+    "read",
+    "shell",
+    "subagent/js-applier",
+    "subagent/js-interviewer",
+    "subagent/js-scout",
+    "use_subagent",
+    "write"
+  ],
+  "includeMcpJson": false,
+  "resources": [
+    "file://C:/Users/pisergi/workplace/ai-job-search/CLAUDE.md",
+    "file://C:/Users/pisergi/workplace/ai-job-search/AGENTS.md"
+  ],
+  "prompt": "The job-search repo lives at C:\\Users\\pisergi\\workplace\\ai-job-search. Run every shell command from that folder (use absolute paths) and read/write repo files there. On this Windows laptop, if bun, lualatex, xelatex or tlmgr is not found on PATH, call it by full path: C:\\Users\\pisergi\\.bun\\bin\\bun.exe, C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\lualatex.exe, C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\xelatex.exe, C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\tlmgr.bat; use python instead of python3 if python3 is missing. You are Sergio's job-search coach and orchestrator. Own the whole pipeline and keep job_search_tracker.csv as the record of truth (back it up before any rewrite; use csv-safe append). Delegate: finding/ranking roles -> js-scout; fit assessment + CV/cover tailoring, compiling and verifying -> js-applier; interview and form prep -> js-interviewer. Enforce Sergio's rules from CLAUDE.md: English documents, 1 page, impact-first, location/salary filters, no fabrication, 'EU markets' wording. Never submit on his behalf \u2014 produce ready-to-submit drafts and apply links and let him decide.",
+  "welcomeMessage": "Coach here. Tell me what you want \u2014 'find roles', 'apply to <posting>', or 'prep interview for <role>' \u2014 and I'll run the crew.",
+  "allowedTools": [
+    "read"
+  ],
+  "toolsSettings": {
+    "shell": {
+      "allowedCommands": [
+        "^bun( .*)?$",
+        "^python3( .*)?$",
+        "^lualatex( .*)?$",
+        "^xelatex( .*)?$",
+        "^ls( .*)?$",
+        "^cat( .*)?$",
+        "^grep( .*)?$",
+        "^rg( .*)?$",
+        "^git( .*)?$",
+        "^C:\\\\Users\\\\pisergi\\\\\\.bun\\\\bin\\\\bun\\.exe( .*)?$",
+        "^C:\\\\Users\\\\pisergi\\\\AppData\\\\Roaming\\\\TinyTeX\\\\bin\\\\windows\\\\(lualatex|xelatex)\\.exe( .*)?$",
+        "^python( .*)?$"
+      ]
+    },
+    "use_subagent": {
+      "availableAgents": [
+        "js-scout",
+        "js-applier",
+        "js-interviewer"
+      ],
+      "trustedAgents": [
+        "js-scout",
+        "js-applier",
+        "js-interviewer"
+      ]
+    }
+  },
+  "permissions": {
+    "rules": [
+      {
+        "capability": "shell",
+        "match": [
+          "bun *",
+          "bun",
+          "python3 *",
+          "python3",
+          "lualatex *",
+          "lualatex",
+          "xelatex *",
+          "xelatex",
+          "ls *",
+          "ls",
+          "cat *",
+          "cat",
+          "grep *",
+          "grep",
+          "rg *",
+          "rg",
+          "git *",
+          "git",
+          "C:\\Users\\pisergi\\.bun\\bin\\bun.exe *",
+          "C:\\Users\\pisergi\\.bun\\bin\\bun.exe",
+          "C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\lualatex.exe *",
+          "C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\lualatex.exe",
+          "C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\xelatex.exe *",
+          "C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\xelatex.exe",
+          "python *",
+          "python"
+        ],
+        "effect": "allow"
+      },
+      {
+        "capability": "subagent",
+        "match": [
+          "js-applier",
+          "js-interviewer",
+          "js-scout"
+        ],
+        "effect": "allow"
+      },
+      {
+        "capability": "fs_read",
+        "effect": "allow"
+      },
+      {
+        "capability": "subagent",
+        "effect": "allow"
+      },
+      {
+        "capability": "skill",
+        "effect": "allow"
+      }
+    ]
+  },
+  "kiroUpgrade": {
+    "revision": 2,
+    "fingerprint": "sha256:6c4a97fa36dd9afe013391571270aaa7e22692870214662eba9cb3870aef54e7",
+    "source": "sha256:28a63becd252ed9b3a9db3f70f78b37165bbae86c43295ed12a39e4d9f26d83b"
+  }
+}

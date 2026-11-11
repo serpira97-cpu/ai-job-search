@@ -1,0 +1,55 @@
+Sergio Piqueras RasoMOBILE-ANDROID-ALT +34 690 34 28 28 • 🖂 pi-sergio@hotmail.com • LinkedIn
+Profesional de operaciones y negocio con formación en Ingeniería Industrial que ha liderado la adopción de IA en Amazon durante el último
+año. Como responsable de IA de mi categoría en el programa AI4ME, defino y ejecuto la estrategia de adopción de IA de mi área: identifico
+casos de uso de alto valor y los llevo desde el descubrimiento hasta el piloto y el escalado, impulsando el uso práctico de IA generativa,
+enterprise copilots y agentes. He construido 9 agentes de IA (Claude, Kiro, Amazon Quick) que rediseñan flujos de trabajo de extremo
+a extremo y reducen el esfuerzo manual hasta un 90%. Lidero la gestión del cambio y la capacitación (AI literacy), defino métricas de
+adopción/impacto basadas en telemetría y alineo a stakeholders sénior de distintas áreas y geografías de la UE (más de 150M€ de ingresos),
+con el inglés como idioma de trabajo.
+Competencias Clave
+🟤 Estrategia y adopción de IA a escala : definir visión, roadmap plurianual y prioridades; identificar y priorizar casos de uso de alto
+valor e impulsar la adopción práctica de IA generativa, enterprise copilots y agentes (Claude, Kiro, Amazon Quick); llevar iniciativas del
+descubrimiento al piloto y al escalado.
+🟤 Gestión del cambio y capacitación : liderar transformación cultural, programas de formación y AI literacy, y comunidades internas de
+práctica; alinear a stakeholders sin autoridad jerárquica directa.
+🟤 Uso responsable de la IA: promover estándares, gobierno y uso ético y seguro de la IA; comprender y explicar posibilidades, limitaciones
+y riesgos técnicos y no técnicos a perfiles técnicos y de negocio.
+🟤 Datos y toma de decisiones : análisis, visualización e interpretación de datos (BI/analytics) para orientar decisiones; medición de
+adopción/impacto basada en telemetría. Stack: Python, A WS S3, Andes/Redshift, integraciones MCP, frameworks agénticos.
+🟤 Interlocución con Dirección: influir, generar consenso y conseguir compromiso con perfiles ejecutivos; ejecución transversal en entornos
+internacionales y multiculturales.
+Experiencia Profesional
+🟤 Amazon Madrid, España
+Analista Sénior de Negocio y Responsable de IA de Categoría (EU) Ago 2022 - Actualidad
+- Durante el último año, como responsable de IA de mi categoría en el programa AI4ME, definí y ejecuté la estrategia de adopción: construí
+y desplegué 9 agentes de IA (Claude, Kiro, Amazon Quick) y automatización de apoyo para una organización de retail de 90 personas en
+la UE, reduciendo el esfuerzo manual hasta un 90%; llevé las iniciativas desde el descubrimiento hasta el piloto y el escalado.
+- Creé flujos de trabajo automatizados para el reporting semanal de negocio y construí herramientas basadas en IA que ejecutan de extremo a
+extremo el proceso antes manual: extracción de datos de múltiples fuentes, solicitud y recopilación de inputs de stakeholders y generación
+de los informes finales.
+- Diseñé un pipeline de adopción/impacto basado en telemetría (Python, A WS S3, programado por cron) con informe entre categorías,
+dashboard y resumen ejecutivo autogenerado; sustituí el ahorro autoreportado por la telemetría de los agentes como fuente de verdad
+(corrigiendo una sobreestimación de 3x), impulsando el uso activo semanal al 30-36% y la fluidez en IA al 63%.
+- Impulsé la capacitación y la gestión del cambio (AI literacy, playbooks reutilizables y separación reforzada de conocimiento seguro-para-
+proveedor/interno bajo política de datos de la UE) con un modelo por fases y humano en el bucle; un agente fue seleccionado como AI
+Buddy Guide por uso medido.
+- En paralelo, responsable de los servicios a proveedores en la UE (más de 150M€ de ingresos), negociaciones y P&L en mercados de la
+UE, haciendo crecer una cartera gestionada +283% interanual.
+🟤 Amazon Madrid, España
+Becario de Product Manager, Deportes Feb 2022 - Jul 2022
+- Lancé el vertical de Licensed Sports & Fan Experience de Amazon (más de 50M€ anualizados), incorporando 5-10 partners y es-
+tandarizando la ingesta de catálogo (más de 10.000 referencias) para el Mundial de Qatar 2022.
+🟤 Coxabengoa Sevilla, España
+Becario de Analista de Negocio en Energía Feb 2020 - Ago 2020
+- Análisis de viabilidad y modelización financiera de sistemas de almacenamiento de energía en baterías (BESS) que fundamentaron
+decisiones de inversión de más de 10M€; reduje el tiempo de evaluación de proyectos en torno a un 30%.
+Educación
+🟤 Universidad de Loyola Sevilla, España
+Máster en Ingeniería Industrial 2020-2022
+🟤 Högskolan i Skövde Skövde, Suecia
+Grado en Ingeniería Industrial, Trabajo Fin de Grado (A+) 2019-2020
+🟤 Universidad de Málaga Málaga, España
+Grado en Ingeniería Industrial, Gestión Industrial y Operaciones 2015-2019
+Idiomas y Certificaciones
+🟤 Idiomas: Español (nativo), Inglés (fluido - C1 / competencia profesional).
+🟤 Certificaciones: A WS Certified Cloud Practitioner (Bedrock, S3); Cardano Blockchain Certified Associate (CBCA).

@@ -1,0 +1,91 @@
+%% CV - Sergio Piqueras Raso - Make (Celonis), Head of AI Transformation
+%% One page, full content. Compile with: lualatex main_Make_HeadOfAITransformation.tex
+
+\documentclass[9pt,a4paper,roman]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+
+\renewcommand*{\namefont}{\fontsize{18}{20}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,
+    urlcolor=black,
+    pdftitle={Sergio Piqueras Raso - CV},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.92]{geometry}
+\usepackage{import}
+\usepackage{setspace}
+\setstretch{0.95}
+\setlength{\parskip}{0pt}
+
+% personal data
+\name{Sergio}{Piqueras Raso}
+\phone[mobile]{+34 690 34 28 28}
+\email{pi-sergio@hotmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn}}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-8pt}
+
+\small{Industrial Engineer and business analyst who owns internal AI transformation end to end: taking AI from isolated pilots to company-wide adoption with measurable impact on core business metrics. As AI lead for my category at a large retail organization, I have built and scaled an internal AI program - roadmap, tooling, agents, adoption and governance - reaching near-universal use in my teams. I pair a hands-on builder's grasp of the AI ecosystem with the operational discipline to run a change program across many stakeholders, and I keep clear on what should stay human.}
+
+\section{Core Competencies}
+\begin{itemize}
+\item \textbf{Own AI Transformation End to End}: defining the internal AI roadmap and operating model, partnering with department leaders to embed AI and automation into their processes, and driving execution to measurable impact.
+\item \textbf{Scale an Existing Program}: evolving what already works into a repeatable, impact-maximizing system; reusable playbooks and skills adopted across teams rather than one-off wins.
+\item \textbf{AI Tooling \& Governance}: evaluating and selecting AI tooling from PoC to procurement and rollout; light governance, human-in-the-loop controls, and KPI tracking that connect adoption to business value.
+\item \textbf{Enablement \& L\&D}: running internal AI enablement - training, workshops and hackathons - that builds capability in teams instead of creating dependency.
+\item \textbf{Hands-on Builder \& Communicator}: generative AI, LLMs and agents (Claude, Kiro, Amazon Quick); Python, AWS (Bedrock, S3), telemetry pipelines, MCP integrations; simplifies technical concepts and aligns leadership. Fluent English (C1), native Spanish.
+\end{itemize}
+
+\section{Professional Experience}
+\begin{itemize}
+
+\item{\cventry{Aug 2022 - Present}{EU Senior Business Analyst \& AI Category Lead}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {As AI lead for my category, own the internal AI transformation end to end: define the roadmap, identify and prioritize high-impact use cases across reporting, analysis and operations, and drive them into daily use - cutting manual effort by up to 90\% on the workflows I automated.}
+    \item {Built and scaled an internal AI program from first pilots to broad adoption: reusable playbooks, skills and agents (Claude, Kiro, Amazon Quick) adopted across two categories, with light governance and human-in-the-loop controls.}
+    \item {Selected and integrated AI tooling and designed operating models where people, data and AI agents collaborate; ran enablement (training, workshops) that built capability in the teams rather than dependence on me.}
+    \item {Defined adoption metrics and tracking: a telemetry-based pipeline (Python, AWS S3, weekly job) with an automated report and dashboard tying AI rollout to business impact; drove weekly active use to ~30-36\% and AI-fluency coverage to ~63\%.}
+    \item {Led modernization of the Brand Specialist Academy, managing a team of 3 and running end-to-end training for 226 new joiners (88\% adoption, 95.6\% certification pass rate) - a change program at scale.}
+    \item {In parallel, owned EU vendor services (EUR 150M+ revenue), negotiations and P\&L, growing a managed vendor portfolio +283\% YoY across EU markets.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2022 - Jul 2022}{Product Manager Intern, Sports}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Launched Amazon's Licensed Sports \& Fan Experience vertical (EUR 50M+ annualized), onboarding 5-10 partners and standardizing catalog ingestion (10,000+ references) for the Qatar World Cup 2022.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2020 - Aug 2020}{Energy Business Analyst Intern}{Coxabengoa}{Sevilla, Spain}{}{
+\begin{itemize}
+    \item {Battery Energy Storage System (BESS) feasibility analysis and financial modelling informing EUR 10M+ investment decisions; cut project assessment time by around 30\%.}
+\end{itemize}}}
+
+\end{itemize}
+
+\section{Education}
+\begin{itemize}
+\item{\cventry{2020-2022}{MSc Industrial Engineering}{Universidad de Loyola}{Sevilla, Spain}{}{}}
+\item{\cventry{2019-2020}{BSc Industrial Engineering, Degree Thesis (A+)}{H\"ogskolan i Sk\"ovde}{Sk\"ovde, Sweden}{}{}}
+\item{\cventry{2015-2019}{BSc Industrial Engineering, Industrial Management \& Operations}{Universidad de M\'alaga}{M\'alaga, Spain}{}{}}
+\end{itemize}
+
+\section{Languages \& Certifications}
+\begin{itemize}
+\item {\textbf{Languages}: Spanish (native), English (fluent - C1 / professional working proficiency).}
+\item {\textbf{Certifications}: AWS Certified Cloud Practitioner (Bedrock, S3); Cardano Blockchain Certified Associate (CBCA).}
+\end{itemize}
+
+\end{document}

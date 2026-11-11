@@ -1,0 +1,97 @@
+%% CV - Sergio Piqueras Raso - Italfarmaco, Digital Commerce & ePharmacy Manager (impact-first, 1 page, English).
+%% Copied from main_example.tex; layout/preamble unchanged. Skills tailored to the JD.
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=1.1cm,bottom=1.0cm,left=1.7cm,right=1.7cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{colorlinks=true, urlcolor=black, linkcolor=black}
+
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+% Section: small-caps bold, full-width rule underneath
+\titleformat{\section}{\normalsize\bfseries\scshape}{}{0pt}{}[\vspace{-7pt}\rule{\textwidth}{0.6pt}]
+\titlespacing{\section}{0pt}{5pt}{3pt}
+
+% Entry with left date column (#1 dates, #2 content)
+\newcommand{\entry}[2]{%
+  \noindent
+  \begin{minipage}[t]{0.125\textwidth}\raggedright\small\textbf{#1}\end{minipage}%
+  \hfill
+  \begin{minipage}[t]{0.855\textwidth}#2\end{minipage}\par\vspace{3pt}}
+
+% Tight bullet list (base `list` env - no extra packages)
+\newenvironment{tight}{%
+  \begin{list}{\textbullet}{%
+    \setlength{\leftmargin}{1.4em}%
+    \setlength{\itemsep}{1.5pt}%
+    \setlength{\topsep}{2pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\itemindent}{0pt}}}%
+  {\end{list}}
+
+\begin{document}
+
+%% Header
+\begin{center}
+  {\LARGE\bfseries Sergio Piqueras Raso}\\[4pt]
+  +34 690 34 28 28\\
+  \href{mailto:pi-sergio@hotmail.com}{pi-sergio@hotmail.com}\\
+  \href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn Profile}
+\end{center}
+
+\section*{Experience}
+
+\entry{Aug 2022 - Present}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{EU Senior Business Analyst \& AI Category Lead}
+\begin{tight}
+  \item Manage a \textbf{€150M+} portfolio of digital accounts across 5 EU markets as key account manager, owning the commercial relationship, business cases and annual plans end-to-end.
+  \item Owned end-to-end vendor and marketplace negotiations across 1P (Vendor) and 3P (Seller) models, running deal execution and channel P\&L analysis (net margin, cost-to-serve, promotional investment).
+  \item Grew a portfolio by \textbf{+283\% YoY} (to €13.5M), launching 200+ products with full digital-shelf quality (content, EAN, images, enriched attributes) and SEO-ready listings.
+  \item Delivered \textbf{€5.4M} in promotional and retail-media programs (+446\% YoY), managing the trade-marketing calendar and tracking returns with business metrics.
+  \item Cut cost-to-serve by \textbf{€30M+} as EU Concessions SME and improved return rates by -82bps YoY (€1.4M impact) by redesigning the process across FR, IT and DE.
+  \item Built commercial dashboards and AI tools (Claude, Kiro, Amazon Quick) that automated channel reporting and analysis, cutting manual effort by up to 90\%.
+\end{tight}}
+
+\entry{Feb 2022 - Jul 2022}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{Product Manager Intern, Sports}
+\begin{tight}
+  \item Launched the Licensed Sports \& Fan Experience vertical (\textbf{€50M+} annualised), onboarding 5--10 partners and standardising catalog ingestion (10,000+ references) for the Qatar 2022 World Cup.
+\end{tight}}
+
+\entry{Feb 2020 - Aug 2020}{%
+\textbf{Coxabengoa}\hfill\textbf{Seville, Spain}\\
+\textit{Energy Business Analyst}
+\begin{tight}
+  \item Informed \textbf{€10M+} investment decisions through feasibility analysis and financial modelling (CAPEX/OPEX, NPV/IRR), cutting assessment time by around 30\%.
+\end{tight}}
+
+\section*{Education}
+
+\entry{2020 - 2022}{%
+\textbf{Universidad de Loyola}\hfill\textbf{Seville, Spain}\\
+\textit{MSc Industrial Engineering}}
+
+\entry{2019 - 2020}{%
+\textbf{H\"ogskolan i Sk\"ovde}\hfill\textbf{Sk\"ovde, Sweden}\\
+\textit{BSc Industrial Engineering -- Degree Thesis (A+)}}
+
+\entry{2015 - 2019}{%
+\textbf{Universidad de M\'alaga}\hfill\textbf{M\'alaga, Spain}\\
+\textit{BSc Industrial Engineering -- Major in Industrial Management \& Operations}}
+
+\section*{Skills}
+
+{\setlength{\leftskip}{0.145\textwidth}%
+\textbf{Key skills:} Digital account management (KAM) \& commercial negotiation; 1P/3P marketplace models \& channel P\&L; trade marketing \& digital shelf / product-data management; retail media \& Amazon Ads; commercial analytics (sell-out, ROAS/ACOS) \& reporting; category management \& cross-functional coordination.\par\vspace{3pt}
+\textbf{Tools \& AI:} Generative AI \& automation (Claude, Kiro, Amazon Quick) for analysis and reporting; commercial dashboards; advanced Excel; AWS (Bedrock, S3).\par\vspace{3pt}
+\textbf{Languages:} Spanish (native), English (fluent -- professional working proficiency).\par\vspace{3pt}
+\textbf{Certifications:} AWS Certified Cloud Practitioner; AWS AI Business Strategist; Cardano Blockchain Certified Associate (CBCA).\par}
+
+\end{document}

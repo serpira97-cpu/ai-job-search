@@ -1,0 +1,100 @@
+%% CV - Sergio Piqueras Raso - Orbitant, AI Engineer (remote, Spain), €40-60K.
+%% Tailored from main_example.tex. Angle: Anthropic power user (Claude Code), 9 production agents,
+%% pilot-to-production, MCP, evals, AWS Bedrock. Honest: not a career Python SWE / no formal LangGraph.
+%% English. 1 page. Compile: lualatex.
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=0.8cm,bottom=0.7cm,left=1.6cm,right=1.6cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{colorlinks=true, urlcolor=black, linkcolor=black}
+
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\titleformat{\section}{\normalsize\bfseries\scshape}{}{0pt}{}[\vspace{-7pt}\rule{\textwidth}{0.6pt}]
+\titlespacing{\section}{0pt}{3pt}{2pt}
+
+\newcommand{\entry}[2]{%
+  \noindent
+  \begin{minipage}[t]{0.125\textwidth}\raggedright\small\textbf{#1}\end{minipage}%
+  \hfill
+  \begin{minipage}[t]{0.855\textwidth}#2\end{minipage}\par\vspace{3pt}}
+
+\newenvironment{tight}{%
+  \begin{list}{\textbullet}{%
+    \setlength{\leftmargin}{1.4em}%
+    \setlength{\itemsep}{1.5pt}%
+    \setlength{\topsep}{2pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\itemindent}{0pt}}}%
+  {\end{list}}
+
+\begin{document}
+
+%% Header
+\begin{center}
+  {\LARGE\bfseries Sergio Piqueras Raso}\\[4pt]
+  +34 690 34 28 28\\
+  \href{mailto:pi-sergio@hotmail.com}{pi-sergio@hotmail.com}\\
+  \href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn Profile}
+\end{center}
+
+\section*{Profile}
+{\setlength{\leftskip}{0pt}%
+AI builder and Anthropic power user who ships LLM systems to production, not demos. Over the past year I designed, built and deployed \textbf{9 AI agents} that run real operational workflows end-to-end, and I understand the why before the how --- I define the business outcome first, then the architecture. Hands-on with Claude Code, the Anthropic ecosystem and MCP; comfortable owning cost, latency and reliability of what I put live.\par}
+
+\section*{Experience}
+
+\entry{Aug 2022 - Present}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{EU Senior Business Analyst \& AI Category Lead}
+\begin{tight}
+  \item Designed, built and shipped \textbf{9 AI agents and LLM-based systems} to production --- from scoping the outcome with stakeholders through deployment and operation --- cutting manual effort by up to \textbf{90\%}.
+  \item Took projects from pilot to production: defined the evaluations that mattered (accuracy against real outcomes, not ``the demo works''), instrumented traceability, and owned cost, latency and failure handling once live.
+  \item Designed multi-step agent and workflow architectures with tool use over client/internal systems and knowledge (RAG), and integrated \textbf{MCP} servers to connect agents with existing data sources.
+  \item Built ETL and generation pipelines on \textbf{AWS (Bedrock, S3)} that pull from multiple sources, collect inputs and generate finance/availability reports end-to-end.
+  \item Contributed reusable agent patterns and skills that accelerated delivery for other (non-technical) builders, and mentored them on LLM practice.
+\end{tight}}
+
+\entry{Feb 2020 - Aug 2020}{%
+\textbf{Coxabengoa}\hfill\textbf{Seville, Spain}\\
+\textit{Energy Business Analyst Intern}
+\begin{tight}
+  \item Built feasibility and financial models that informed \textbf{€10M+} investment decisions, cutting assessment time by around 30\%.
+\end{tight}}
+
+\entry{Feb 2022 - Jul 2022}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{Product Manager Intern, Sports}
+\begin{tight}
+  \item Launched a new vertical (\textbf{€50M+} annualised), standardising catalog ingestion of 10,000+ references.
+\end{tight}}
+
+\section*{Education}
+
+\entry{2020 - 2022}{%
+\textbf{Universidad de Loyola}\hfill\textbf{Seville, Spain}\\
+\textit{MSc Industrial Engineering}}
+
+\entry{2019 - 2020}{%
+\textbf{H\"ogskolan i Sk\"ovde}\hfill\textbf{Sk\"ovde, Sweden}\\
+\textit{BSc Industrial Engineering -- Degree Thesis (A+)}}
+
+\entry{2015 - 2019}{%
+\textbf{Universidad de M\'alaga}\hfill\textbf{M\'alaga, Spain}\\
+\textit{BSc Industrial Engineering -- Major in Industrial Management \& Operations}}
+
+\section*{Skills}
+
+{\setlength{\leftskip}{0.145\textwidth}%
+\textbf{LLM \& agents:} production agents and LLM systems; multi-step agent/workflow design; prompt engineering (few-shot, CoT, structured output, tool use); RAG over documentation; evals \& traceability (real-outcome metrics); MCP server design \& integration; pilot-to-production ownership (cost, latency, observability, retries).\par\vspace{3pt}
+\textbf{Tools \& stack:} Anthropic power user --- Claude \& Claude Code; Kiro; Amazon Quick; AWS (Bedrock, S3); Python for automation \& data pipelines. (Building depth in LangGraph/LangChain \& vector DBs.)\par\vspace{3pt}
+\textbf{Mindset:} business-outcome first, continuous improvement, ownership and knowledge-sharing; comfortable with fully-remote collaboration.\par\vspace{3pt}
+\textbf{Languages:} Spanish (native), English (fluent -- professional working proficiency).\par\vspace{3pt}
+\textbf{Certifications:} AWS Certified Cloud Practitioner; AWS AI Business Strategist; Cardano Blockchain Certified Associate (CBCA).\par}
+
+\end{document}

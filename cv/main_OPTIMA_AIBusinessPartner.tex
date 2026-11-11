@@ -1,0 +1,90 @@
+%% CV - Sergio Piqueras Raso - OPTIMA Facility, AI Business Partner (Sevilla)
+%% One page, full content. Compile with: lualatex main_OPTIMA_AIBusinessPartner.tex
+
+\documentclass[9pt,a4paper,roman]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+
+\renewcommand*{\namefont}{\fontsize{18}{20}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,
+    urlcolor=black,
+    pdftitle={Sergio Piqueras Raso - CV},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.92]{geometry}
+\usepackage{import}
+\usepackage{setspace}
+\setstretch{0.95}
+\setlength{\parskip}{0pt}
+
+% personal data
+\name{Sergio}{Piqueras Raso}
+\phone[mobile]{+34 690 34 28 28}
+\email{pi-sergio@hotmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn}}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-8pt}
+
+\small{Industrial Engineer who acts as the bridge between business needs and AI opportunities. Over the past year, as AI lead for my category at Amazon, has identified high-impact use cases, built reusable AI agents and prompt libraries (Claude, Kiro, Amazon Quick), and driven internal adoption through guides, training and best-practice sharing, cutting manual effort up to 90\%. Combines a practical, problem-solving mindset with strong communication and analysis. Based in Spain and happy to work from Sevilla.}
+
+\section{Core Competencies}
+\begin{itemize}
+\item \textbf{Business-AI Partnering}: translating business needs into AI use cases across reporting, analysis, drafting and proposals; spotting where AI creates real value.
+\item \textbf{Adoption \& Enablement}: guides, best practices, internal training and hands-on support; building reusable prompt libraries, assistants and AI agents.
+\item \textbf{AI Tooling}: generative-AI tools (Claude, Kiro, Amazon Quick) and evaluation of new tools for business impact; AWS (Bedrock, S3), Python, MCP integrations.
+\item \textbf{Continuous Improvement \& Innovation}: identifying process improvements, running initiatives from idea to working solution, managing several in parallel.
+\item \textbf{Analysis \& Communication}: data analysis and reporting; clear communication with multidisciplinary teams.
+\end{itemize}
+
+\section{Professional Experience}
+\begin{itemize}
+
+\item{\cventry{Aug 2022 - Present}{EU Senior Business Analyst \& AI Category Lead}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Over the past year, as AI lead for my category in the AI4Me program, acted as the bridge between business teams and AI, identifying use cases and shipping internal AI agents (Claude, Kiro, Amazon Quick) for a ~90-person EU retail org, cutting manual effort up to 90\%.}
+    \item {Built reusable prompt libraries, assistants and AI skills adopted across two categories; created guides and best practices and ran internal training and enablement to drive adoption.}
+    \item {Designed a telemetry-based adoption pipeline (Python, AWS S3, weekly job) with an automated report and dashboard; drove weekly active use to ~30-36\% and AI-fluency coverage to ~63\%, replacing self-reported metrics with reliable telemetry.}
+    \item {Evaluated and applied new AI tools for business impact, from reporting and analysis to proposal and content generation; selected as AI Buddy Guide on measured usage.}
+    \item {In parallel, owned EU vendor services (EUR 150M+ revenue) and led modernization of the Brand Specialist Academy, training 226 new joiners (88\% adoption, 95.6\% certification pass rate).}
+\end{itemize}}}
+
+\item{\cventry{Feb 2022 - Jul 2022}{Product Manager Intern, Sports}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Launched Amazon's Licensed Sports \& Fan Experience vertical (EUR 50M+ annualized), onboarding 5-10 partners and standardizing catalog ingestion (10,000+ references) for the Qatar World Cup 2022.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2020 - Aug 2020}{Energy Business Analyst Intern}{Coxabengoa}{Sevilla, Spain}{}{
+\begin{itemize}
+    \item {Battery Energy Storage System (BESS) feasibility analysis and financial modelling informing EUR 10M+ investment decisions; cut project assessment time by around 30\%.}
+\end{itemize}}}
+
+\end{itemize}
+
+\section{Education}
+\begin{itemize}
+\item{\cventry{2020-2022}{MSc Industrial Engineering}{Universidad de Loyola}{Sevilla, Spain}{}{}}
+\item{\cventry{2019-2020}{BSc Industrial Engineering, Degree Thesis (A+)}{H\"ogskolan i Sk\"ovde}{Sk\"ovde, Sweden}{}{}}
+\item{\cventry{2015-2019}{BSc Industrial Engineering, Industrial Management \& Operations}{Universidad de M\'alaga}{M\'alaga, Spain}{}{}}
+\end{itemize}
+
+\section{Languages \& Certifications}
+\begin{itemize}
+\item {\textbf{Languages}: Spanish (native), English (fluent - professional working proficiency).}
+\item {\textbf{Certifications}: AWS Certified Cloud Practitioner (Bedrock, S3); Cardano Blockchain Certified Associate (CBCA).}
+\end{itemize}
+
+\end{document}

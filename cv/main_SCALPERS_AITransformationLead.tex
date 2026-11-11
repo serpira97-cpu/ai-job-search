@@ -1,0 +1,94 @@
+%% CV - Sergio Piqueras Raso - SCALPERS, AI Transformation Lead (Sevilla, E-commerce, trabaja con la CDO)
+%% Idioma: Espanol. One page, full content. Compile with: lualatex main_SCALPERS_AITransformationLead.tex
+
+\documentclass[9pt,a4paper,roman]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+
+\renewcommand*{\namefont}{\fontsize{18}{20}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,
+    urlcolor=black,
+    pdftitle={Sergio Piqueras Raso - CV},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.92]{geometry}
+\usepackage{import}
+\usepackage{setspace}
+\usepackage{needspace}
+\setstretch{0.95}
+\setlength{\parskip}{0pt}
+
+% datos personales
+\name{Sergio}{Piqueras Raso}
+\phone[mobile]{+34 690 34 28 28}
+\email{pi-sergio@hotmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn}}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-8pt}
+
+\small{Profesional de operaciones y negocio con formaci\'on en Ingenier\'ia Industrial que ha liderado la transformaci\'on con IA en Amazon durante el \'ultimo a\~no. Como responsable de IA de mi categor\'ia en el programa AI4ME, convierto oportunidades de IA en casos de uso priorizados y los llevo desde el descubrimiento hasta el piloto y el escalado: he construido 9 agentes de IA (Claude, Kiro, Amazon Quick) que redise\~nan flujos de trabajo de extremo a extremo y reducen el esfuerzo manual hasta un 90\%. Defino m\'etricas de \'exito y casos de valor medibles desde el inicio, creo playbooks reutilizables y alineo a stakeholders de distintas \'areas sin autoridad jer\'arquica directa, con responsabilidad comercial y operativa en mercados de la UE (m\'as de 150M€ de ingresos).}
+
+\section{Competencias Clave}
+\begin{itemize}
+\item \textbf{Transformaci\'on y adopci\'on de IA}: identificar oportunidades de alto impacto y convertirlas en casos de uso priorizados; liderar iniciativas desde el descubrimiento hasta el piloto y el escalado; crear agentes de IA, playbooks y marcos de trabajo reutilizables (Claude, Kiro, Amazon Quick).
+\item \textbf{IA generativa y workflows agénticos}: redise\~no de procesos con IA generativa y agentes de IA; automatizaci\'on avanzada, pipelines de ETL y telemetr\'ia. Stack: Python, AWS S3, Andes/Redshift, integraciones MCP, frameworks agénticos de CLI.
+\item \textbf{Casos de valor y medici\'on de impacto}: definici\'on de m\'etricas de \'exito y casos de valor medibles desde el primer d\'ia; medici\'on de adopci\'on/impacto basada en telemetr\'ia.
+\item \textbf{Alineaci\'on de stakeholders}: coordinar y alinear stakeholders interfuncionales sin autoridad jer\'arquica directa; ejecuci\'on de programas en mercados de la UE.
+\item \textbf{Retail y e-commerce}: gesti\'on de categor\'ia, negociaci\'on con proveedores, an\'alisis de P\&L, operaciones de e-commerce y marketplace.
+\end{itemize}
+
+\section{Experiencia Profesional}
+\begin{itemize}
+
+\needspace{5\baselineskip}
+\item{\cventry{Ago 2022 - Actualidad}{Analista S\'enior de Negocio y Responsable de IA de Categor\'ia (EU)}{Amazon}{Madrid, Espa\~na}{}{
+\begin{itemize}
+    \item {Durante el \'ultimo a\~no, como responsable de IA de mi categor\'ia en el programa AI4ME, constru\'i y desplegu\'e 9 agentes de IA (Claude, Kiro, Amazon Quick) y automatizaci\'on de apoyo para una organizaci\'on de retail de ~90 personas en la UE, reduciendo el esfuerzo manual hasta un 90\%; llev\'e las iniciativas desde el descubrimiento hasta el piloto y el escalado.}
+    \item {Cre\'e flujos de trabajo automatizados para el reporting semanal de negocio y constru\'i herramientas basadas en IA que ejecutan de extremo a extremo el proceso antes manual: extracci\'on de datos de m\'ultiples fuentes, solicitud y recopilaci\'on de inputs de stakeholders, y generaci\'on de los informes finales.}
+    \item {Dise\~n\'e un pipeline de adopci\'on/impacto basado en telemetr\'ia (Python, AWS S3, programado por cron) que genera un informe automatizado entre categor\'ias, un dashboard offline y un resumen ejecutivo autogenerado; sustitu\'i el ahorro de tiempo autoreportado por la telemetr\'ia de los agentes como fuente de verdad (corrigiendo una sobreestimaci\'on de ~3x), impulsando el uso activo semanal al ~30-36\% y la cobertura de fluidez en IA al ~63\%.}
+    \item {Dise\~n\'e un agente virtual de Supply Chain Manager para proveedores de cola larga (9 skills que cubren el ciclo de PO, disponibilidad, reporting y Q\&A), fundamentado en un descubrimiento con 7 managers, con una separaci\'on reforzada de conocimiento seguro-para-proveedor/interno (pol\'itica de datos de la UE) y un modelo por fases con humano en el bucle; seleccionado como AI Buddy Guide por uso medido.}
+    \item {En paralelo, responsable de los servicios a proveedores en la UE (m\'as de 150M€ de ingresos), negociaciones y P\&L en mercados de la UE, haciendo crecer una cartera de proveedores gestionada +283\% interanual.}
+\end{itemize}}}
+
+\needspace{4\baselineskip}
+\item{\cventry{Feb 2022 - Jul 2022}{Becario de Product Manager, Deportes}{Amazon}{Madrid, Espa\~na}{}{
+\begin{itemize}
+    \item {Lanc\'e el vertical de Licensed Sports \& Fan Experience de Amazon (m\'as de 50M€ anualizados), incorporando 5-10 partners y estandarizando la ingesta de cat\'alogo (m\'as de 10.000 referencias) para el Mundial de Qatar 2022.}
+\end{itemize}}}
+
+\needspace{4\baselineskip}
+\item{\cventry{Feb 2020 - Ago 2020}{Becario de Analista de Negocio en Energ\'ia}{Coxabengoa}{Sevilla, Espa\~na}{}{
+\begin{itemize}
+    \item {An\'alisis de viabilidad y modelizaci\'on financiera de sistemas de almacenamiento de energ\'ia en bater\'ias (BESS) que fundamentaron decisiones de inversi\'on de m\'as de 10M€; reduje el tiempo de evaluaci\'on de proyectos en torno a un 30\%.}
+\end{itemize}}}
+
+\end{itemize}
+
+\section{Educaci\'on}
+\begin{itemize}
+\item{\cventry{2020-2022}{M\'aster en Ingenier\'ia Industrial}{Universidad de Loyola}{Sevilla, Espa\~na}{}{}}
+\item{\cventry{2019-2020}{Grado en Ingenier\'ia Industrial, Trabajo Fin de Grado (A+)}{H\"ogskolan i Sk\"ovde}{Sk\"ovde, Suecia}{}{}}
+\item{\cventry{2015-2019}{Grado en Ingenier\'ia Industrial, Gesti\'on Industrial y Operaciones}{Universidad de M\'alaga}{M\'alaga, Espa\~na}{}{}}
+\end{itemize}
+
+\section{Idiomas y Certificaciones}
+\begin{itemize}
+\item {\textbf{Idiomas}: Espa\~nol (nativo), Ingl\'es (fluido - C1 / competencia profesional).}
+\item {\textbf{Certificaciones}: AWS Certified Cloud Practitioner (Bedrock, S3); Cardano Blockchain Certified Associate (CBCA).}
+\end{itemize}
+
+\end{document}

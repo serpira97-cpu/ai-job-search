@@ -1,0 +1,90 @@
+%% CV - Sergio Piqueras Raso - Slipstream Life Sciences, Senior Business Analyst CRM
+%% One page, full content. Compile with: lualatex main_Slipstream_SeniorBusinessAnalystCRM.tex
+
+\documentclass[9pt,a4paper,roman]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+
+\renewcommand*{\namefont}{\fontsize{18}{20}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,
+    urlcolor=black,
+    pdftitle={Sergio Piqueras Raso - CV},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.92]{geometry}
+\usepackage{import}
+\usepackage{setspace}
+\setstretch{0.95}
+\setlength{\parskip}{0pt}
+
+% personal data
+\name{Sergio}{Piqueras Raso}
+\phone[mobile]{+34 690 34 28 28}
+\email{pi-sergio@hotmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn}}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-8pt}
+
+\small{Senior Business Analyst and Industrial Engineer who turns intricate, multi-country requirements into practical, scalable solutions. For the past three years I have owned requirements, process design and stakeholder relationships across EU markets - gathering business needs, reconciling local nuances with a pan-EU strategy, and standardizing how work gets delivered. I work directly with senior stakeholders as a trusted advisor, document requirements to a high standard, and see solutions through design, testing and go-live.}
+
+\section{Core Competencies}
+\begin{itemize}
+\item \textbf{Requirements \& Solution Design}: leading workshops, gathering business needs across multiple EU markets, and translating them into clear functional requirements, user stories and process flows.
+\item \textbf{Pan-EU Stakeholder Management}: partnering with senior stakeholders across countries, reconciling local requirements with a common strategy, and acting as a trusted advisor through delivery.
+\item \textbf{Process Design \& Standardization}: designing future-state processes and standardizing delivery across EU markets, accounting for country-specific commercial and regulatory nuances.
+\item \textbf{Delivery \& Quality}: Agile and traditional delivery; producing and quality-checking documentation; planning and facilitating UAT (test scripts, defect management, business sign-off).
+\item \textbf{Data \& Compliance}: SQL/Python data analysis of KPIs and operational metrics to drive process improvement; GDPR-aware handling of regulated data; fluent English (C1), native Spanish.
+\end{itemize}
+
+\section{Professional Experience}
+\begin{itemize}
+
+\item{\cventry{Aug 2022 - Present}{EU Senior Business Analyst \& AI Category Lead}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Senior business analyst across EU markets: gather requirements from senior stakeholders, reconcile local needs with a pan-EU strategy, and translate them into clear specifications and standardized processes.}
+    \item {Owned end-to-end EU operations across markets - deal execution, P\&L analysis and commercial transitions - standardizing processes and documentation across the EU in a regulated, GDPR-governed environment.}
+    \item {Analyze business data, KPIs and operational metrics (own SQL/Python queries; ETL pipelines on AWS S3) to identify process-improvement and standardization opportunities and report on outcomes.}
+    \item {Led modernization of a training academy, managing a team of 3 and delivering onboarding for 226 new joiners (88\% adoption, 95.6\% certification pass) - including UAT-style validation, defect resolution and sign-off of new processes.}
+    \item {As AI lead for my category, built AI agents and automations that cut manual effort by up to 90\% on the workflows I automated (Claude, Kiro, Amazon Quick), partnering with technical teams from prototype to production.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2022 - Jul 2022}{Product Manager Intern, Sports}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Launched Amazon's Licensed Sports \& Fan Experience vertical (EUR 50M+ annualized), onboarding 5-10 partners and standardizing catalog ingestion (10,000+ references) for the Qatar World Cup 2022.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2020 - Aug 2020}{Energy Business Analyst Intern}{Coxabengoa}{Sevilla, Spain}{}{
+\begin{itemize}
+    \item {Battery Energy Storage System (BESS) feasibility analysis and financial modelling informing EUR 10M+ investment decisions; cut project assessment time by around 30\%.}
+\end{itemize}}}
+
+\end{itemize}
+
+\section{Education}
+\begin{itemize}
+\item{\cventry{2020-2022}{MSc Industrial Engineering}{Universidad de Loyola}{Sevilla, Spain}{}{}}
+\item{\cventry{2019-2020}{BSc Industrial Engineering, Degree Thesis (A+)}{H\"ogskolan i Sk\"ovde}{Sk\"ovde, Sweden}{}{}}
+\item{\cventry{2015-2019}{BSc Industrial Engineering, Industrial Management \& Operations}{Universidad de M\'alaga}{M\'alaga, Spain}{}{}}
+\end{itemize}
+
+\section{Languages \& Certifications}
+\begin{itemize}
+\item {\textbf{Languages}: Spanish (native), English (fluent - C1 / professional working proficiency).}
+\item {\textbf{Certifications}: AWS Certified Cloud Practitioner (Bedrock, S3); Cardano Blockchain Certified Associate (CBCA).}
+\end{itemize}
+
+\end{document}

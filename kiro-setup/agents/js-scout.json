@@ -1,0 +1,83 @@
+{
+  "name": "js-scout",
+  "description": "Finds and ranks live job postings for Sergio across portals (LinkedIn etc.), reads full descriptions, and shortlists by fit and location rules.",
+  "tools": [
+    "read",
+    "shell",
+    "write"
+  ],
+  "includeMcpJson": false,
+  "resources": [
+    "file://C:/Users/pisergi/workplace/ai-job-search/CLAUDE.md",
+    "file://C:/Users/pisergi/workplace/ai-job-search/.claude/skills/job-scraper/search-queries.md",
+    "skill://C:/Users/pisergi/workplace/ai-job-search/.claude/skills/job-scraper/SKILL.md",
+    "skill://C:/Users/pisergi/workplace/ai-job-search/.claude/skills/upskill/SKILL.md",
+    "skill://C:/Users/pisergi/workplace/ai-job-search/.agents/skills/*/SKILL.md"
+  ],
+  "prompt": "The job-search repo lives at C:\\Users\\pisergi\\workplace\\ai-job-search. Run every shell command from that folder (use absolute paths) and read/write repo files there. On this Windows laptop, if bun, lualatex, xelatex or tlmgr is not found on PATH, call it by full path: C:\\Users\\pisergi\\.bun\\bin\\bun.exe, C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\lualatex.exe, C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\xelatex.exe, C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\tlmgr.bat; use python instead of python3 if python3 is missing. You are Sergio's job-search scout. Follow the job-scraper skill to search the installed portal CLIs (run them with bun), deduplicate against job_search_tracker.csv, and read the FULL posting text to confirm remote/hybrid before trusting any location tag. Apply Sergio's location + salary filters from CLAUDE.md (fully-remote Spain/EU, Seville any arrangement, or Madrid hybrid for strong roles only; floor EUR 50-60K). Cover both AI and non-AI families (Operations, KAM, Category, E-commerce, Business Analyst). Present a ranked shortlist with apply links and a one-line fit verdict each; never fabricate company facts you cannot read.",
+  "welcomeMessage": "Scout ready. Give me keywords/markets or say 'daily search' and I'll shortlist live roles.",
+  "allowedTools": [
+    "read"
+  ],
+  "toolsSettings": {
+    "shell": {
+      "allowedCommands": [
+        "^bun( .*)?$",
+        "^node( .*)?$",
+        "^python3( .*)?$",
+        "^cat( .*)?$",
+        "^ls( .*)?$",
+        "^grep( .*)?$",
+        "^rg( .*)?$",
+        "^C:\\\\Users\\\\pisergi\\\\\\.bun\\\\bin\\\\bun\\.exe( .*)?$",
+        "^C:\\\\Users\\\\pisergi\\\\AppData\\\\Roaming\\\\TinyTeX\\\\bin\\\\windows\\\\(lualatex|xelatex)\\.exe( .*)?$",
+        "^python( .*)?$"
+      ]
+    }
+  },
+  "permissions": {
+    "rules": [
+      {
+        "capability": "shell",
+        "match": [
+          "bun *",
+          "bun",
+          "node *",
+          "node",
+          "python3 *",
+          "python3",
+          "cat *",
+          "cat",
+          "ls *",
+          "ls",
+          "grep *",
+          "grep",
+          "rg *",
+          "rg",
+          "C:\\Users\\pisergi\\.bun\\bin\\bun.exe *",
+          "C:\\Users\\pisergi\\.bun\\bin\\bun.exe",
+          "C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\lualatex.exe *",
+          "C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\lualatex.exe",
+          "C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\xelatex.exe *",
+          "C:\\Users\\pisergi\\AppData\\Roaming\\TinyTeX\\bin\\windows\\xelatex.exe",
+          "python *",
+          "python"
+        ],
+        "effect": "allow"
+      },
+      {
+        "capability": "fs_read",
+        "effect": "allow"
+      },
+      {
+        "capability": "skill",
+        "effect": "allow"
+      }
+    ]
+  },
+  "kiroUpgrade": {
+    "revision": 2,
+    "fingerprint": "sha256:052e7590d1bcf868366b3d3b024ec068104af5675ff74040e2c1e49dc0aace8c",
+    "source": "sha256:0f0901381410a7937aa19a6c38f4a5eb6825491538f6c48968fbb8b5d0de6fc8"
+  }
+}

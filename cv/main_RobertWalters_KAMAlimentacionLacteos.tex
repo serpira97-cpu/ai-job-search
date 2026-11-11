@@ -1,0 +1,94 @@
+%% CV - Sergio Piqueras Raso - Robert Walters, Key Account Manager (Alimentacion-Lacteos), Madrid.
+%% Tailored from main_example.tex. English. Impact-first. 1 page. Compile: lualatex.
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=1.1cm,bottom=1.0cm,left=1.7cm,right=1.7cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{colorlinks=true, urlcolor=black, linkcolor=black}
+
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\titleformat{\section}{\normalsize\bfseries\scshape}{}{0pt}{}[\vspace{-7pt}\rule{\textwidth}{0.6pt}]
+\titlespacing{\section}{0pt}{5pt}{3pt}
+
+\newcommand{\entry}[2]{%
+  \noindent
+  \begin{minipage}[t]{0.125\textwidth}\raggedright\small\textbf{#1}\end{minipage}%
+  \hfill
+  \begin{minipage}[t]{0.855\textwidth}#2\end{minipage}\par\vspace{3pt}}
+
+\newenvironment{tight}{%
+  \begin{list}{\textbullet}{%
+    \setlength{\leftmargin}{1.4em}%
+    \setlength{\itemsep}{1.5pt}%
+    \setlength{\topsep}{2pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\itemindent}{0pt}}}%
+  {\end{list}}
+
+\begin{document}
+
+%% Header
+\begin{center}
+  {\LARGE\bfseries Sergio Piqueras Raso}\\[4pt]
+  +34 690 34 28 28\\
+  \href{mailto:pi-sergio@hotmail.com}{pi-sergio@hotmail.com}\\
+  \href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn Profile}
+\end{center}
+
+\section*{Experience}
+
+\entry{Aug 2022 - Present}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{EU Senior Business Analyst \& AI Category Lead}
+\begin{tight}
+  \item Manage a \textbf{€150M+} portfolio of strategic accounts across 5 EU markets, owning the commercial relationship end-to-end and building long-term trust with senior client contacts.
+  \item Grew an account portfolio by \textbf{+283\% YoY} (to €13.5M), identifying new growth, distribution and assortment opportunities and onboarding 200+ products.
+  \item Owned annual commercial negotiations (agreements, promotions and campaigns), running the P\&L, margin and category analysis behind each account plan.
+  \item Delivered \textbf{€5.4M} in promotional programs (+446\% YoY), building and presenting the commercial plans to key accounts.
+  \item Cut cost-to-serve by \textbf{€30M+} and improved return rates by -82bps YoY (€1.4M impact) by redesigning the process across FR, IT and DE.
+  \item Built reporting and analysis tools (Claude, Kiro, Amazon Quick) that track sales, margin and forecasts, cutting manual effort by up to 90\%.
+\end{tight}}
+
+\entry{Feb 2022 - Jul 2022}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{Product Manager Intern, Sports}
+\begin{tight}
+  \item Launched the Licensed Sports \& Fan Experience vertical (\textbf{€50M+} annualised), onboarding 5--10 partners and standardising catalog ingestion (10,000+ references) for the Qatar 2022 World Cup.
+\end{tight}}
+
+\entry{Feb 2020 - Aug 2020}{%
+\textbf{Coxabengoa}\hfill\textbf{Seville, Spain}\\
+\textit{Energy Business Analyst}
+\begin{tight}
+  \item Informed \textbf{€10M+} investment decisions through feasibility analysis and financial modelling (NPV/IRR), cutting assessment time by around 30\%.
+\end{tight}}
+
+\section*{Education}
+
+\entry{2020 - 2022}{%
+\textbf{Universidad de Loyola}\hfill\textbf{Seville, Spain}\\
+\textit{MSc Industrial Engineering}}
+
+\entry{2019 - 2020}{%
+\textbf{H\"ogskolan i Sk\"ovde}\hfill\textbf{Sk\"ovde, Sweden}\\
+\textit{BSc Industrial Engineering -- Degree Thesis (A+)}}
+
+\entry{2015 - 2019}{%
+\textbf{Universidad de M\'alaga}\hfill\textbf{M\'alaga, Spain}\\
+\textit{BSc Industrial Engineering -- Major in Industrial Management \& Operations}}
+
+\section*{Skills}
+
+{\setlength{\leftskip}{0.145\textwidth}%
+\textbf{Key skills:} Key account management of strategic national accounts; commercial negotiation (annual agreements, promotions, campaigns); sales, margin \& category analysis; account \& business planning; long-term relationship building with senior stakeholders; cross-functional coordination.\par\vspace{3pt}
+\textbf{Tools:} Excel \& PowerPoint; data analysis, reporting \& forecasting; generative AI tooling (Claude, Kiro, Amazon Quick) for workflow automation.\par\vspace{3pt}
+\textbf{Languages:} Spanish (native), English (fluent -- professional working proficiency).\par\vspace{3pt}
+\textbf{Certifications:} AWS Certified Cloud Practitioner; AWS AI Business Strategist; Cardano Blockchain Certified Associate (CBCA).\par}
+
+\end{document}

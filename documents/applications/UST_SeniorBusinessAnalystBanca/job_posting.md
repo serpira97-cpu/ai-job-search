@@ -1,0 +1,18 @@
+# Business Analyst Banca (Trade Servicing) 100% remoto España — UST España & Latam
+
+Source: https://www.linkedin.com/jobs/view/4466501789
+Location: Spain (100% remote) · Seniority: Associate · Employment: Full-time · Function: Information Technology · Industries: IT Services and IT Consulting
+
+🚀 ¡Seguimos buscando talento…y nos encantaría que te unieras a nuestro equipo! Para que nos conozcas algo mejor, UST es una multinacional norteamericana certificada como Top Employer y Great Place to Work con más de 35.000 empleados a nivel global y con presencia en más de 35 países. Somos líderes en servicios de tecnología digital y proporcionamos soluciones tecnológicas de gran alcance a grandes compañías.
+
+🔎 ¿Qué buscamos? Buscamos un/a Senior Business Analyst para participar en la evolución y mantenimiento de la plataforma de trade de nuestro cliente, actuando como enlace clave entre las áreas de negocio, operaciones y tecnología. La persona seleccionada aportará una sólida experiencia funcional, capacidad de definición de requisitos y habilidades de coordinación con equipos multidisciplinares para garantizar la correcta evolución de la plataforma y la entrega de soluciones alineadas con las necesidades del negocio. Colaboración 100% remoto desde España
+
+⚙ Funciones y responsabilidades: Captura y refinamiento de requisitos funcionales. Elaboración de análisis funcionales y documentación funcional. Gestión y mantenimiento del backlog. Priorización de iniciativas junto con Product Owners. Coordinación entre áreas de negocio y equipos técnicos. Validación funcional de desarrollos. Definición, planificación y ejecución de pruebas funcionales. Seguimiento de entregables, hitos y dependencias. Participación activa en ceremonias Agile. Colaboración en la evolución funcional de la plataforma.
+
+Requisitos mínimos: Más de 5 años de experiencia como Business Analyst. Experiencia demostrable trabajando con equipos de negocio y desarrollo. Sólida experiencia en: Gestión de requisitos. Captura y refinamiento de requisitos. Análisis funcional. Elaboración de documentación funcional. Definición y gestión de historias de usuario. Testing funcional. Validación funcional. Gestión de backlog. Priorización junto con Product Owners. Coordinación entre negocio y tecnología. Seguimiento de entregables y dependencias. Experiencia trabajando con: Jira. Confluence. Conocimiento y experiencia en metodologías Agile.
+
+Valorable: Conocimiento del ámbito de Documentary Trade. Experiencia en plataformas documentarias. Experiencia en entornos de banca corporativa internacional. Conocimiento de procesos de Trade Servicing.
+
+💰 ¿Qué te ofrecemos? 23 días laborables de vacaciones y el 24 y 31 de diciembre. Numerosos beneficios sociales (seguro médico, ayuda al teletrabajo, seguro de vida y seguro de accidentes). Programa de Retribución Flexible (tarjeta comida, cheques guardería, tarjeta transporte, clases de inglés online, seguro médico para tu familia…). Acceso gratuito a varias plataformas de formación. Estabilidad y carrera profesional. Plan de compensación de referencias internas. Posibilidad de elección de percibir tu salario en 12 o 14 pagas. Medidas de conciliación (horario flexible, teletrabajo, asesoramiento de especialistas, jornada intensiva los viernes y en verano según proyecto). Plataforma UST Club descuentos y descuentos en gimnasios.
+
+En UST nos comprometemos con la igualdad de oportunidades en nuestros procesos de selección y no realizamos ningún tipo de discriminación por razón de raza, género, discapacidad, edad, religión, orientación sexual o nacionalidad. Estamos comprometidos con la discapacidad y apostamos por la incorporación de personas con certificado de discapacidad.

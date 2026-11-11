@@ -1,0 +1,90 @@
+%% Standardized base CV - Sergio Piqueras Raso - AI / AI Transformation / Automation
+%% Reframe this per posting. 1-page default, full content. Compile: lualatex main_Standard_AI.tex
+
+\documentclass[9pt,a4paper,roman]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+
+\renewcommand*{\namefont}{\fontsize{18}{20}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,
+    urlcolor=black,
+    pdftitle={Sergio Piqueras Raso - CV},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.92]{geometry}
+\usepackage{import}
+\usepackage{setspace}
+\setstretch{0.95}
+\setlength{\parskip}{0pt}
+
+% personal data
+\name{Sergio}{Piqueras Raso}
+\phone[mobile]{+34 690 34 28 28}
+\email{pi-sergio@hotmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn}}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-8pt}
+
+\small{Operator who builds. Over the past year led Amazon's AI4ME workstream as AI lead for the Appliances category, designing and shipping internal AI agents (Claude, Kiro, Amazon Quick) and ETL reporting pipelines that automated end-to-end retail workflows and cut manual effort up to 90\%. Pairs hands-on AI tooling with the operational and commercial context to know which problems are worth automating -- and the ownership to ship them and drive real adoption (weekly active use to \textasciitilde{}30-36\%, AI-fluency coverage \textasciitilde{}63\%).}
+
+\section{Core Competencies}
+\begin{itemize}
+\item \textbf{AI Agents \& Automation}: building internal AI agents (Claude, Kiro, Amazon Quick), agentic workflows, MCP integrations; automating manual processes end-to-end.
+\item \textbf{AI Adoption \& Enablement}: telemetry-based adoption measurement, AI-fluency uplift, buddy/guide enablement across a \textasciitilde{}90-person org.
+\item \textbf{Data \& ETL Pipelines}: Python, AWS S3, Andes/Redshift reporting pipelines; AWS (Bedrock, S3).
+\item \textbf{Operations \& Process Redesign}: end-to-end ownership, finding the manual work and building the fix, cross-functional execution.
+\item \textbf{Commercial Context}: vendor P\&L, category and e-commerce operations -- the judgment to prioritize high-value automation.
+\end{itemize}
+
+\section{Professional Experience}
+\begin{itemize}
+
+\item{\cventry{Aug 2022 - Present}{EU Senior Business Analyst \& AI Category Lead}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Over the past year, led AI4ME as AI lead for my category: built and shipped 9 internal AI agents (Claude, Kiro, Amazon Quick) plus supporting automation for a \textasciitilde{}90-person EU retail org, cutting manual effort up to 90\%.}
+    \item {Designed a telemetry-based adoption pipeline (Python, AWS S3, cron-scheduled weekly job + offline dashboard and auto-drafted exec summary); replaced self-reported savings with agent telemetry as source of truth, correcting a \textasciitilde{}3x overstatement.}
+    \item {Architected a virtual Supply Chain Manager agent for long-tail vendors (9 skills across PO lifecycle, availability, reporting and Q\&A), grounded in discovery with 7 supply chain managers and an enforced vendor-safe/internal knowledge split.}
+    \item {Drove weekly active use to \textasciitilde{}30-36\% and AI-fluency coverage to \textasciitilde{}63\%; selected as AI Buddy Guide and contributed reusable AI skills adopted across both categories.}
+    \item {Manage strategic vendor services for Kitchen and appliances (EUR 150M+ annual revenue), owning EU negotiations and vendor P\&L analysis across FR, IT and DE.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2022 - Jul 2022}{Product Manager Intern, Sports}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Launched Amazon's Licensed Sports \& Fan Experience vertical (EUR 50M+ annualized), standardizing catalog ingestion (10,000+ references) and operational workflows.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2020 - Aug 2020}{Energy Business Analyst Intern}{Coxabengoa}{Sevilla, Spain}{}{
+\begin{itemize}
+    \item {Battery Energy Storage System (BESS) feasibility analysis and financial modelling informing EUR 10M+ investment decisions; cut assessment time \textasciitilde{}30\%.}
+\end{itemize}}}
+
+\end{itemize}
+
+\section{Education}
+\begin{itemize}
+\item{\cventry{2020-2022}{MSc Industrial Engineering}{Universidad de Loyola}{Sevilla, Spain}{}{}}
+\item{\cventry{2019-2020}{BSc Industrial Engineering, Degree Thesis (A+)}{H\"ogskolan i Sk\"ovde}{Sk\"ovde, Sweden}{}{}}
+\item{\cventry{2015-2019}{BSc Industrial Engineering, Industrial Management \& Operations}{Universidad de M\'alaga}{M\'alaga, Spain}{}{}}
+\end{itemize}
+
+\section{Languages \& Certifications}
+\begin{itemize}
+\item {\textbf{Languages}: Spanish (native), English (fluent - professional working proficiency).}
+\item {\textbf{Certifications}: AWS AI Business Strategist; AWS Certified Cloud Practitioner (Bedrock, S3); Cardano Blockchain Certified Associate (CBCA).}
+\end{itemize}
+
+\end{document}

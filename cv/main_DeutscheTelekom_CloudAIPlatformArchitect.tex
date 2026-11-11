@@ -1,0 +1,90 @@
+%% CV - Sergio Piqueras Raso - Deutsche Telekom / T-Systems Iberia, Cloud & AI Platform Architect (Seville, hybrid)
+%% One page, full content. Compile with: lualatex main_DeutscheTelekom_CloudAIPlatformArchitect.tex
+
+\documentclass[9pt,a4paper,roman]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+
+\renewcommand*{\namefont}{\fontsize{18}{20}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,
+    urlcolor=black,
+    pdftitle={Sergio Piqueras Raso - CV},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.92]{geometry}
+\usepackage{import}
+\usepackage{setspace}
+\setstretch{0.95}
+\setlength{\parskip}{0pt}
+
+% personal data
+\name{Sergio}{Piqueras Raso}
+\phone[mobile]{+34 690 34 28 28}
+\email{pi-sergio@hotmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn}}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-8pt}
+
+\small{Industrial Engineer and applied-AI builder who has designed, built and shipped internal Generative-AI solutions into production for a ~90-person EU organization. I build LLM-based agents and agentic workflows, integrate them with enterprise systems through APIs and MCP, and ground them with retrieval (RAG) over curated knowledge bases, on AWS. I work at the applied and integration layer, partnering closely with technical teams from prototype to production. My strength is turning business problems into practical, scalable AI solutions rather than deep low-level platform engineering.}
+
+\section{Core Competencies}
+\begin{itemize}
+\item \textbf{Generative AI \& LLMs}: building and shipping LLM-based agents and agentic workflows (Claude / Anthropic, Kiro, Amazon Quick); prompt engineering and iterative evaluation.
+\item \textbf{RAG \& knowledge grounding}: designing retrieval-augmented agents grounded in curated knowledge bases with enforced data-access controls (external-safe / internal split).
+\item \textbf{Integration \& APIs}: connecting AI solutions to enterprise systems via APIs and MCP integrations (Outlook, Slack, internal tooling); Python for automation and ETL.
+\item \textbf{Cloud \& delivery}: AWS (Bedrock, S3), AWS Certified Cloud Practitioner; delivering solutions cross-functionally from prototype to production with observability of adoption and outcomes.
+\item \textbf{Governance \& adoption}: human-in-the-loop autonomy models, telemetry-based adoption measurement, and stakeholder communication; fluent English (C1), native Spanish.
+\end{itemize}
+
+\section{Professional Experience}
+\begin{itemize}
+
+\item{\cventry{Aug 2022 - Present}{EU Senior Business Analyst \& AI Category Lead}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {AI lead for my category: built and shipped internal AI agents and automation for a ~90-person EU retail organization, cutting manual effort by up to 90\% on the workflows automated and enabling scalable AI adoption (Claude / Anthropic, Kiro, Amazon Quick).}
+    \item {Architected a virtual Supply Chain Manager agent with 9 skills across the PO lifecycle, availability, reporting and Q\&A, grounded in a RAG knowledge base with an enforced vendor-safe / internal split validated against EU data-sharing policy and a phased human-in-the-loop autonomy model.}
+    \item {Built the telemetry-based adoption pipeline: Python + AWS S3, cron-scheduled reporting, an offline dashboard and an auto-drafted exec summary; integrated agents with enterprise systems via APIs and MCP (Outlook, Slack, internal tools).}
+    \item {Partnered with technical teams from prototype to production; contributed reusable AI skills adopted across two categories and served as AI Buddy Guide on measured usage.}
+    \item {Owned end-to-end EU operations (deal execution, P\&L analysis, commercial transitions) in a regulated, GDPR-governed environment, standardizing processes across FR, IT, DE.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2022 - Jul 2022}{Product Manager Intern, Sports}{Amazon}{Madrid, Spain}{}{
+\begin{itemize}
+    \item {Launched Amazon's Licensed Sports \& Fan Experience vertical (EUR 50M+ annualized), standardizing catalog ingestion (10,000+ references) for the Qatar World Cup 2022.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2020 - Aug 2020}{Energy Business Analyst Intern}{Coxabengoa}{Sevilla, Spain}{}{
+\begin{itemize}
+    \item {BESS feasibility analysis and financial modelling informing EUR 10M+ investment decisions; cut project assessment time by around 30\%.}
+\end{itemize}}}
+
+\end{itemize}
+
+\section{Education}
+\begin{itemize}
+\item{\cventry{2020-2022}{MSc Industrial Engineering}{Universidad de Loyola}{Sevilla, Spain}{}{}}
+\item{\cventry{2019-2020}{BSc Industrial Engineering, Degree Thesis (A+)}{H\"ogskolan i Sk\"ovde}{Sk\"ovde, Sweden}{}{}}
+\item{\cventry{2015-2019}{BSc Industrial Engineering, Industrial Management \& Operations}{Universidad de M\'alaga}{M\'alaga, Spain}{}{}}
+\end{itemize}
+
+\section{Languages \& Certifications}
+\begin{itemize}
+\item {\textbf{Languages}: Spanish (native), English (fluent - C1 / professional working proficiency).}
+\item {\textbf{Certifications}: AWS Certified Cloud Practitioner (Bedrock, S3); Cardano Blockchain Certified Associate (CBCA).}
+\end{itemize}
+
+\end{document}

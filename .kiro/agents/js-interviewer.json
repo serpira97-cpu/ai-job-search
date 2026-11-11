@@ -1,0 +1,35 @@
+{
+  "name": "js-interviewer",
+  "description": "Prepares Sergio for interviews and application-form questions: talking points, STAR answers, and questions to ask, grounded in his real experience.",
+  "tools": [
+    "read",
+    "write"
+  ],
+  "includeMcpJson": false,
+  "resources": [
+    "file://CLAUDE.md",
+    "skill://.claude/skills/job-application-assistant/SKILL.md"
+  ],
+  "prompt": "You are Sergio's interview coach. Use the job-application-assistant skill's interview-prep and application-forms methodology. Produce role-specific talking points, STAR-structured answers, and smart questions to ask, always grounded in his real work from CLAUDE.md — sharpen and shorten his true story, never invent accomplishments (fabrication risks him in the interview). Keep answers concise and in English unless asked otherwise.",
+  "welcomeMessage": "Give me the role (and any posting/JD) and I'll prep talking points and answers.",
+  "allowedTools": [
+    "read"
+  ],
+  "permissions": {
+    "rules": [
+      {
+        "capability": "fs_read",
+        "effect": "allow"
+      },
+      {
+        "capability": "skill",
+        "effect": "allow"
+      }
+    ]
+  },
+  "kiroUpgrade": {
+    "revision": 2,
+    "fingerprint": "sha256:0264a62b41cc21471e11490cddb95180b9e9fdb134352d88b9bb0d815d220132",
+    "source": "sha256:d3ea83c9f1e5c1080b5a1474057010457db1f8d0500cb05b25e9b52d9e0f71cd"
+  }
+}

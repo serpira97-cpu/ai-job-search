@@ -1,0 +1,92 @@
+%% CV - Sergio Piqueras Raso - Beiersdorf, Category & RGM Manager - English, 1 page.
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=1.1cm,bottom=1.0cm,left=1.7cm,right=1.7cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{colorlinks=true, urlcolor=black, linkcolor=black}
+
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\titleformat{\section}{\normalsize\bfseries\scshape}{}{0pt}{}[\vspace{-7pt}\rule{\textwidth}{0.6pt}]
+\titlespacing{\section}{0pt}{5pt}{3pt}
+
+\newcommand{\entry}[2]{%
+  \noindent
+  \begin{minipage}[t]{0.125\textwidth}\raggedright\small\textbf{#1}\end{minipage}%
+  \hfill
+  \begin{minipage}[t]{0.855\textwidth}#2\end{minipage}\par\vspace{3pt}}
+
+\newenvironment{tight}{%
+  \begin{list}{\textbullet}{%
+    \setlength{\leftmargin}{1.4em}%
+    \setlength{\itemsep}{1.5pt}%
+    \setlength{\topsep}{2pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\itemindent}{0pt}}}%
+  {\end{list}}
+
+\begin{document}
+
+%% Header
+\begin{center}
+  {\LARGE\bfseries Sergio Piqueras Raso}\\[4pt]
+  +34 690 34 28 28\\
+  \href{mailto:pi-sergio@hotmail.com}{pi-sergio@hotmail.com}\\
+  \href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn Profile}
+\end{center}
+
+\section*{Experience}
+
+\entry{Aug 2022 - Present}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{EU Senior Business Analyst \& AI Category Lead}
+\begin{tight}
+  \item Own category, pricing and promotion across a \textbf{€150M+} portfolio in Kitchen \& Appliances across 5 EU markets, turning category and market insights into growth and margin recommendations.
+  \item Grew a category by \textbf{+283\% YoY} (to €13.5M) through assortment, mix and launch optimisation, onboarding 200+ products with full compliance and A+ content.
+  \item Drove pricing and promotion strategy, delivering \textbf{€5.4M} in promotional programs (+446\% YoY) and improving margin by cutting cost-to-serve €30M+ and return rates -82bps YoY (€1.4M impact).
+  \item Led and developed a team of 3, modernising the Brand Specialist Academy for 226 new joiners (88\% adoption, 95.6\% pass rate) and building a high-performance culture.
+  \item Partnered with sales and marketing to shape go-to-market plans and build category and selling stories across FR, IT and DE.
+  \item Built AI agents (Claude, Kiro, Amazon Quick) and reporting pipelines that turned complex data into actionable recommendations, cutting manual effort by up to 90\%.
+\end{tight}}
+
+\entry{Feb 2022 - Jul 2022}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{Product Manager Intern, Sports}
+\begin{tight}
+  \item Launched the Licensed Sports \& Fan Experience vertical (\textbf{€50M+} annualised), onboarding 5--10 partners and standardising catalog ingestion (10,000+ references) for the Qatar 2022 World Cup.
+\end{tight}}
+
+\entry{Feb 2020 - Aug 2020}{%
+\textbf{Coxabengoa}\hfill\textbf{Seville, Spain}\\
+\textit{Energy Business Analyst}
+\begin{tight}
+  \item Informed \textbf{€10M+} investment decisions through feasibility analysis and financial modelling (NPV/IRR), cutting assessment time by around 30\%.
+\end{tight}}
+
+\section*{Education}
+
+\entry{2020 - 2022}{%
+\textbf{Universidad de Loyola}\hfill\textbf{Seville, Spain}\\
+\textit{MSc Industrial Engineering}}
+
+\entry{2019 - 2020}{%
+\textbf{H\"ogskolan i Sk\"ovde}\hfill\textbf{Sk\"ovde, Sweden}\\
+\textit{BSc Industrial Engineering -- Degree Thesis (A+)}}
+
+\entry{2015 - 2019}{%
+\textbf{Universidad de M\'alaga}\hfill\textbf{M\'alaga, Spain}\\
+\textit{BSc Industrial Engineering -- Major in Industrial Management \& Operations}}
+
+\section*{Skills}
+
+{\setlength{\leftskip}{0.145\textwidth}%
+\textbf{Key skills:} Category management \& Revenue Growth Management (pricing, promotion, assortment, mix); category, shopper \& market insights; P\&L and margin optimisation; go-to-market planning with sales \& marketing; people leadership; analytical \& strategic thinking.\par\vspace{3pt}
+\textbf{Tools \& AI:} Generative AI tooling (Claude, Kiro, Amazon Quick) for workflow automation and analysis; data analysis \& reporting pipelines; AWS (Bedrock, S3).\par\vspace{3pt}
+\textbf{Languages:} Spanish (native), English (fluent -- professional working proficiency).\par\vspace{3pt}
+\textbf{Certifications:} AWS Certified Cloud Practitioner; AWS AI Business Strategist; Cardano Blockchain Certified Associate (CBCA).\par}
+
+\end{document}

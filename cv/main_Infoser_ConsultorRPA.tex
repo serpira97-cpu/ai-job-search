@@ -1,0 +1,95 @@
+%% CV - Sergio Piqueras Raso - Infoser, Consultor de RPA / Hyperautomation, Seville.
+%% Tailored from main_example.tex. Leans into process automation/hyperautomation, business
+%% analysis & process discovery, stakeholder workshops, requirements, AI agents & ETL. English. 1 page. Compile: lualatex.
+%% HONEST GAP: hands-on automation is AI-agent / Python / Claude based; no UiPath platform experience or UiPath certification (UiABA/UiADP). Not claimed.
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=1.1cm,bottom=1.0cm,left=1.7cm,right=1.7cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{colorlinks=true, urlcolor=black, linkcolor=black}
+
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\titleformat{\section}{\normalsize\bfseries\scshape}{}{0pt}{}[\vspace{-7pt}\rule{\textwidth}{0.6pt}]
+\titlespacing{\section}{0pt}{5pt}{3pt}
+
+\newcommand{\entry}[2]{%
+  \noindent
+  \begin{minipage}[t]{0.125\textwidth}\raggedright\small\textbf{#1}\end{minipage}%
+  \hfill
+  \begin{minipage}[t]{0.855\textwidth}#2\end{minipage}\par\vspace{3pt}}
+
+\newenvironment{tight}{%
+  \begin{list}{\textbullet}{%
+    \setlength{\leftmargin}{1.4em}%
+    \setlength{\itemsep}{1.5pt}%
+    \setlength{\topsep}{2pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\itemindent}{0pt}}}%
+  {\end{list}}
+
+\begin{document}
+
+%% Header
+\begin{center}
+  {\LARGE\bfseries Sergio Piqueras Raso}\\[4pt]
+  +34 690 34 28 28\\
+  \href{mailto:pi-sergio@hotmail.com}{pi-sergio@hotmail.com}\\
+  \href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn Profile}
+\end{center}
+
+\section*{Experience}
+
+\entry{Aug 2022 - Present}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{EU Senior Business Analyst \& AI Category Lead}
+\begin{tight}
+  \item Identify and automate end-to-end business processes: built and deployed \textbf{9 AI agents} automating retail operational workflows (reporting, analysis, execution), reducing manual effort by up to \textbf{90\%}.
+  \item Act as the functional bridge between business stakeholders and technical teams -- run discovery sessions, gather and document requirements, and translate pain points into automation use cases.
+  \item Built ETL pipelines and automated workflows that run previously-manual processes end-to-end (pulling data from multiple sources, collecting stakeholder inputs, generating final reports).
+  \item Lead workshops and stakeholder sessions across 5 EU markets, defining and prioritising automation opportunities and the roadmap through a business-value lens.
+  \item Operate autonomously client/stakeholder-facing, building trusted-advisor relationships with senior executives and proactively surfacing new automation opportunities.
+\end{tight}}
+
+\entry{Feb 2020 - Aug 2020}{%
+\textbf{Coxabengoa}\hfill\textbf{Seville, Spain}\\
+\textit{Energy Business Analyst Intern}
+\begin{tight}
+  \item Analysed and modelled business processes to inform €10M+ investment decisions, cutting assessment time by around 30\% through process redesign.
+\end{tight}}
+
+\entry{Feb 2022 - Jul 2022}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{Product Manager Intern, Sports}
+\begin{tight}
+  \item Standardised and automated catalog-ingestion processes (10,000+ references) for a new €50M+ vertical.
+\end{tight}}
+
+\section*{Education}
+
+\entry{2020 - 2022}{%
+\textbf{Universidad de Loyola}\hfill\textbf{Seville, Spain}\\
+\textit{MSc Industrial Engineering}}
+
+\entry{2019 - 2020}{%
+\textbf{H\"ogskolan i Sk\"ovde}\hfill\textbf{Sk\"ovde, Sweden}\\
+\textit{BSc Industrial Engineering -- Degree Thesis (A+)}}
+
+\entry{2015 - 2019}{%
+\textbf{Universidad de M\'alaga}\hfill\textbf{M\'alaga, Spain}\\
+\textit{BSc Industrial Engineering -- Major in Industrial Management \& Operations}}
+
+\section*{Skills}
+
+{\setlength{\leftskip}{0.145\textwidth}%
+\textbf{Key skills:} Process automation \& hyperautomation (end-to-end); business process analysis, requirements gathering \& automation use-case definition; stakeholder workshops \& discovery sessions; automation roadmap \& prioritisation; consultative, client-facing delivery with high autonomy; analytical problem-solving.\par\vspace{3pt}
+\textbf{Tools:} AI agent building \& ETL pipelines (Claude, Kiro, Amazon Quick); Microsoft Excel \& PowerPoint; data analysis, reporting \& financial modelling.\par\vspace{3pt}
+\textbf{Languages:} Spanish (native), English (fluent -- professional working proficiency).\par\vspace{3pt}
+\textbf{Certifications:} AWS Certified Cloud Practitioner; AWS AI Business Strategist; Cardano Blockchain Certified Associate (CBCA).\par}
+
+\end{document}

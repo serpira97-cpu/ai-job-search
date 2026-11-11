@@ -1,0 +1,107 @@
+%% Tailored CV - Sergio Piqueras Raso - Schneider Electric, Junior Project Manager - Digital Grid (Seville).
+%% Project-management reframe: software/project delivery lifecycle + P&L/margin + contract mgmt + energy/electrical domain.
+%% Compile with: lualatex main_SchneiderElectric_JuniorPMDigitalGrid.tex
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=1.0cm,bottom=0.8cm,left=1.7cm,right=1.7cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{colorlinks=true, urlcolor=black, linkcolor=black}
+
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+% Section: small-caps bold, full-width rule underneath
+\titleformat{\section}{\normalsize\bfseries\scshape}{}{0pt}{}[\vspace{-7pt}\rule{\textwidth}{0.6pt}]
+\titlespacing{\section}{0pt}{4pt}{3pt}
+
+% Entry with left date column (#1 dates, #2 content)
+\newcommand{\entry}[2]{%
+  \noindent
+  \begin{minipage}[t]{0.125\textwidth}\raggedright\small\textbf{#1}\end{minipage}%
+  \hfill
+  \begin{minipage}[t]{0.855\textwidth}#2\end{minipage}\par\vspace{2.5pt}}
+
+% Tight bullet list (base `list` env - no extra packages)
+\newenvironment{tight}{%
+  \begin{list}{\textbullet}{%
+    \setlength{\leftmargin}{1.4em}%
+    \setlength{\itemsep}{1.5pt}%
+    \setlength{\topsep}{1.5pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\itemindent}{0pt}}}%
+  {\end{list}}
+
+% Nested sub-bullet list (open circle)
+\newenvironment{subtight}{%
+  \begin{list}{$\circ$}{%
+    \setlength{\leftmargin}{1.4em}%
+    \setlength{\itemsep}{1pt}%
+    \setlength{\topsep}{1.5pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\itemindent}{0pt}}}%
+  {\end{list}}
+
+\begin{document}
+
+%% Header
+\begin{center}
+  {\LARGE\bfseries Sergio Piqueras Raso}\\[4pt]
+  {\small +34 690 34 28 28 \quad\textbullet\quad \href{mailto:pi-sergio@hotmail.com}{pi-sergio@hotmail.com} \quad\textbullet\quad \href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn Profile} \quad\textbullet\quad Madrid, Spain}
+\end{center}
+
+\section*{Experience}
+
+\entry{Aug 2022 - Present}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{EU Senior Business Analyst \& Project Lead}
+\begin{tight}
+  \item Delivered projects end-to-end on a \textbf{€150M+} portfolio across 5 EU markets, owning the full lifecycle (planning, execution, monitoring and control, lessons learned) against cost, quality and timeline KPIs for senior leadership.
+  \item Led software delivery as category AI lead: took \textbf{9 AI software tools} and ETL data pipelines from initiation through configuration, testing and deployment, running previously-manual workflows end-to-end and cutting manual effort by up to \textbf{90\%}.
+  \item Took full accountability for project profitability (cost, cash flow, margin): forecasting and re-forecasting, cutting cost-to-serve by \textbf{€30M+} and improving defect/return rate \textbf{-82bps} (€1.4M impact) through process redesign.
+  \item Acted as primary point of contact for strategic accounts and third parties --- managing contracts, change requests, risks and escalations, and ensuring fulfilment of contractual obligations.
+  \item Coordinated multi-country, cross-functional teams (buying, inventory, operations, finance, legal); managed a team of 3 and owned training for 226 new joiners (88\% adoption, 95.6\% pass rate).
+\end{tight}}
+
+\entry{Feb 2022 - Jul 2022}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{Project / Product Manager Intern, Sports}
+\begin{tight}
+  \item Delivered the launch of the Licensed Sports vertical (\textbf{€50M+} annualised) on a hard deadline for the Qatar 2022 World Cup, onboarding 5--10 partners and standardising catalog ingestion of 10,000+ references.
+\end{tight}}
+
+\entry{Feb 2020 - Aug 2020}{%
+\textbf{Coxabengoa}\hfill\textbf{Seville, Spain}\\
+\textit{Energy Business Analyst}
+\begin{tight}
+  \item Supported \textbf{€10M+} investment decisions on battery-storage (BESS) and renewable-energy projects through feasibility analysis and financial modelling (CAPEX/OPEX, NPV/IRR), cutting project assessment time by around 30\%.
+  \item Built the technical and commercial case for each project with engineering, commercial and regulatory teams in a regulated electrical-energy environment.
+\end{tight}}
+
+\section*{Education}
+
+\entry{2020 - 2022}{%
+\textbf{Universidad de Loyola}\hfill\textbf{Seville, Spain}\\
+\textit{MSc Industrial Engineering}\\
+Master's thesis: techno-economic design of a fast EV charging station with photovoltaics and battery storage (electrical distribution \& power-electronics design); NPV €104--143k, IRR 15--16\%, payback under 6 years.}
+
+\entry{2019 - 2020}{%
+\textbf{H\"ogskolan i Sk\"ovde}\hfill\textbf{Sk\"ovde, Sweden}\\
+\textit{BSc Industrial Engineering -- Degree Thesis (A+)}}
+
+\entry{2015 - 2019}{%
+\textbf{Universidad de M\'alaga}\hfill\textbf{M\'alaga, Spain}\\
+\textit{BSc Industrial Engineering -- Major in Industrial Management \& Operations}}
+
+\section*{Skills \& Languages}
+
+{\setlength{\leftskip}{0.145\textwidth}%
+\textbf{Project management:} full project lifecycle (initiation to lessons learned); planning, monitoring \& control of deliverables; risk \& issue management; stakeholder \& customer-facing communication; budget, cash-flow \& gross-margin control; contract management \& change control; software/digital solution delivery.\par\vspace{2pt}
+\textbf{Domain \& tools:} electrical distribution, photovoltaics \& battery storage (BESS), EV charging; AI software tools (Claude, Kiro, Amazon Quick), ETL pipelines, AWS (Bedrock, S3); Salesforce (CRM); Excel \& PowerPoint.\par\vspace{2pt}
+\textbf{Languages:} Spanish (native), English (fluent -- professional working proficiency).\par\vspace{2pt}
+\textbf{Certifications:} AWS Certified Cloud Practitioner; AWS AI Business Strategist; Cardano CBCA.\par}
+
+\end{document}

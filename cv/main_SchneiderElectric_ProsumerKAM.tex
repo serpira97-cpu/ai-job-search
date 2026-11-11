@@ -1,0 +1,97 @@
+%% CV - Sergio Piqueras Raso - Schneider Electric, Prosumer Key Account Manager (Iberia)
+%% v2 - impact-first reframe (Sareen/Amazon PM-resume principles: outcome + scope + metric per bullet).
+%% One page, FULL content - fit via 9pt + compressed spacing. Spanish (Iberia role).
+%% Compile with: lualatex main_SchneiderElectric_ProsumerKAM.tex
+
+\documentclass[9pt,a4paper,roman]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+
+\renewcommand*{\namefont}{\fontsize{18}{20}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,
+    urlcolor=black,
+    pdftitle={Sergio Piqueras Raso - CV},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.92]{geometry}
+\usepackage{import}
+\usepackage{setspace}
+\usepackage{needspace}
+\setstretch{0.95}
+\setlength{\parskip}{0pt}
+
+% personal data
+\name{Sergio}{Piqueras Raso}
+\phone[mobile]{+34 690 34 28 28}
+\email{pi-sergio@hotmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn}}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-8pt}
+
+\small{Gestor de cuentas clave e ingeniero industrial con más de 3 años en Amazon gestionando una cartera de más de 150M EUR en los mercados europeos. Hago crecer cuentas estratégicas con negociación basada en valor y planes de cuenta a medida: lancé una categoría de 0 a 10M EUR en un año y crecí otra cartera un +283\% interanual. Base técnica en energía —tesis de máster sobre una electrolinera de recarga rápida de VE con fotovoltaica y almacenamiento, e inicio de carrera modelando proyectos de baterías y renovables— que me permite vender y defender el caso técnico-económico de la electrificación, la energía distribuida y la movilidad eléctrica.}
+
+\section{Competencias Clave}
+\begin{itemize}
+\item \textbf{Gestión de Cuentas Clave y Desarrollo de Negocio}: propiedad de relaciones estratégicas, planes de cuenta, negociación basada en valor y conversión de necesidades en crecimiento rentable.
+\item \textbf{Movilidad Eléctrica y Energía Distribuida}: caso de negocio técnico-económico (VAN, TIR, payback) de recarga rápida de VE con fotovoltaica, almacenamiento y V2G.
+\item \textbf{Sector Energético e Industrial}: Ingeniería Industrial; viabilidad y modelización financiera de almacenamiento en baterías (BESS) e integración de renovables.
+\item \textbf{Venta Consultiva y Coordinación Transversal}: propuestas de valor a medida y movilización de ventas, pricing, marketing y equipos técnicos entre mercados.
+\item \textbf{Pipeline y Análisis de Negocio}: planificación de cuentas, forecasting y seguimiento de oportunidades; análisis de datos y reporting para decisiones comerciales.
+\end{itemize}
+
+\section{Experiencia Profesional}
+\begin{itemize}
+
+\item{\cventry{Ago 2022 - Actualidad}{EU Senior Business Analyst \& AI Category Lead}{Amazon}{Madrid, España}{}{
+\begin{itemize}
+    \item {Gestiono una cartera de más de 150M EUR en cuentas estratégicas de Cocina y Electrodomésticos en 5 mercados europeos (FR, IT, DE, ES, UK), con plena propiedad de la relación comercial.}
+    \item {Lancé una categoría nueva de 0 a 10M EUR de ingresos en el primer año, asumiendo de principio a fin la negociación, el forecasting y la estrategia.}
+    \item {Crecí una cartera de proveedores un +283\% interanual (hasta 13,5M EUR), incorporando más de 200 productos con cumplimiento y contenido A+ completos.}
+    \item {Reduje el coste de servir en más de 30M EUR como referente de Concesiones en la UE y mejoré la tasa de devoluciones -82 pb interanual (1,4M EUR de impacto), rediseñando el proceso entre FR, IT y DE.}
+    \item {Entregué 5,4M EUR en programas promocionales Brand Days (+446\% interanual) coordinando pricing, marketing y operaciones entre mercados.}
+    \item {Construí agentes de IA (Claude, Kiro y Amazon Quick) que automatizaron el reporting y el análisis comercial, reduciendo el trabajo manual hasta un 90\% y liberando tiempo para dedicarlo a las cuentas.}
+\end{itemize}}}
+
+\item{\cventry{Feb 2022 - Jul 2022}{Product Manager Intern, Sports}{Amazon}{Madrid, España}{}{
+\begin{itemize}
+    \item {Lancé la vertical de Licensed Sports \& Fan Experience (más de 50M EUR anualizados), incorporando 5-10 socios y selecciones nacionales y estandarizando la ingesta de catálogo (más de 10.000 referencias) para el Mundial de Qatar 2022.}
+\end{itemize}}}
+
+\needspace{5\baselineskip}
+\item{\cventry{Feb 2020 - Ago 2020}{Analista de Negocio, Energía}{Abengoa (Coxabengoa)}{Sevilla, España}{}{
+\begin{itemize}
+    \item {Informé decisiones de inversión de más de 10M EUR en proyectos de almacenamiento en baterías (BESS) y renovables mediante análisis de viabilidad y modelización financiera (CAPEX/OPEX, VAN/TIR), reduciendo el tiempo de evaluación en torno a un 30\%.}
+    \item {Integré fotovoltaica y almacenamiento con equipos de ingeniería, comercial y regulatorio; base técnica que apliqué después en mi tesis de máster sobre infraestructura de recarga de VE.}
+\end{itemize}}}
+
+\end{itemize}
+
+\enlargethispage{2\baselineskip}
+\section{Educación}
+\begin{itemize}
+\item{\cventry{2020-2022}{Ingeniería Industrial}{Universidad de Loyola}{Sevilla, España}{}{\vspace{1pt}
+Tesis de máster: diseño técnico-económico de una infraestructura de recarga rápida de VE (electrolinera) con fotovoltaica y almacenamiento en Sevilla; caso de inversión con VAN de 104-143k EUR, TIR del 15-16\% y payback inferior a 6 años.}}
+\item{\cventry{2019-2020}{Grado en Ingeniería Industrial, Proyecto Fin de Grado (A+)}{H\"ogskolan i Sk\"ovde}{Sk\"ovde, Suecia}{}{}}
+\item{\cventry{2015-2019}{Grado en Ingeniería Industrial, Gestión Industrial y Operaciones}{Universidad de Málaga}{Málaga, España}{}{}}
+\end{itemize}
+
+\section{Idiomas y Certificaciones}
+\begin{itemize}
+\item {\textbf{Idiomas}: español (nativo), inglés (fluido, competencia profesional).}
+\item {\textbf{Certificaciones}: AWS Certified Cloud Practitioner (Bedrock, S3); AWS AI Business Strategist; Cardano Blockchain Certified Associate (CBCA).}
+\end{itemize}
+
+\end{document}
