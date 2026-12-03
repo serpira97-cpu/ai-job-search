@@ -88,7 +88,37 @@ def main():
         "Reply telling me which ones you want and I'll tailor the CV + cover letter.",
         "Tell <b>Job Search Coach</b> in Kiro Crew which ones you want and it will tailor the CV + cover letter.")
     n = sum(1 for line in md_path.read_text(encoding="utf-8").splitlines() if line.startswith("**"))
-    subject = f"Daily job digest {today} - top {n} new roles"
+
+    # Hitachi is a key target: its own section every day, outside the LinkedIn top 10.
+    import hitachi
+    h_html, h_md, h_new, h_ids = hitachi.build_section()
+    html = html.replace("</ol><p style=\"color:#555\">Archived", "</ol>" + h_html + "<p style=\"color:#555\">Archived", 1) \
+        if "</ol><p style=\"color:#555\">Archived" in html else html.replace("</body>", h_html + "</body>", 1)
+    html_path.write_text(html, encoding="utf-8")
+    with md_path.open("a", encoding="utf-8") as f:
+        f.write(h_md)
+    log(f"hitachi: {h_new} new" if h_ids is not None else "hitachi: search failed, warning included")
+
+    # Outreach: who posted today's roles (no AI) + weekly AI list of hiring posts (last 7 days).
+    import outreach
+    extra_html, extra_md = "", ""
+    for fn in (lambda: outreach.posters_section(md_path), lambda: outreach.hiring_posts_section(REPO)):
+        try:
+            h, m = fn()
+        except Exception as e:
+            h, m = "", ""
+            log("outreach section failed:", e)
+        extra_html += h
+        extra_md += m
+    if extra_html:
+        html = html.replace("<p style=\"color:#555\">Archived", extra_html + "<p style=\"color:#555\">Archived", 1) \
+            if "<p style=\"color:#555\">Archived" in html else html.replace("</body>", extra_html + "</body>", 1)
+        html_path.write_text(html, encoding="utf-8")
+        with md_path.open("a", encoding="utf-8") as f:
+            f.write(extra_md)
+    log("outreach sections added" if extra_html else "outreach: nothing to add")
+
+    subject = f"Daily job digest {today} - top {n} new roles" + (f" + {h_new} new at Hitachi" if h_new else "")
     log(f"digest ready: {n} roles -> {html_path}")
 
     if DRY:
@@ -100,6 +130,8 @@ def main():
     if ok:
         log(f"email {msg} to {', '.join(CFG['to'])}: {subject}")
         (REPO / "daily_digests" / f".sent-{today}").touch()
+        if h_ids is not None:
+            hitachi.save_seen(h_ids)  # only after a real send, so NEW tags are never lost
         return 0
     log("ERROR email", msg, "- seen_jobs.json restored so these roles come back tomorrow")
     if backup.exists():

@@ -1,0 +1,86 @@
+%% Tailored CV - Sergio Piqueras Raso - Express Luck Europe, Supply Chain Manager + Business Controller (one CV for both).
+%% v2 base. Two threads: supply chain (POs, availability, stock, fulfilment models, inventory health, forecasting) and
+%% business control (P&L, margin, cost-to-serve, KPIs, reporting, investment cases). Consumer electronics/appliances context.
+%% Not claimed (not in profile): accounting/month-end close, budgeting ownership, ERP (SAP), formal controlling role.
+%% Compile with: lualatex main_ExpressLuck_SCMBusinessController.tex
+
+\documentclass[10pt,a4paper]{article}
+\usepackage[a4paper,top=0.8cm,bottom=0.6cm,left=1.6cm,right=1.6cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Calibri}
+\usepackage{xcolor}
+\definecolor{soft}{gray}{0.38}
+\usepackage[hidelinks]{hyperref}
+\usepackage{array}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\newcommand{\sect}[1]{\vspace{4pt}{\fontsize{10.5}{12}\selectfont\bfseries\addfontfeatures{LetterSpace=6}\MakeUppercase{#1}}\par\vspace{1pt}\hrule height 0.6pt\vspace{3pt}}
+\newcommand{\role}[4]{{\bfseries\MakeUppercase{#1}}\hfill{\bfseries #2}\par
+  {\bfseries #3}\hfill{\color{soft}\itshape #4}\par\vspace{1pt}}
+\newenvironment{bul}{\begin{list}{\textbullet}{\setlength{\leftmargin}{1.1em}\setlength{\itemsep}{0.6pt}%
+  \setlength{\topsep}{1pt}\setlength{\parsep}{0pt}\setlength{\labelsep}{0.4em}}}{\end{list}\vspace{2pt}}
+\newcommand{\lab}[1]{{\color{soft}\footnotesize\MakeUppercase{#1}}}
+
+\begin{document}
+
+\begin{center}
+  {\fontsize{19}{22}\selectfont\bfseries\addfontfeatures{LetterSpace=8}SERGIO PIQUERAS RASO}\\[3pt]
+  {\small\color{soft}\href{mailto:pi-sergio@hotmail.com}{pi-sergio@hotmail.com} \enspace|\enspace Madrid, Spain \enspace|\enspace +34 690 34 28 28 \enspace|\enspace \href{https://www.linkedin.com/in/sergio-piqueras-raso/}{linkedin.com/in/sergio-piqueras-raso}}
+\end{center}
+\vspace{-4pt}
+
+\sect{Summary}
+Industrial engineer with 4+ years at Amazon managing a €150M+ portfolio of TV, appliance and consumer-electronics brands across 5 EU markets. I combine supply chain management (purchase orders, availability, stock health, fulfilment set-ups across countries, forecasting) with business control (vendor P\&L, margin, cost-to-serve, KPIs and weekly performance reporting for leadership). Used to working with suppliers, finance and operations in an international environment, and to building the tools and dashboards that make the numbers visible.
+
+\sect{Experience}
+\role{Amazon}{Madrid, Spain}{EU Senior Business Analyst \& AI Category Lead \textperiodcentered\ Kitchen \& Appliances \textbar\ Vendor Management}{Aug 2022 - Present}
+\begin{bul}
+  \item Managed a \textbf{€150M+} portfolio of consumer-electronics and appliance brands across 5 EU markets end to end (P\&L, margin, terms, availability, promotions); grew a category \textbf{+283\% YoY} to €13.5M; accounts grew \textbf{+28\% YoY} in FY25.
+  \item \textbf{Supply chain:} negotiated and launched a new fulfilment model with a brand, coordinating supply chain and operations: supplier confirm rate to \textbf{98\%} (+950bps), lead time \textbf{-91\%} to 1.2 days, out-of-stock -1,299bps, margin +120bps.
+  \item \textbf{Supply chain:} set up multi-country logistics for a brand's expansion into FR, DE and IT (3 new fulfilment nodes, cross-border fulfilment) and planned inventory with forecasts, securing €1.5M of purchase orders with 4 weeks of coverage.
+  \item \textbf{Supply chain:} as pan-EU overstock coordinator, built a weekly tracker and dashboard of unhealthy inventory by vendor; unhealthy inventory cost \textbf{-21\% YoY}, and fixed a €550K cross-country overstock caused by misaligned purchase costs.
+  \item \textbf{Business control:} cut cost-to-serve by \textbf{€30M+} as EU Concessions SME through process redesign; reduced return rate -82bps YoY (€1.4M impact).
+  \item \textbf{Business control:} ran vendor P\&L and margin analysis behind annual negotiations, and owned the weekly business review for EU leadership with input and output KPIs.
+  \item Automated weekly reporting and margin checks with AI tools (Claude, Kiro, Amazon Quick) and data pipelines (SQL, Python), cutting manual work by up to 90\%.
+\end{bul}
+
+\role{Amazon}{Madrid, Spain}{Product Manager Intern \textperiodcentered\ Sports \textbar\ Licensed Sports \& Fan Experience}{Feb 2022 - Jul 2022}
+\begin{bul}
+  \item Set up operations for a €50M+ annualised vertical: onboarded 5--10 partners and standardised catalog data for 10,000+ products for the Qatar 2022 World Cup.
+\end{bul}
+
+\role{Coxabengoa}{Seville, Spain}{Energy Business Analyst \textperiodcentered\ Battery Storage \& Renewables}{Feb 2020 - Aug 2020}
+\begin{bul}
+  \item Built feasibility and financial models (CAPEX/OPEX, NPV/IRR) behind €10M+ investment decisions, working with engineering, commercial and regulatory teams; cut assessment time by around 30\%.
+\end{bul}
+
+\sect{Leadership \& Impact}
+\begin{tabular}{@{}>{\bfseries}p{3.1cm}@{}p{14.6cm}@{}}
+Cost Efficiency & Cut cost-to-serve by €30M+ through process redesign \\[1pt]
+Supplier Performance & Confirm rate to 98\% and lead time -91\% after launching a new fulfilment model \\[1pt]
+Team Leadership & Managed a team of 3 and trained 226 new joiners (88\% adoption, 95.6\% pass rate) \\
+\end{tabular}
+
+\sect{Education}
+\begin{tabular}{@{}p{2.1cm}@{}p{12.6cm}@{}>{\raggedleft\bfseries\arraybackslash}p{3cm}@{}}
+2020 - 2022 & \textbf{Universidad Loyola}, MSc Industrial Engineering & Seville, Spain \\
+2019 - 2020 & \textbf{H\"ogskolan i Sk\"ovde}, BSc Industrial Engineering, Degree Thesis (A+) & Sk\"ovde, Sweden \\
+2015 - 2019 & \textbf{Universidad de M\'alaga}, BSc Industrial Engineering, Industrial Management \& Operations & M\'alaga, Spain \\
+\end{tabular}
+
+\sect{Skillset}
+\begin{tabular}{@{}p{3.1cm}@{}p{14.6cm}@{}}
+\lab{Supply Chain} & Purchase orders, availability, inventory health, forecasting, supplier performance, cross-border fulfilment \\
+\lab{Business Control} & P\&L and margin analysis, cost-to-serve, KPIs, performance reporting, financial modelling (NPV/IRR) \\
+\lab{Commercial} & Supplier negotiation, commercial terms, promotions, multi-country launches \\
+\lab{Data \& Tools} & SQL, Python, dashboards (QuickSight), Excel, PowerPoint, Claude, Kiro, Amazon Quick \\
+\lab{Languages} & Spanish (native), English (fluent, C1) \\
+\end{tabular}
+
+\sect{Certifications}
+\begin{tabular}{@{}p{2.1cm}@{}p{15.6cm}@{}}
+2026 & AWS AI Business Strategist (Oct 2026) and AWS Certified Cloud Practitioner, \textbf{Amazon Web Services}; Cardano Blockchain Certified Associate (CBCA) \\
+\end{tabular}
+
+\end{document}

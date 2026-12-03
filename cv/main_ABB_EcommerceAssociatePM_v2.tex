@@ -1,0 +1,91 @@
+%% Tailored CV v2 - Sergio Piqueras Raso - ABB, E-commerce Associate Product Manager (ABB Brand Marketplace), Remote Europe.
+%% NEW FORMAT (Sergio's choice, 2026-12-01): sans-serif, centred caps name, contact line, SUMMARY, EXPERIENCE with
+%% company/location + title/dates rows, LEADERSHIP & IMPACT table, EDUCATION, SKILLSET (grey caps labels), CERTIFICATIONS.
+%% Content: Loop stories (Brand Integration, FR transshipment pilot, Cecotec EU expansion, Hisense VFlex, OIH/ODR, packaging).
+%% Compile with: lualatex main_ABB_EcommerceAssociatePM_v2.tex
+
+\documentclass[10pt,a4paper]{article}
+\usepackage[a4paper,top=0.8cm,bottom=0.6cm,left=1.6cm,right=1.6cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Calibri}
+\usepackage{xcolor}
+\definecolor{soft}{gray}{0.38}
+\usepackage[hidelinks]{hyperref}
+\usepackage{array}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+% Section heading: bold caps, letter-spaced, full-width rule
+\newcommand{\sect}[1]{\vspace{4pt}{\fontsize{10.5}{12}\selectfont\bfseries\addfontfeatures{LetterSpace=6}\MakeUppercase{#1}}\par\vspace{1pt}\hrule height 0.6pt\vspace{3pt}}
+% Role header: company/location row, then title/dates row
+\newcommand{\role}[4]{{\bfseries\MakeUppercase{#1}}\hfill{\bfseries #2}\par
+  {\bfseries #3}\hfill{\color{soft}\itshape #4}\par\vspace{1pt}}
+\newenvironment{bul}{\begin{list}{\textbullet}{\setlength{\leftmargin}{1.1em}\setlength{\itemsep}{0.6pt}%
+  \setlength{\topsep}{1pt}\setlength{\parsep}{0pt}\setlength{\labelsep}{0.4em}}}{\end{list}\vspace{2pt}}
+\newcommand{\lab}[1]{{\color{soft}\footnotesize\MakeUppercase{#1}}}
+
+\begin{document}
+
+\begin{center}
+  {\fontsize{19}{22}\selectfont\bfseries\addfontfeatures{LetterSpace=8}SERGIO PIQUERAS RASO}\\[3pt]
+  {\small\color{soft}\href{mailto:pi-sergio@hotmail.com}{pi-sergio@hotmail.com} \enspace|\enspace Madrid, Spain (remote) \enspace|\enspace +34 690 34 28 28 \enspace|\enspace \href{https://www.linkedin.com/in/sergio-piqueras-raso/}{linkedin.com/in/sergio-piqueras-raso}}
+\end{center}
+\vspace{-4pt}
+
+\sect{Summary}
+eCommerce and marketplace professional with 4+ years at Amazon managing a €150M+ vendor portfolio across 5 EU marketplaces. Track record of launching sellers and products in new countries, scaling customer-experience features across markets with product and tech teams, and driving marketplace performance through assortment, pricing, content, seller operations and promotions. Industrial engineer who turns data and customer feedback into decisions, and builds AI tools that remove manual work.
+
+\sect{Experience}
+\role{Amazon}{Madrid, Spain}{EU Senior Business Analyst \& AI Category Lead \textperiodcentered\ Kitchen \& Appliances \textbar\ Vendor Management}{Aug 2022 - Present}
+\begin{bul}
+  \item Drive marketplace performance for a €150M+ vendor portfolio across 5 EU marketplaces (assortment, pricing, content, customer experience, seller performance, promotions); grew a category \textbf{+283\% YoY} to €13.5M and delivered \textbf{€5.4M} in Brand Days sales (+446\% YoY); accounts grew \textbf{+28\% YoY} in FY25.
+  \item Scaled a new customer-experience feature (customers contact the brand before returning) from a UK pilot to DE, IT and ES and a second category, defining the rollout roadmap with product managers and coordinating tech teams and the brand: \textbf{30K customers reached}, 1,000 returns avoided.
+  \item Opened France for a key appliance brand with a 12-week pilot: selection from market data, catalog replication SOPs, pricing strategy and traffic forecast; \textbf{€800K sales, 70\% sell-through} on 22 products, and the model was extended to 3 more brands (€2.5M projected).
+  \item Led a seller's expansion into FR, DE and IT in 3 weeks instead of 2 months: €15M business plan, 3 new fulfilment nodes and inventory planning; launched at 25\% net margin (+150bps) with €0.75M revenue in the first two months (+28\% YoY).
+  \item Improved seller performance by negotiating a new fulfilment model with a resistant brand and coordinating go-live with supply chain and operations: confirm rate to \textbf{98\%} (+950bps), lead time \textbf{-91\%} to 1.2 days, out-of-stock -1,299bps, margin +120bps.
+  \item Defined and tracked business KPIs as pan-EU overstock coordinator: built a weekly tracker and a new QuickSight dashboard with the central team; cut unhealthy inventory cost \textbf{-21\% YoY} and beat the Black Friday clearance-deal target by +113\%.
+  \item Used customer feedback and return data to redesign packaging for top-damaged products across 3 countries: damage returns \textbf{-34\%}, product rating +0.3; overall return rate -82bps YoY (€1.4M impact).
+  \item Improved digital tools from requirements to release: gathered requirements from 7 supply chain managers, prioritised them into a 9-module tool and built \textbf{9 AI agents} (Claude, Kiro, Amazon Quick) for 90 users, cutting manual effort by up to 90\%.
+\end{bul}
+
+\role{Amazon}{Madrid, Spain}{Product Manager Intern \textperiodcentered\ Sports \textbar\ Licensed Sports \& Fan Experience}{Feb 2022 - Jul 2022}
+\begin{bul}
+  \item Launched a €50M+ annualised vertical: onboarded 5--10 partners and national teams, standardised catalog ingestion for 10,000+ products and supported the Fan Zone marketplace launch for the Qatar 2022 World Cup.
+\end{bul}
+
+\role{Coxabengoa}{Seville, Spain}{Energy Business Analyst \textperiodcentered\ Battery Storage \& Renewables}{Feb 2020 - Aug 2020}
+\begin{bul}
+  \item Supported €10M+ investment decisions in an industrial energy business with feasibility and financial models, coordinating engineering, commercial and regulatory teams; cut assessment time by around 30\%.
+\end{bul}
+
+\sect{Leadership \& Impact}
+\begin{tabular}{@{}>{\bfseries}p{3.1cm}@{}p{14.6cm}@{}}
+Cost Efficiency & Cut cost-to-serve by €30M+ as EU Concessions SME through process redesign \\[1pt]
+Team Leadership & Managed a team of 3 and trained 226 new joiners at the Brand Specialist Academy (95.6\% pass rate) \\[1pt]
+AI Adoption & AI Buddy Guide; weekly active use of 30--36\% and AI fluency of 63\%, measured with usage telemetry \\
+\end{tabular}
+
+\sect{Education}
+\begin{tabular}{@{}p{2.1cm}@{}p{12.6cm}@{}>{\raggedleft\bfseries\arraybackslash}p{3cm}@{}}
+2020 - 2022 & \textbf{Universidad Loyola}, MSc Industrial Engineering & Seville, Spain \\
+2019 - 2020 & \textbf{H\"ogskolan i Sk\"ovde}, BSc Industrial Engineering, Degree Thesis (A+) & Sk\"ovde, Sweden \\
+2015 - 2019 & \textbf{Universidad de M\'alaga}, BSc Industrial Engineering, Industrial Management \& Operations & M\'alaga, Spain \\
+\end{tabular}
+
+\sect{Skillset}
+\begin{tabular}{@{}p{3.1cm}@{}p{14.6cm}@{}}
+\lab{eCommerce} & Marketplace management, seller onboarding \& ecosystem, assortment, pricing, content (A+), promotions \\
+\lab{Expansion} & Country launches, localisation, pilot design, go-to-market plans, fulfilment set-up \\
+\lab{Product} & Requirements gathering, rollout roadmaps, prioritisation, coordination of business \& tech teams \\
+\lab{Analysis} & KPIs, dashboards (QuickSight), SQL, Python, P\&L analysis, forecasting, customer-feedback analysis \\
+\lab{Tools \& AI} & Vendor Central, Excel, PowerPoint, AWS (S3, Bedrock), Claude, Kiro, Amazon Quick \\
+\lab{Languages} & Spanish (native), English (fluent, C1) \\
+\end{tabular}
+
+\sect{Certifications}
+\begin{tabular}{@{}p{2.1cm}@{}p{15.6cm}@{}}
+Oct 2026 & AWS AI Business Strategist, \textbf{Amazon Web Services} \\
+ & AWS Certified Cloud Practitioner, \textbf{Amazon Web Services}; Cardano Blockchain Certified Associate (CBCA) \\
+\end{tabular}
+
+\end{document}

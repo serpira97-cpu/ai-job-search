@@ -1,0 +1,105 @@
+%% Tailored CV - Sergio Piqueras Raso - Hitachi Energy, Global SCM Digitalization Project Lead (R0122002).
+%% Reframe: SCM digital initiatives from requirements to adoption, product/catalog data governance,
+%% compliance-by-design (EU data-sharing), adoption measurement and user training.
+%% Compile with: lualatex main_Hitachi_SCMDigitalizationLead.tex
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=0.9cm,bottom=0.8cm,left=1.7cm,right=1.7cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{colorlinks=true, urlcolor=black, linkcolor=black}
+
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\titleformat{\section}{\normalsize\bfseries\scshape}{}{0pt}{}[\vspace{-7pt}\rule{\textwidth}{0.6pt}]
+\titlespacing{\section}{0pt}{4pt}{3pt}
+
+\newcommand{\entry}[2]{%
+  \noindent
+  \begin{minipage}[t]{0.125\textwidth}\raggedright\small\textbf{#1}\end{minipage}%
+  \hfill
+  \begin{minipage}[t]{0.855\textwidth}#2\end{minipage}\par\vspace{2.5pt}}
+
+\newenvironment{tight}{%
+  \begin{list}{\textbullet}{%
+    \setlength{\leftmargin}{1.4em}%
+    \setlength{\itemsep}{1.5pt}%
+    \setlength{\topsep}{2pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\itemindent}{0pt}}}%
+  {\end{list}}
+
+\newenvironment{subtight}{%
+  \begin{list}{$\circ$}{%
+    \setlength{\leftmargin}{1.4em}%
+    \setlength{\itemsep}{1pt}%
+    \setlength{\topsep}{1.5pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\itemindent}{0pt}}}%
+  {\end{list}}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries Sergio Piqueras Raso}\\[4pt]
+  {\small +34 690 34 28 28 \quad\textbullet\quad \href{mailto:pi-sergio@hotmail.com}{pi-sergio@hotmail.com} \quad\textbullet\quad \href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn Profile} \quad\textbullet\quad Madrid, Spain}
+\end{center}
+
+\section*{Experience}
+
+\entry{Aug 2022 - Present}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{EU Senior Business Analyst \& AI Category Lead}
+\begin{tight}
+  \item Led the category's digitalization workstream from concept to adoption: built and deployed \textbf{9 AI agents} and automated workflows (Claude, Kiro, Amazon Quick) for a 90-person EU organisation, cutting manual effort by up to \textbf{90\%}.
+  \begin{subtight}
+    \item Defined adoption targets and measured progress with a telemetry pipeline (Python, AWS S3) that replaced self-reported savings, correcting a \textbf{3x} overstatement; drove weekly active use to 30--36\% and AI-fluency coverage to 63\%.
+  \end{subtight}
+  \item Designed a digital Supply Chain Manager for long-tail vendors: translated discovery interviews with \textbf{7 supply chain managers} into 9 process modules (PO lifecycle, availability, reporting, programme Q\&A), with data governance validated against EU external data-sharing policy and phased human-in-the-loop controls.
+  \item Managed a \textbf{€150M+} vendor portfolio in Kitchen \& Appliances across 5 EU markets, owning availability, PO and supplier KPIs; grew a category \textbf{+283\%} YoY (to €13.5M) and cut cost-to-serve by \textbf{€30M+} through process redesign as EU Concessions SME; accounts grew \textbf{+28\% YoY} in FY25.
+  \item Ensured product data quality and compliance for \textbf{200+} product launches (catalog integrity, content readiness) across EU marketplaces, coordinating buying, inventory, operations, finance and legal.
+  \item Built SCM capability through training: selected as AI Buddy Guide to coach colleagues on new tools, and led the Brand Specialist Academy (team of 3, 226 new joiners, 88\% adoption, 95.6\% certification pass rate).
+\end{tight}}
+
+\entry{Feb 2022 - Jul 2022}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{Product Manager Intern, Sports}
+\begin{tight}
+  \item Launched the Licensed Sports vertical (\textbf{€50M+} annualised), standardising product data ingestion for 10,000+ references and onboarding 5--10 partners for the Qatar 2022 World Cup.
+\end{tight}}
+
+\entry{Feb 2020 - Aug 2020}{%
+\textbf{Coxabengoa}\hfill\textbf{Seville, Spain}\\
+\textit{Energy Business Analyst}
+\begin{tight}
+  \item Informed \textbf{€10M+} investment decisions on battery-storage (BESS) and renewable projects through feasibility analysis and financial modelling, cutting assessment time by around 30\% with engineering, commercial and regulatory teams.
+\end{tight}}
+
+\section*{Education}
+
+\entry{2020 - 2022}{%
+\textbf{Universidad de Loyola}\hfill\textbf{Seville, Spain}\\
+\textit{MSc Industrial Engineering}\\
+Master's thesis: techno-economic design of a fast EV charging station with photovoltaics and storage.}
+
+\entry{2019 - 2020}{%
+\textbf{H\"ogskolan i Sk\"ovde}\hfill\textbf{Sk\"ovde, Sweden}\\
+\textit{BSc Industrial Engineering -- Degree Thesis (A+)}}
+
+\entry{2015 - 2019}{%
+\textbf{Universidad de M\'alaga}\hfill\textbf{M\'alaga, Spain}\\
+\textit{BSc Industrial Engineering -- Major in Industrial Management \& Operations}}
+
+\section*{Skills \& Languages}
+
+{\setlength{\leftskip}{0.145\textwidth}%
+\textbf{Key skills:} SCM digitalization \& digital transformation; supply chain processes (PO lifecycle, availability, supplier management); product \& material data quality; process governance \& compliance; cross-functional project management in multi-site environments; stakeholder feedback \& requirements gathering; training \& adoption.\par\vspace{3pt}
+\textbf{Tools \& AI:} Generative AI tooling (Claude, Kiro, Amazon Quick); workflow automation \& reporting pipelines (Python, ETL); AWS (Bedrock, S3); Microsoft Excel \& PowerPoint.\par\vspace{3pt}
+\textbf{Languages:} Spanish (native), English (fluent -- professional working proficiency).\par\vspace{3pt}
+\textbf{Certifications:} AWS Certified Cloud Practitioner; AWS AI Business Strategist; Cardano Blockchain Certified Associate (CBCA).\par}
+
+\end{document}

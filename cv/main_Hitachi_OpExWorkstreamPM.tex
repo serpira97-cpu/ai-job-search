@@ -1,0 +1,105 @@
+%% Tailored CV - Sergio Piqueras Raso - Hitachi Energy, Operational Excellence Workstream Project Manager (R0149926), Madrid.
+%% Reframe: cross-functional transformation initiatives from planning to benefits realization,
+%% process redesign and standardisation across markets, KPI tracking, change management.
+%% Compile with: lualatex main_Hitachi_OpExWorkstreamPM.tex
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=1.1cm,bottom=1.0cm,left=1.7cm,right=1.7cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{colorlinks=true, urlcolor=black, linkcolor=black}
+
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\titleformat{\section}{\normalsize\bfseries\scshape}{}{0pt}{}[\vspace{-7pt}\rule{\textwidth}{0.6pt}]
+\titlespacing{\section}{0pt}{6pt}{4pt}
+
+\newcommand{\entry}[2]{%
+  \noindent
+  \begin{minipage}[t]{0.125\textwidth}\raggedright\small\textbf{#1}\end{minipage}%
+  \hfill
+  \begin{minipage}[t]{0.855\textwidth}#2\end{minipage}\par\vspace{4pt}}
+
+\newenvironment{tight}{%
+  \begin{list}{\textbullet}{%
+    \setlength{\leftmargin}{1.4em}%
+    \setlength{\itemsep}{2.5pt}%
+    \setlength{\topsep}{2pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\itemindent}{0pt}}}%
+  {\end{list}}
+
+\newenvironment{subtight}{%
+  \begin{list}{$\circ$}{%
+    \setlength{\leftmargin}{1.4em}%
+    \setlength{\itemsep}{1pt}%
+    \setlength{\topsep}{1.5pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\itemindent}{0pt}}}%
+  {\end{list}}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries Sergio Piqueras Raso}\\[4pt]
+  {\small +34 690 34 28 28 \quad\textbullet\quad \href{mailto:pi-sergio@hotmail.com}{pi-sergio@hotmail.com} \quad\textbullet\quad \href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn Profile} \quad\textbullet\quad Madrid, Spain}
+\end{center}
+
+\section*{Experience}
+
+\entry{Aug 2022 - Present}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{EU Senior Business Analyst \& AI Category Lead}
+\begin{tight}
+  \item Cut cost-to-serve by \textbf{€30M+} as EU Concessions SME by leading process redesign and cross-functional improvement initiatives, and improved return rate \textbf{-82bps} YoY (€1.4M impact).
+  \item Led the category's AI transformation workstream from planning to benefits realization: deployed \textbf{9 AI agents} and automated workflows (Claude, Kiro, Amazon Quick) for a 90-person EU organisation, cutting manual effort by up to \textbf{90\%}.
+  \begin{subtight}
+    \item Tracked benefits with a telemetry-based KPI pipeline that replaced self-reported savings, correcting a \textbf{3x} overstatement; drove weekly active use to 30--36\% and AI-fluency coverage to 63\%.
+  \end{subtight}
+  \item Standardised end-to-end vendor negotiation processes across 5 EU markets for a \textbf{€150M+} portfolio (deal execution, P\&L analysis, pan-EU commercial transitions), aligning buying, finance, legal and operations in a matrix organisation; accounts grew \textbf{+28\% YoY} in FY25.
+  \item Grew a category \textbf{+283\%} YoY (to €13.5M) by running launch operations for 200+ products, and led EU Brand Days as cross-functional operations lead (€5.4M sales, +446\% YoY).
+  \item Redesigned the Brand Specialist Academy end to end: managed a team of 3 and onboarded 226 new joiners (88\% adoption, 95.6\% certification pass rate).
+\end{tight}}
+
+\entry{Feb 2022 - Jul 2022}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{Product Manager Intern, Sports}
+\begin{tight}
+  \item Set up operations for the Licensed Sports vertical (\textbf{€50M+} annualised), standardising catalog workflows for 10,000+ references and onboarding 5--10 partners for the Qatar 2022 World Cup.
+\end{tight}}
+
+\entry{Feb 2020 - Aug 2020}{%
+\textbf{Coxabengoa}\hfill\textbf{Seville, Spain}\\
+\textit{Energy Business Analyst}
+\begin{tight}
+  \item Streamlined project evaluation for battery-storage (BESS) and renewable projects, cutting assessment time by around 30\% and supporting \textbf{€10M+} investment decisions with engineering, commercial and regulatory teams.
+\end{tight}}
+
+\section*{Education}
+
+\entry{2020 - 2022}{%
+\textbf{Universidad de Loyola}\hfill\textbf{Seville, Spain}\\
+\textit{MSc Industrial Engineering}\\
+Master's thesis: techno-economic design of a fast EV charging station with photovoltaics and storage.}
+
+\entry{2019 - 2020}{%
+\textbf{H\"ogskolan i Sk\"ovde}\hfill\textbf{Sk\"ovde, Sweden}\\
+\textit{BSc Industrial Engineering -- Degree Thesis (A+)}}
+
+\entry{2015 - 2019}{%
+\textbf{Universidad de M\'alaga}\hfill\textbf{M\'alaga, Spain}\\
+\textit{BSc Industrial Engineering -- Major in Industrial Management \& Operations}}
+
+\section*{Skills \& Languages}
+
+{\setlength{\leftskip}{0.145\textwidth}%
+\textbf{Key skills:} Operational excellence \& continuous improvement; business transformation \& process redesign; project \& programme management (planning, governance, risk, performance tracking); benefits realization \& KPI tracking; stakeholder \& change management in a matrix organisation; data analysis \& financial modelling.\par\vspace{3pt}
+\textbf{Tools \& AI:} Generative AI tooling (Claude, Kiro, Amazon Quick) for process automation; reporting pipelines (Python, ETL); AWS (Bedrock, S3); Microsoft Excel \& PowerPoint.\par\vspace{3pt}
+\textbf{Languages:} Spanish (native), English (fluent -- professional working proficiency).\par\vspace{3pt}
+\textbf{Certifications:} AWS Certified Cloud Practitioner; AWS AI Business Strategist; Cardano Blockchain Certified Associate (CBCA).\par}
+
+\end{document}

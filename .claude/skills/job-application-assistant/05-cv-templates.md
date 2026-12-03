@@ -6,18 +6,30 @@ framework_version: 1.4.3
 
 <!-- SETUP: Profile statements and section ordering are personalized by running /setup -->
 
-## Template: Standard base CV (article-based, impact-first) — CURRENT STANDARD
+## Template v2: Standard base CV (sans-serif, summary + impact sections) — CURRENT STANDARD
 
-**As of 2026-10-16 this is the standard format for ALL applications**, replacing the old
-moderncv/banking template. It matches Sergio's own base CV (`cv/main_example.tex`; finished applications are saved to `C:\Users\pisergi\Documents\job-applications\`):
-centred header, small-caps section titles with a full-width rule, a left date column, company
-(bold) / location (bold) on one line, job title in italics, and bulleted **impact-first** content.
+**As of 2026-12-01 this is the standard format for ALL applications** (Sergio's choice; it replaces
+the 2026-10-16 serif template, kept as `cv/main_example_v1_serif.tex` for reference only).
+Base file: `cv/main_example.tex`. Finished applications are saved to `C:\Users\pisergi\Documents\job-applications\<Company>_<Role>\Sergio_Piqueras_CV.pdf`.
+
+Layout (do not change the preamble/macros):
+- Sans-serif (Calibri, 10pt), centred bold caps letter-spaced name, one grey contact line (email | city | phone | LinkedIn).
+- Section headings via `\sect{}`: bold caps, letter-spaced, full-width rule.
+- **SUMMARY** paragraph (3-4 lines) — rewrite it for every role in the posting's language/keywords.
+- **EXPERIENCE** via `\role{Company}{Location}{Title \textperiodcentered\ Area \textbar\ Team}{Mon YYYY - Mon YYYY}`, then `bul` bullets (impact first).
+- **LEADERSHIP \& IMPACT** 3-row table (bold label | one line).
+- **EDUCATION** and **CERTIFICATIONS** tables with a left date column; **SKILLSET** table with grey caps labels (`\lab{}`) — relabel rows to match the posting.
+
+**Mandatory line (since 2026-12-02):** the first Amazon bullet that mentions the €150M+ portfolio must say the accounts grew **+28% YoY in FY25** (Spanish CVs: "las cuentas crecieron un +28% interanual en FY25").
+Story bank for bullets: `C:\Users\pisergi\workplace\ai-job-search\documents\Loop_Stories_Sergio.xlsx`, sheet **"Sergio"** only (the "Manu" sheet is not his unless he confirms). Pick the stories that match the posting; don't name vendors. In the Cecotec C-Returns story €30MM is an *entitlement*, not a delivered result.
 **Documents are English always** (CV and cover letter, every application — see CLAUDE.md).
 
 **Output file:** `cv/main_<company>_<role>.tex`
-**Compile with:** **lualatex** (the template uses `fontspec` + `TeX Gyre Termes`; pdflatex will not work).
+**Compile with:** **lualatex** (`fontspec` + system Calibri; pdflatex will not work).
 **Master reference:** `cv/main_example.tex` — the canonical base. **Build every targeted CV by copying
-`main_example.tex` and reframing the bullets/skills to the JD. Do NOT change the layout/preamble.**
+`main_example.tex` and reframing the summary, bullets and skillset rows to the JD. Do NOT change the layout/preamble.**
+One-page levers for v2: geometry top/bottom (min 0.8/0.6cm), the `\vspace` inside `\sect`, `itemsep` in `bul`; then cut the lowest-relevance bullet.
+The sections below describing `\entry`/`tight` and the `\leftskip` Skills block apply to the old v1 template only.
 
 ### Compile command
 

@@ -1,0 +1,104 @@
+%% Tailored CV - Sergio Piqueras Raso - Zoi, AI Program Manager (m/f/d), Seville.
+%% Reframe: end-to-end AI initiatives from discovery/POC to scaled execution, advising leadership on AI adoption pace,
+%% data readiness and governance, cross-functional orchestration, measurable business value, retail domain fluency.
+%% Compile with: lualatex main_Zoi_AIProgramManager.tex
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=1.1cm,bottom=1.0cm,left=1.7cm,right=1.7cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{colorlinks=true, urlcolor=black, linkcolor=black}
+
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\titleformat{\section}{\normalsize\bfseries\scshape}{}{0pt}{}[\vspace{-7pt}\rule{\textwidth}{0.6pt}]
+\titlespacing{\section}{0pt}{6pt}{4pt}
+
+\newcommand{\entry}[2]{%
+  \noindent
+  \begin{minipage}[t]{0.125\textwidth}\raggedright\small\textbf{#1}\end{minipage}%
+  \hfill
+  \begin{minipage}[t]{0.855\textwidth}#2\end{minipage}\par\vspace{4pt}}
+
+\newenvironment{tight}{%
+  \begin{list}{\textbullet}{%
+    \setlength{\leftmargin}{1.4em}%
+    \setlength{\itemsep}{2.5pt}%
+    \setlength{\topsep}{2pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\itemindent}{0pt}}}%
+  {\end{list}}
+
+\newenvironment{subtight}{%
+  \begin{list}{$\circ$}{%
+    \setlength{\leftmargin}{1.4em}%
+    \setlength{\itemsep}{1pt}%
+    \setlength{\topsep}{1.5pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\itemindent}{0pt}}}%
+  {\end{list}}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries Sergio Piqueras Raso}\\[4pt]
+  {\small +34 690 34 28 28 \quad\textbullet\quad \href{mailto:pi-sergio@hotmail.com}{pi-sergio@hotmail.com} \quad\textbullet\quad \href{https://www.linkedin.com/in/sergio-piqueras-raso/}{LinkedIn Profile} \quad\textbullet\quad Madrid, Spain (open to Seville)}
+\end{center}
+
+\section*{Experience}
+
+\entry{Aug 2022 - Present}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{EU Senior Business Analyst \& AI Category Lead}
+\begin{tight}
+  \item Led the AI transformation of a \textbf{90-person} EU retail organisation end to end, from use-case discovery and pilots to daily operation: shipped \textbf{9 AI agents} and automated workflows (Claude, Kiro, Amazon Quick) that cut manual effort by up to \textbf{90\%}.
+  \begin{subtight}
+    \item Proved business value with a telemetry pipeline (Python, AWS S3) instead of self-reported surveys, correcting a \textbf{3x} overstatement of savings; drove weekly active use to 30--36\% and AI-fluency coverage to 63\%.
+  \end{subtight}
+  \item Designed a supply chain AI agent from discovery interviews with \textbf{7 managers}: 9 skills across the PO lifecycle, availability and reporting, built on Andes/Redshift data and MCP integrations with Outlook and internal tools.
+  \item Set the guardrails before scaling: a governed split between internal and vendor-shareable data, validated against EU external data-sharing policy, and a phased human-in-the-loop autonomy model agreed with leadership.
+  \item Managed a \textbf{€150M+} vendor portfolio in Kitchen \& Appliances across 5 EU markets, negotiating end to end with vendor leadership; grew a category \textbf{+283\%} YoY (to €13.5M) and cut cost-to-serve by \textbf{€30M+} through process redesign; accounts grew \textbf{+28\% YoY} in FY25.
+  \item Aligned buying, operations, finance and legal to launch 200+ products, and coached colleagues as AI Buddy Guide; earlier led the Brand Specialist Academy (team of 3, 226 new joiners, 95.6\% pass rate).
+\end{tight}}
+
+\entry{Feb 2022 - Jul 2022}{%
+\textbf{Amazon}\hfill\textbf{Madrid, Spain}\\
+\textit{Product Manager Intern, Sports}
+\begin{tight}
+  \item Set up the Licensed Sports vertical (\textbf{€50M+} annualised) on a fixed deadline, onboarding 5--10 partners and standardising data and workflows for 10,000+ references for the Qatar 2022 World Cup.
+\end{tight}}
+
+\entry{Feb 2020 - Aug 2020}{%
+\textbf{Coxabengoa}\hfill\textbf{Seville, Spain}\\
+\textit{Energy Business Analyst}
+\begin{tight}
+  \item Supported \textbf{€10M+} investment decisions on battery-storage and renewable projects with feasibility analysis and financial models, cutting assessment time by around 30\% across engineering, commercial and regulatory teams.
+\end{tight}}
+
+\section*{Education}
+
+\entry{2020 - 2022}{%
+\textbf{Universidad de Loyola}\hfill\textbf{Seville, Spain}\\
+\textit{MSc Industrial Engineering}}
+
+\entry{2019 - 2020}{%
+\textbf{H\"ogskolan i Sk\"ovde}\hfill\textbf{Sk\"ovde, Sweden}\\
+\textit{BSc Industrial Engineering -- Degree Thesis (A+)}}
+
+\entry{2015 - 2019}{%
+\textbf{Universidad de M\'alaga}\hfill\textbf{M\'alaga, Spain}\\
+\textit{BSc Industrial Engineering -- Major in Industrial Management \& Operations}}
+
+\section*{Skills \& Languages}
+
+{\setlength{\leftskip}{0.145\textwidth}%
+\textbf{Key skills:} AI transformation \& adoption; use-case discovery, pilots \& scale-up; AI roadmaps \& business value measurement; data readiness \& governance (EU data-sharing policy, human-in-the-loop); stakeholder alignment \& leadership advisory; retail \& e-commerce operations.\par\vspace{3pt}
+\textbf{AI \& data:} Generative and agentic AI (Claude, Kiro, Amazon Quick, AWS Bedrock); AI agent building \& MCP integrations; data pipelines (Python, ETL, AWS S3, Andes/Redshift); Microsoft Excel \& PowerPoint.\par\vspace{3pt}
+\textbf{Languages:} Spanish (native), English (fluent -- professional working proficiency).\par\vspace{3pt}
+\textbf{Certifications:} AWS AI Business Strategist; AWS Certified Cloud Practitioner; Cardano Blockchain Certified Associate (CBCA).\par}
+
+\end{document}

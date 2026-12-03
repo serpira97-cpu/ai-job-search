@@ -1,0 +1,87 @@
+%% Tailored CV - Sergio Piqueras Raso - EY, Consultor/a de Negocio (Senior Consultant, Business Analyst) - Sector Seguros. Madrid/Barcelona/Sevilla.
+%% v2 base. Emphasis (Sergio's ask): consultant/business profile, accounts managed, financials, payments/funding, growth and
+%% profitability across all areas; plus BA work: requirements, process optimisation, business-tech coordination, stakeholders.
+%% Not claimed (not in profile): insurance sector, UAT/test execution, user stories in a formal agile team.
+%% Compile with: lualatex main_EY_ConsultorNegocioSeguros.tex
+
+\documentclass[10pt,a4paper]{article}
+\usepackage[a4paper,top=0.8cm,bottom=0.6cm,left=1.6cm,right=1.6cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Calibri}
+\usepackage{xcolor}
+\definecolor{soft}{gray}{0.38}
+\usepackage[hidelinks]{hyperref}
+\usepackage{array}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\newcommand{\sect}[1]{\vspace{4pt}{\fontsize{10.5}{12}\selectfont\bfseries\addfontfeatures{LetterSpace=6}\MakeUppercase{#1}}\par\vspace{1pt}\hrule height 0.6pt\vspace{3pt}}
+\newcommand{\role}[4]{{\bfseries\MakeUppercase{#1}}\hfill{\bfseries #2}\par
+  {\bfseries #3}\hfill{\color{soft}\itshape #4}\par\vspace{1pt}}
+\newenvironment{bul}{\begin{list}{\textbullet}{\setlength{\leftmargin}{1.1em}\setlength{\itemsep}{0.6pt}%
+  \setlength{\topsep}{1pt}\setlength{\parsep}{0pt}\setlength{\labelsep}{0.4em}}}{\end{list}\vspace{2pt}}
+\newcommand{\lab}[1]{{\color{soft}\footnotesize\MakeUppercase{#1}}}
+
+\begin{document}
+
+\begin{center}
+  {\fontsize{19}{22}\selectfont\bfseries\addfontfeatures{LetterSpace=8}SERGIO PIQUERAS RASO}\\[3pt]
+  {\small\color{soft}\href{mailto:pi-sergio@hotmail.com}{pi-sergio@hotmail.com} \enspace|\enspace Madrid, Spain (open to Seville) \enspace|\enspace +34 690 34 28 28 \enspace|\enspace \href{https://www.linkedin.com/in/sergio-piqueras-raso/}{linkedin.com/in/sergio-piqueras-raso}}
+\end{center}
+\vspace{-4pt}
+
+\sect{Summary}
+Business analyst and industrial engineer with 4+ years at Amazon acting as the business owner of a €150M+ portfolio of brand accounts across 5 EU markets. I own each account's financials end to end (P\&L, margin, funding agreements and payments, cost-to-serve) and drive growth and profitability across commercial, supply chain and customer areas. I turn business needs into functional requirements, redesign processes, and coordinate business, finance and technology teams through to implementation, including AI solutions I built and rolled out for a 90-person organisation.
+
+\sect{Experience}
+\role{Amazon}{Madrid, Spain}{EU Senior Business Analyst \& AI Category Lead \textperiodcentered\ Kitchen \& Appliances \textbar\ Vendor Management}{Aug 2022 - Present}
+\begin{bul}
+  \item \textbf{Accounts:} owned a \textbf{€150M+} portfolio of brand accounts across 5 EU markets as business owner for each one; grew a category \textbf{+283\% YoY} to €13.5M; accounts grew \textbf{+28\% YoY} in FY25.
+  \item \textbf{Financials:} managed account P\&L, margin and commercial terms; ran annual negotiations and vendor funding agreements and payments, and reconciled discrepancies with finance; raised margin +150bps on a €15M expansion plan and +120bps on a renegotiated account.
+  \item \textbf{Profitability:} cut cost-to-serve by \textbf{€30M+} as EU Concessions SME through process redesign, and reduced return rate -82bps YoY (€1.4M impact).
+  \item \textbf{Growth:} took a brand into FR, DE and IT in 3 weeks instead of 2 months (€0.75M revenue in the first two months, +28\% YoY), opened France for another brand with a 12-week pilot (€800K sales), and delivered €5.4M in Brand Days sales (+446\% YoY).
+  \item \textbf{Operations:} launched a new fulfilment model with a brand, coordinating supply chain and operations: confirm rate to 98\% (+950bps), lead time -91\%; cut unhealthy inventory cost -21\% YoY as pan-EU overstock coordinator.
+  \item \textbf{Requirements \& processes:} gathered requirements from \textbf{7 supply chain managers}, wrote them into functional specifications for a 9-module tool with process rules validated against EU data-sharing policy, and coordinated business and technical stakeholders through rollout.
+  \item \textbf{Transformation:} led the category's AI transformation, deploying \textbf{9 AI agents} (Claude, Kiro, Amazon Quick) that automate reporting and analysis for 90 people and cut manual work by up to 90\%; measured adoption with usage data.
+\end{bul}
+
+\role{Amazon}{Madrid, Spain}{Product Manager Intern \textperiodcentered\ Sports \textbar\ Licensed Sports \& Fan Experience}{Feb 2022 - Jul 2022}
+\begin{bul}
+  \item Set up operations for a €50M+ annualised vertical: onboarded 5--10 partners and standardised catalog processes for 10,000+ products for the Qatar 2022 World Cup.
+\end{bul}
+
+\role{Coxabengoa}{Seville, Spain}{Energy Business Analyst \textperiodcentered\ Battery Storage \& Renewables}{Feb 2020 - Aug 2020}
+\begin{bul}
+  \item Built feasibility and financial models (CAPEX/OPEX, NPV/IRR) behind €10M+ investment decisions in a regulated sector, working with engineering, commercial and regulatory teams; cut assessment time by around 30\%.
+\end{bul}
+
+\sect{Leadership \& Impact}
+\begin{tabular}{@{}>{\bfseries}p{3.1cm}@{}p{14.6cm}@{}}
+Account Growth & Accounts +28\% YoY in FY25 across a €150M+ portfolio \\[1pt]
+Cost Efficiency & Cut cost-to-serve by €30M+ through process redesign \\[1pt]
+Team Leadership & Managed a team of 3 and trained 226 new joiners (88\% adoption, 95.6\% pass rate) \\
+\end{tabular}
+
+\sect{Education}
+\begin{tabular}{@{}p{2.1cm}@{}p{12.6cm}@{}>{\raggedleft\bfseries\arraybackslash}p{3cm}@{}}
+2020 - 2022 & \textbf{Universidad Loyola}, MSc Industrial Engineering & Seville, Spain \\
+2019 - 2020 & \textbf{H\"ogskolan i Sk\"ovde}, BSc Industrial Engineering, Degree Thesis (A+) & Sk\"ovde, Sweden \\
+2015 - 2019 & \textbf{Universidad de M\'alaga}, BSc Industrial Engineering, Industrial Management \& Operations & M\'alaga, Spain \\
+\end{tabular}
+
+\sect{Skillset}
+\begin{tabular}{@{}p{3.1cm}@{}p{14.6cm}@{}}
+\lab{Business Analysis} & Functional requirements, process mapping \& optimisation, functional documentation, implementation follow-up \\
+\lab{Account Mgmt} & Portfolio ownership, P\&L, margin, funding agreements \& payments, growth and profitability plans \\
+\lab{Stakeholders} & Coordination of business, finance, operations and technology teams; leadership reporting \\
+\lab{Transformation} & AI and automation projects, adoption measurement, change management \\
+\lab{Data \& Tools} & SQL, Python, Excel, PowerPoint, dashboards (QuickSight), Claude, Kiro, Amazon Quick \\
+\lab{Languages} & Spanish (native), English (fluent, C1) \\
+\end{tabular}
+
+\sect{Certifications}
+\begin{tabular}{@{}p{2.1cm}@{}p{15.6cm}@{}}
+2026 & AWS AI Business Strategist (Oct 2026) and AWS Certified Cloud Practitioner, \textbf{Amazon Web Services}; Cardano Blockchain Certified Associate (CBCA) \\
+\end{tabular}
+
+\end{document}

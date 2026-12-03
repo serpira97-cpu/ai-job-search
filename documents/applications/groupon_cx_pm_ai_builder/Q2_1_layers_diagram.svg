@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1600" height="900" fill="#ffffff"/>
+  <text x="60" y="70" font-size="34" font-weight="700" fill="#1a1a1a">CTSR in 8 weeks: four layers, one owner and one Monday metric each</text>
+  <text x="60" y="108" font-size="20" fill="#555">Tickets a week at W26. No change: 707. Layers remove 452.5, so 254.5 remain (target 300). Not counted on: 155.5.</text>
+
+  <!-- inbound -->
+  <rect x="60" y="160" width="170" height="560" rx="14" fill="#f2f2f2"/>
+  <text x="145" y="200" font-size="20" font-weight="700" text-anchor="middle" fill="#1a1a1a">Inbound</text>
+  <text x="145" y="245" font-size="44" font-weight="700" text-anchor="middle" fill="#1a1a1a">707</text>
+  <text x="145" y="275" font-size="16" text-anchor="middle" fill="#555">W26 if nothing</text>
+  <text x="145" y="300" font-size="16" text-anchor="middle" fill="#555">changes (+7/wk)</text>
+  <text x="145" y="360" font-size="15" text-anchor="middle" fill="#555">exec inbox</text>
+  <text x="145" y="385" font-size="15" text-anchor="middle" fill="#555">routing rules</text>
+  <text x="145" y="410" font-size="15" text-anchor="middle" fill="#555">frontline</text>
+  <text x="145" y="435" font-size="15" text-anchor="middle" fill="#555">external channel</text>
+  <text x="145" y="460" font-size="15" text-anchor="middle" fill="#555">direct queue</text>
+  <text x="145" y="485" font-size="15" text-anchor="middle" fill="#b00020">unlabelled (16.7%)</text>
+  <text x="145" y="540" font-size="15" text-anchor="middle" fill="#b00020">W24: + chatbot</text>
+  <text x="145" y="562" font-size="15" text-anchor="middle" fill="#b00020">"talk to a human"</text>
+  <text x="145" y="584" font-size="15" text-anchor="middle" fill="#b00020">to frontline, not CTSR</text>
+
+  <!-- layers -->
+  <g>
+    <rect x="260" y="160" width="300" height="560" rx="14" fill="#e8f0fe"/>
+    <text x="280" y="198" font-size="15" fill="#1a56db" font-weight="700">LAYER 0 · W19-W20</text>
+    <text x="280" y="228" font-size="22" font-weight="700" fill="#1a1a1a">Clean the intake</text>
+    <text x="280" y="262" font-size="16" fill="#333">Is it a CTSR customer case?</text>
+    <text x="280" y="298" font-size="15" fill="#333">Alone: close spam/bounces, phishing</text>
+    <text x="280" y="320" font-size="15" fill="#333">to Security, merge repeats, reroute</text>
+    <text x="280" y="342" font-size="15" fill="#333">sellers, alerts (rule T-14), IR/press</text>
+    <text x="280" y="374" font-size="15" fill="#b00020">Never closes anything with a</text>
+    <text x="280" y="396" font-size="15" fill="#b00020">customer/order ID or claim words</text>
+    <text x="280" y="460" font-size="48" font-weight="700" fill="#1a56db">-198.0</text>
+    <text x="280" y="488" font-size="15" fill="#555">of 216.8 possible</text>
+    <text x="280" y="560" font-size="15" font-weight="700" fill="#1a1a1a">Monday metric</text>
+    <text x="280" y="584" font-size="15" fill="#333">20 auto-closes re-read blind:</text>
+    <text x="280" y="606" font-size="15" fill="#333">1 real customer = rule off</text>
+    <text x="280" y="628" font-size="15" fill="#333">Unmapped source &gt; 2% = act</text>
+    <text x="280" y="680" font-size="14" fill="#777">Mostly MOVED</text>
+  </g>
+  <g>
+    <rect x="580" y="160" width="300" height="560" rx="14" fill="#e6f4ea"/>
+    <text x="600" y="198" font-size="15" fill="#137333" font-weight="700">LAYER 1 · W20-W21</text>
+    <text x="600" y="228" font-size="22" font-weight="700" fill="#1a1a1a">When frontline escalates</text>
+    <text x="600" y="262" font-size="16" fill="#333">Does this really need level 2?</text>
+    <text x="600" y="298" font-size="15" fill="#333">Refunds policy allows (unopened,</text>
+    <text x="600" y="320" font-size="15" fill="#333">≤14 days, ≤$300) approved by system</text>
+    <text x="600" y="342" font-size="15" fill="#333">Script: agent refunds double charges</text>
+    <text x="600" y="364" font-size="15" fill="#333">Form: order + reason + what tried</text>
+    <text x="600" y="386" font-size="15" fill="#333">Agent's quality score kept safe</text>
+    <text x="600" y="460" font-size="48" font-weight="700" fill="#137333">-183.8</text>
+    <text x="600" y="488" font-size="15" fill="#555">of 287.5 possible</text>
+    <text x="600" y="560" font-size="15" font-weight="700" fill="#1a1a1a">Monday metric</text>
+    <text x="600" y="584" font-size="15" fill="#333">Auto-refunds not returned to the</text>
+    <text x="600" y="606" font-size="15" fill="#333">warehouse in 21d &gt; 5% = human</text>
+    <text x="600" y="628" font-size="15" fill="#333">Frontline quality before/after</text>
+    <text x="600" y="680" font-size="14" fill="#777">Mostly FIXED (ticket never created)</text>
+  </g>
+  <g>
+    <rect x="900" y="160" width="300" height="560" rx="14" fill="#fef7e0"/>
+    <text x="920" y="198" font-size="15" fill="#b06000" font-weight="700">LAYER 2 · W19-W24</text>
+    <text x="920" y="228" font-size="22" font-weight="700" fill="#1a1a1a">Fix repeated causes</text>
+    <text x="920" y="262" font-size="16" fill="#333">5th ticket on the same cause?</text>
+    <text x="920" y="298" font-size="15" fill="#333">Fakes, seller S-2214: Trust &amp; Safety</text>
+    <text x="920" y="320" font-size="15" fill="#333">NordPost broken link: Logistics</text>
+    <text x="920" y="342" font-size="15" fill="#333">WalletPay double charge:</text>
+    <text x="920" y="364" font-size="15" fill="#333">Payments (not counted on)</text>
+    <text x="920" y="386" font-size="15" fill="#333">40 of 150 tickets, 3 owners</text>
+    <text x="920" y="460" font-size="48" font-weight="700" fill="#b06000">-70.7</text>
+    <text x="920" y="488" font-size="15" fill="#555">of 103.7 possible</text>
+    <text x="920" y="560" font-size="15" font-weight="700" fill="#1a1a1a">Monday metric</text>
+    <text x="920" y="584" font-size="15" fill="#333">Tickets per cause must fall</text>
+    <text x="920" y="606" font-size="15" fill="#333">2 weeks after "fixed", or reopen</text>
+    <text x="920" y="628" font-size="15" fill="#333">Alert at 3x usual tickets</text>
+    <text x="920" y="680" font-size="14" fill="#777">FIXED at the source</text>
+  </g>
+  <g>
+    <rect x="1220" y="160" width="320" height="560" rx="14" fill="#f3e8fd"/>
+    <text x="1240" y="198" font-size="15" fill="#7b1fa2" font-weight="700">LAYER 3-4 · W21-W23</text>
+    <text x="1240" y="228" font-size="22" font-weight="700" fill="#1a1a1a">CTSR: two lanes</text>
+    <text x="1240" y="262" font-size="16" fill="#333">Rules first, AI only for leftovers,</text>
+    <text x="1240" y="284" font-size="16" fill="#333">never refunds/closes/sends</text>
+    <rect x="1240" y="305" width="280" height="80" rx="10" fill="#ffffff"/>
+    <text x="1255" y="333" font-size="16" font-weight="700" fill="#1a1a1a">Closers (most agents)</text>
+    <text x="1255" y="357" font-size="14" fill="#333">standard cases, speed + solved 1st time</text>
+    <text x="1255" y="376" font-size="14" fill="#333">183.8/wk</text>
+    <rect x="1240" y="395" width="280" height="120" rx="10" fill="#ffffff"/>
+    <text x="1255" y="423" font-size="16" font-weight="700" fill="#1a1a1a">Investigators (3-4 elite)</text>
+    <text x="1255" y="447" font-size="14" fill="#333">legal, stolen accounts, fraud,</text>
+    <text x="1255" y="467" font-size="14" fill="#333">AI tricks, exceptions, cause owners</text>
+    <text x="1255" y="487" font-size="14" fill="#333">70.7/wk · measured on tickets</text>
+    <text x="1255" y="505" font-size="14" fill="#333">their proposals REMOVED</text>
+    <text x="1240" y="560" font-size="15" font-weight="700" fill="#1a1a1a">Monday metric</text>
+    <text x="1240" y="584" font-size="15" fill="#333">Legal told within 24h = 100%</text>
+    <text x="1240" y="606" font-size="15" fill="#333">Team changed by agent &gt; 10% = fix</text>
+    <text x="1240" y="628" font-size="15" fill="#333">Not placed by rules &gt; 15% = fix</text>
+    <text x="1240" y="680" font-size="14" fill="#777">254.5 left = the real level 2 queue</text>
+  </g>
+
+  <!-- feedback loop -->
+  <path d="M1380 730 C 1380 820, 1050 820, 1050 730" fill="none" stroke="#7b1fa2" stroke-width="3" marker-end="url(#a)"/>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7b1fa2"/></marker></defs>
+  <text x="1215" y="845" font-size="16" text-anchor="middle" fill="#7b1fa2">1-page proposal, weekly 30-min review, owner and date within a week</text>
+  <text x="60" y="845" font-size="16" fill="#555">Rejected split: by source. S-2214 arrives through 4 sources, NordPost through 5.</text>
+</svg>

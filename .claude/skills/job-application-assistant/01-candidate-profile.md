@@ -33,7 +33,7 @@ framework_version: 1.1.1
 
 ### EU Senior Business Analyst & AI Category Lead - Amazon (Aug 2022 - Present)
 Madrid, Spain
-- Strategic vendor services management for Kitchen, Major & Small appliances, overseeing €150MM+ in annual revenue.
+- Strategic vendor services management for Kitchen, Major & Small appliances, overseeing €150MM+ in annual revenue. **Accounts grew +28% YoY in FY25** (Sergio's instruction 2026-12-02: always include this in every CV, next to the portfolio line).
 - **AI4Me / AI lead for my category (contributor-builder, ~1 year — since AI ramped up):** built and shipped **9 AI agents** plus supporting automation for a ~90-person EU retail org (55 in Kitchen, 35 in Appliances), cutting manual effort up to 90% and enabling scalable AI adoption. (Overall Amazon tenure since Aug 2022; the AI4Me work is the last ~year.) <!-- externally, write "category"/"Appliances", not the internal acronym "MDA" -->
 - Created automated workflows for **weekly business reporting**, and built AI-powered tools that run the previously-manual process end-to-end — pulling data from multiple sources, requesting and collecting stakeholder inputs, and generating the final reports.
 - Designed the telemetry-based adoption pipeline: Python + AWS S3 (ada/Midway auth), cron-scheduled weekly job generating an automated cross-category adoption report, an offline HTML dashboard and an auto-drafted exec summary. Replaced self-reported time-savings with agent telemetry as the source of truth (corrected a ~3x overstatement); drove weekly active use to ~30-36% and AI-fluency coverage to ~63% (22 of 35 in the Appliances category).

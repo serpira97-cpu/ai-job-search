@@ -78,7 +78,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - Base salary below €50-60K
 
 ## Repo Structure
-- `cv/` - LaTeX CV variants (article-based standard template; base = `main_example.tex`)
+- `cv/` - LaTeX CV variants (v2 sans-serif standard template since 2026-12-01; base = `main_example.tex`; old serif base = `main_example_v1_serif.tex`)
 - `cover_letters/` - LaTeX cover letters (custom cover.cls template)
 - `.claude/skills/` - AI skill definitions for the application workflow
 - `.agents/skills/` - Job search CLI tools
@@ -110,7 +110,7 @@ After creating or updating a CV or cover letter, re-read the generated file and 
 - [ ] Nice-to-have requirements are highlighted where there is a match
 
 ### Consistency
-- [ ] CV follows the standard 1-page article-based base template (`cv/main_example.tex`: centred header, small-caps section rules, left date column, impact-first bullets); keep the full content and compress typographically rather than cutting bullets
+- [ ] CV follows the standard 1-page v2 base template (`cv/main_example.tex`, since 2026-12-01: sans-serif Calibri, centred caps name, SUMMARY, EXPERIENCE with company/location and title/dates rows, LEADERSHIP & IMPACT, EDUCATION, SKILLSET, CERTIFICATIONS; impact-first bullets); keep the full content and compress typographically rather than cutting bullets
 - [ ] Cover letter uses cover.cls template and established structure
 - [ ] Tone is consistent across CV and cover letter
 - [ ] No contradictions between CV and cover letter content
